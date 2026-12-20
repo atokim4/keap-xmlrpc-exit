@@ -73,7 +73,7 @@ How it behaves:
 - **Money.** The spec uses four representations for money (80 properties: plain doubles, `CurrencyValue` objects with int64 minor units, decimal strings, bare minor units). XML-RPC callers get the double major units they had before, scaled with exact decimal maths and ISO 4217 exponents.
 - **Retries.** 429 is always retried and honours `Retry-After` (seconds, HTTP date, and `0`, which a falsy check would skip). 5xx is retried only for idempotent verbs, so a `POST` that half-worked is not sent twice.
 - **Addresses.** REST v2 wants ISO 3166 codes for writes (`country_code` alpha-3, `region_code` like `US-AZ`); XML-RPC took free text. The shim converts what it can and reports the rest through `$infusionsoft->warnings()`.
-- **Auth.** PATs, Service Account Keys and OAuth access tokens go as `Bearer`; `Credentials::serviceKey($key, true)` sends `X-Keap-API-Key` instead. A legacy 32-hex XML-RPC API key is refused with an explanation, because REST v2 does not accept it.
+- **Auth.** PATs, Service Account Keys and OAuth access tokens go as `Bearer`; `Credentials::serviceKey($key, true)` sends `X-Keap-API-Key` instead. A legacy 32-hex XML-RPC API key is refused with an explanation: Keap's migration guide lists legacy keys as the XML-RPC auth and OAuth 2.0 for REST v2, and the REST v2 docs use PATs and SAKs.
 
 ## The method atlas
 
