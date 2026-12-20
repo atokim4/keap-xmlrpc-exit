@@ -1,0 +1,250 @@
+key,source,id,name,installs,updated,download,query,status,files,version,mention_files,split
+gh:0330Jyoti/wpski-smart-keap-integration,github,0330Jyoti/wpski-smart-keap-integration,This is a Keap plugin .,0,2023-10-05,main,keap language:PHP,ok,22,,19,dev
+gh:AnimasWeb/PHP-iSDK,github,AnimasWeb/PHP-iSDK,The Offical Infusionsoft API PHP SDK,0,2013-03-13,master,infusionsoft language:PHP,ok,49,,3,dev
+gh:AxiTechDev/infusionsoft-plugin,github,AxiTechDev/infusionsoft-plugin,Plugin to integrate Infusionsoft API with OctoberCMS,1,2016-02-06,master,infusionsoft language:PHP,ok,6,,6,dev
+gh:Banjerr/infusionRest,github,Banjerr/infusionRest,because Infusionsoft doesn't have the REST endpoints we need yet...,0,2016-05-01,master,infusionsoft language:PHP,ok,50,,4,heldout
+gh:Banjerr/infusionWholesaler,github,Banjerr/infusionWholesaler,Provides a whole sale solution to the Infusionsoft shopping cart  ,0,2016-01-11,master,infusionsoft language:PHP,ok,7,,4,dev
+gh:CodeWire/Afuser,github,CodeWire/Afuser,WordPress user login and authorization using Infusionsoft oAuth,0,2016-07-31,master,infusionsoft language:PHP,ok,34,,32,dev
+gh:F2KLabs/infusionsoft,github,F2KLabs/infusionsoft,,0,2015-08-18,master,infusionsoft language:PHP,ok,39,,6,heldout
+gh:GenesisFrame/infusionsoft-for-developers-wpcustom,github,GenesisFrame/infusionsoft-for-developers-wpcustom,,0,2014-07-02,master,infusionsoft language:PHP,ok,5,,5,dev
+gh:GetUWired/infusionsoft-order-form-wordpress-plugin,github,GetUWired/infusionsoft-order-form-wordpress-plugin,,0,2020-04-14,master,infusionsoft language:PHP,ok,3,,1,dev
+gh:GetUWired/is-audit-tool,github,GetUWired/is-audit-tool,Infusionsoft audit tool,0,2018-11-10,master,infusionsoft language:PHP,ok,6,,2,dev
+gh:IonutBajescu/infusionsoft-isdk,github,IonutBajescu/infusionsoft-isdk,,0,2015-09-02,master,infusionsoft language:PHP,ok,9,,2,heldout
+gh:JoshFialkoff/forwardjump-infusionsoft-api,github,JoshFialkoff/forwardjump-infusionsoft-api,A WordPress plugin that integrates WP with the Infusionsoft API using OAuth 2.0.,0,2017-06-19,master,infusionsoft language:PHP,ok,10,,8,dev
+gh:KeapArchive/wordpress-plugin,github,KeapArchive/wordpress-plugin,Infusionsoft WordPress Plugin,9,2023-01-27,master,infusionsoft language:PHP,ok,5,,5,dev
+gh:Lotmanine/learndash-roadmap-plugin,github,Lotmanine/learndash-roadmap-plugin,Custom WordPress plugin: a gamified LearnDash roadmap with ownership-aware acces,1,2026-11-03,main,keap language:PHP,ok,1,,1,dev
+gh:M-erb/custom-form-infusionsoft-iSDK,github,M-erb/custom-form-infusionsoft-iSDK,,0,2018-11-08,master,infusionsoft language:PHP,ok,62,,8,dev
+gh:Michaelpwoo/Pivotal_Infusionsoft_API,github,Michaelpwoo/Pivotal_Infusionsoft_API,,0,2014-08-06,master,infusionsoft language:PHP,ok,55,,6,dev
+gh:NikitaObukhov/infusionsoft-legacy,github,NikitaObukhov/infusionsoft-legacy,,0,2016-10-04,master,infusionsoft language:PHP,ok,51,,4,dev
+gh:Pressed-Solutions/Rejuv-Medical-SW-Infusionsoft,github,Pressed-Solutions/Rejuv-Medical-SW-Infusionsoft,A basic plugin with some Infusionsoft functionality,0,2016-09-26,master,infusionsoft language:PHP,ok,2,,2,dev
+gh:Ratne/keap-wordpress,github,Ratne/keap-wordpress,Keap Plugin Wordpress Endpoint,0,2026-07-08,main,keap language:PHP,ok,14,,13,heldout
+gh:Rohan-Jalil/playz-infusionsoft-integration,github,Rohan-Jalil/playz-infusionsoft-integration,Laravel 5 package for InfusionSoft Integration,0,2018-01-03,master,infusionsoft language:PHP,ok,212,,4,dev
+gh:Rustynote/acf-memberium-is-tag-field,github,Rustynote/acf-memberium-is-tag-field,Create a select field for InfusionSoft tag ID powered by Memberium2.,0,2019-06-07,master,infusionsoft language:PHP,ok,3,,1,dev
+gh:Surbma/surbma-infusionsoft-shortcode,github,Surbma/surbma-infusionsoft-shortcode,Surbma - Infusionsoft Shortcode,1,2026-06-22,master,infusionsoft language:PHP,ok,1,,1,dev
+gh:ThemeHouse-XF/Infusionsoft,github,ThemeHouse-XF/Infusionsoft,,0,2015-11-23,master,infusionsoft language:PHP,ok,106,,58,heldout
+gh:Tmeister/in-connector,github,Tmeister/in-connector,InfusionSoft Connector used on Steptify,0,2015-10-15,master,infusionsoft language:PHP,ok,53,,6,dev
+gh:True-Productions/TP-Infusionsoft-Test,github,True-Productions/TP-Infusionsoft-Test,This repo will test your ability to work with the Infusionsoft SDK and create a ,0,2019-07-26,master,infusionsoft language:PHP,ok,52,,4,heldout
+gh:WPPlugins/contact-form-7-infusionsoft-add-on,github,WPPlugins/contact-form-7-infusionsoft-add-on,"An add-on for Contact Form 7 that provides a way to capture leads, tag customers",0,2026-12-01,main,infusionsoft language:PHP,ok,39,,7,dev
+gh:WPPlugins/formlift,github,WPPlugins/formlift,Import Keap Web Forms into WordPress and easily customize their style. Display w,0,2026-12-01,main,keap language:PHP,ok,373,,326,dev
+gh:WPPlugins/icontact-infusionsoft-from-popup,github,WPPlugins/icontact-infusionsoft-from-popup,This is a mirror of the svn repo: https://plugins.svn.wordpress.org/icontact-inf,0,2026-12-02,main,infusionsoft language:PHP,ok,13,,1,dev
+gh:WPPlugins/infusionsoft-for-developers,github,WPPlugins/infusionsoft-for-developers,This is a mirror of the svn repo: https://plugins.svn.wordpress.org/infusionsoft,0,2026-12-02,main,infusionsoft language:PHP,ok,5,,5,dev
+gh:WPPlugins/infusionsoft-web-form-javascript,github,WPPlugins/infusionsoft-web-form-javascript,Easily add Infusionsoft web forms to your posts and pages. Automatically convert,0,2026-12-02,main,infusionsoft language:PHP,ok,1,,1,dev
+gh:WPPlugins/infusionsoft-web-tracker,github,WPPlugins/infusionsoft-web-tracker,This is a mirror of the svn repo: https://plugins.svn.wordpress.org/infusionsoft,0,2026-12-02,main,infusionsoft language:PHP,ok,37,,3,dev
+gh:WPPlugins/infusionsoft-web-tracking-code,github,WPPlugins/infusionsoft-web-tracking-code,This is a mirror of the svn repo: https://plugins.svn.wordpress.org/infusionsoft,0,2026-12-02,main,infusionsoft language:PHP,ok,1,,1,heldout
+gh:WPPlugins/leadsources-for-gravityforms-infusionsoft,github,WPPlugins/leadsources-for-gravityforms-infusionsoft,This is a mirror of the svn repo: https://plugins.svn.wordpress.org/leadsources-,0,2026-12-02,main,infusionsoft language:PHP,ok,2,,2,dev
+gh:WPPlugins/novak-solutions-javascript-infusionsoft-webform-plugin,github,WPPlugins/novak-solutions-javascript-infusionsoft-webform-plugin,This is a mirror of the svn repo: https://plugins.svn.wordpress.org/novak-soluti,0,2026-12-02,main,infusionsoft language:PHP,ok,1,,1,heldout
+gh:WPPlugins/surbma-infusionsoft-shortcode,github,WPPlugins/surbma-infusionsoft-shortcode,A simple shortcode to include Infusionsoft forms into WordPress.,0,2026-12-02,main,infusionsoft language:PHP,ok,1,,1,dev
+gh:WPPlugins/wp-infusionsoft,github,WPPlugins/wp-infusionsoft,WP Infusionsoft is a plugin for handling web forms created by the popular email ,0,2026-12-02,main,infusionsoft language:PHP,ok,2,,2,dev
+gh:WordPressBugBounty/plugins-infusionsoft-official-opt-in-forms,github,WordPressBugBounty/plugins-infusionsoft-official-opt-in-forms,,0,2026-10-23,main,infusionsoft language:PHP,ok,103,,19,dev
+gh:admiralyeoj/gf-infusionsoft-addon,github,admiralyeoj/gf-infusionsoft-addon,,0,2022-05-01,main,infusionsoft language:PHP,ok,399,,72,dev
+gh:adrelliott/infusionsoft-web-tracking-code,github,adrelliott/infusionsoft-web-tracking-code,Infusionsoft® Web Tracking Code Plugin for Wordpress,0,2012-04-22,master,infusionsoft language:PHP,ok,1,,1,dev
+gh:alihasanbd/keap-isdk,github,alihasanbd/keap-isdk,,0,2022-04-17,master,keap language:PHP,ok,37,,2,dev
+gh:andreychuk/silex-provider-infusionsoft-isdk,github,andreychuk/silex-provider-infusionsoft-isdk,Infusionsoft iSDK service provider for silex micro-framework,0,2016-02-26,master,infusionsoft language:PHP,ok,3,,2,dev
+gh:astralarkitekt/wordpress-infusionsoft-connector,github,astralarkitekt/wordpress-infusionsoft-connector,,1,2013-01-26,master,infusionsoft language:PHP,ok,41,,5,heldout
+gh:atdrupal/vc_infusionsoft,github,atdrupal/vc_infusionsoft,Add new Drupal user to Infusionsoft.,0,2012-08-24,master,infusionsoft language:PHP,ok,2,,2,dev
+gh:bmoelk/cerb-infusionsoft,github,bmoelk/cerb-infusionsoft,,0,2016-10-29,master,infusionsoft language:PHP,ok,314,,306,heldout
+gh:brianclogan/Infusionsoft-PHP-SDK,github,brianclogan/Infusionsoft-PHP-SDK,,0,2020-02-12,master,infusionsoft language:PHP,ok,9,,9,dev
+gh:bright-cloud-studio/keap_integration,github,bright-cloud-studio/keap_integration,Sends user information using the Keap API,0,2022-09-22,main,keap language:PHP,ok,7,,7,heldout
+gh:brycehewett/infusionsoft-sample,github,brycehewett/infusionsoft-sample,,0,2023-04-19,master,infusionsoft language:PHP,ok,2,,2,dev
+gh:common-repository/analytics-connect-google-analytics-ecommerce-for-infusionsoft,github,common-repository/analytics-connect-google-analytics-ecommerce-for-infusionsoft,Mirror of WordPress.org plugin: analytics-connect-google-analytics-ecommerce-for,0,2024-11-02,main,infusionsoft language:PHP,ok,2,,2,dev
+gh:common-repository/auto-fill-infusionsoft-forms,github,common-repository/auto-fill-infusionsoft-forms,Mirror of WordPress.org plugin: auto-fill-infusionsoft-forms,0,2024-11-02,main,infusionsoft language:PHP,ok,2,,1,dev
+gh:common-repository/cf7-infusionsoft,github,common-repository/cf7-infusionsoft,Mirror of WordPress.org plugin: cf7-infusionsoft,0,2024-10-30,main,infusionsoft language:PHP,ok,23,,19,dev
+gh:common-repository/contact-form-7-infusionsoft-add-on,github,common-repository/contact-form-7-infusionsoft-add-on,Mirror of WordPress.org plugin: contact-form-7-infusionsoft-add-on,0,2024-10-30,main,infusionsoft language:PHP,ok,39,,7,dev
+gh:common-repository/cts-infusionsoft-form-shortcode,github,common-repository/cts-infusionsoft-form-shortcode,Mirror of WordPress.org plugin: cts-infusionsoft-form-shortcode,0,2024-10-30,main,infusionsoft language:PHP,ok,1,,1,dev
+gh:common-repository/icontact-infusionsoft-from-popup,github,common-repository/icontact-infusionsoft-from-popup,Mirror of WordPress.org plugin: icontact-infusionsoft-from-popup,0,2024-10-30,main,infusionsoft language:PHP,ok,13,,1,dev
+gh:common-repository/infusionsoft,github,common-repository/infusionsoft,Mirror of WordPress.org plugin: infusionsoft,0,2024-10-30,main,infusionsoft language:PHP,ok,162,,162,dev
+gh:common-repository/infusionsoft-exit-optin,github,common-repository/infusionsoft-exit-optin,Mirror of WordPress.org plugin: infusionsoft-exit-optin,0,2024-10-30,main,infusionsoft language:PHP,ok,3,,2,dev
+gh:common-repository/infusionsoft-for-developers,github,common-repository/infusionsoft-for-developers,Mirror of WordPress.org plugin: infusionsoft-for-developers,0,2024-10-30,main,infusionsoft language:PHP,ok,5,,5,dev
+gh:common-repository/infusionsoft-google-analytics,github,common-repository/infusionsoft-google-analytics,Mirror of WordPress.org plugin: infusionsoft-google-analytics,0,2024-10-30,main,infusionsoft language:PHP,ok,35,,2,dev
+gh:common-repository/infusionsoft-landing-pages,github,common-repository/infusionsoft-landing-pages,Mirror of WordPress.org plugin: infusionsoft-landing-pages,0,2024-10-30,main,infusionsoft language:PHP,ok,4,,4,heldout
+gh:common-repository/infusionsoft-official-opt-in-forms,github,common-repository/infusionsoft-official-opt-in-forms,Mirror of WordPress.org plugin: infusionsoft-official-opt-in-forms,0,2024-10-30,main,infusionsoft language:PHP,ok,103,,19,heldout
+gh:common-repository/infusionsoft-one-click-upsell,github,common-repository/infusionsoft-one-click-upsell,Mirror of WordPress.org plugin: infusionsoft-one-click-upsell,0,2024-10-30,main,infusionsoft language:PHP,ok,3,,3,heldout
+gh:common-repository/infusionsoft-sdk,github,common-repository/infusionsoft-sdk,Mirror of WordPress.org plugin: infusionsoft-sdk,0,2024-10-30,main,infusionsoft language:PHP,ok,185,,184,heldout
+gh:common-repository/infusionsoft-web-form-javascript,github,common-repository/infusionsoft-web-form-javascript,Mirror of WordPress.org plugin: infusionsoft-web-form-javascript,0,2024-10-30,main,infusionsoft language:PHP,ok,1,,1,dev
+gh:common-repository/infusionsoft-web-tracker,github,common-repository/infusionsoft-web-tracker,Mirror of WordPress.org plugin: infusionsoft-web-tracker,0,2024-10-30,main,infusionsoft language:PHP,ok,37,,3,dev
+gh:common-repository/infusionsoft-web-tracking-code,github,common-repository/infusionsoft-web-tracking-code,Mirror of WordPress.org plugin: infusionsoft-web-tracking-code,0,2024-10-30,main,infusionsoft language:PHP,ok,1,,1,heldout
+gh:common-repository/leadsources-for-gravityforms-infusionsoft,github,common-repository/leadsources-for-gravityforms-infusionsoft,Mirror of WordPress.org plugin: leadsources-for-gravityforms-infusionsoft,0,2024-10-30,main,infusionsoft language:PHP,ok,2,,2,heldout
+gh:common-repository/mwb-cf7-integration-with-keap,github,common-repository/mwb-cf7-integration-with-keap,Mirror of WordPress.org plugin: mwb-cf7-integration-with-keap,0,2024-10-31,main,keap language:PHP,ok,52,,41,heldout
+gh:common-repository/mytiein-infusionsoft-social-login,github,common-repository/mytiein-infusionsoft-social-login,Mirror of WordPress.org plugin: mytiein-infusionsoft-social-login,0,2024-10-31,main,infusionsoft language:PHP,ok,87,,27,dev
+gh:common-repository/novak-solutions-javascript-infusionsoft-webform-plugin,github,common-repository/novak-solutions-javascript-infusionsoft-webform-plugin,Mirror of WordPress.org plugin: novak-solutions-javascript-infusionsoft-webform-,0,2024-10-31,main,infusionsoft language:PHP,ok,1,,1,dev
+gh:common-repository/pmpro-infusionsoft,github,common-repository/pmpro-infusionsoft,Mirror of WordPress.org plugin: pmpro-infusionsoft,0,2024-10-31,main,infusionsoft language:PHP,ok,5,,3,dev
+gh:common-repository/post-to-infusionsoft,github,common-repository/post-to-infusionsoft,Mirror of WordPress.org plugin: post-to-infusionsoft,0,2024-10-31,main,infusionsoft language:PHP,ok,17,,6,dev
+gh:common-repository/subscription-management-for-infusionsoft,github,common-repository/subscription-management-for-infusionsoft,Mirror of WordPress.org plugin: subscription-management-for-infusionsoft,0,2024-11-01,main,infusionsoft language:PHP,ok,10,,5,dev
+gh:common-repository/surbma-infusionsoft-shortcode,github,common-repository/surbma-infusionsoft-shortcode,Mirror of WordPress.org plugin: surbma-infusionsoft-shortcode,0,2024-11-01,main,infusionsoft language:PHP,ok,1,,1,dev
+gh:common-repository/systasis-gf-infusionsoft-feed,github,common-repository/systasis-gf-infusionsoft-feed,Mirror of WordPress.org plugin: systasis-gf-infusionsoft-feed,0,2024-11-01,main,infusionsoft language:PHP,ok,8,,8,dev
+gh:common-repository/woo-infusionsoft-integration,github,common-repository/woo-infusionsoft-integration,Mirror of WordPress.org plugin: woo-infusionsoft-integration,0,2024-11-01,main,infusionsoft language:PHP,ok,190,,185,dev
+gh:common-repository/wp-infusionsoft,github,common-repository/wp-infusionsoft,Mirror of WordPress.org plugin: wp-infusionsoft,0,2024-11-01,main,infusionsoft language:PHP,ok,2,,2,heldout
+gh:common-repository/wp-infusionsoft-woocommerce,github,common-repository/wp-infusionsoft-woocommerce,Mirror of WordPress.org plugin: wp-infusionsoft-woocommerce,0,2024-11-01,main,infusionsoft language:PHP,ok,21,,16,heldout
+gh:dallinchase/Marketing-Mavens-CodeIgniter-Template,github,dallinchase/Marketing-Mavens-CodeIgniter-Template,Codeigniter & Infusionsoft Template,1,2013-08-08,master,infusionsoft language:PHP,ok,163,,4,dev
+gh:danielshawellis/gated-content-and-infusionsoft-signup,github,danielshawellis/gated-content-and-infusionsoft-signup,Signup form for drhaase.com that adds new users in Infusionsoft and creates acco,0,2020-02-18,master,infusionsoft language:PHP,ok,4,,2,dev
+gh:defter1760/InfusionSoftPHP,github,defter1760/InfusionSoftPHP,InfusionSoftPHP,0,2013-08-16,master,infusionsoft language:PHP,ok,206,,16,heldout
+gh:digant-shah/conference,github,digant-shah/conference,inbound conference with plivio calling api and infusionsoft crm,0,2014-09-11,master,infusionsoft language:PHP,ok,596,,11,dev
+gh:djaxho/laravel-infusionsoft-oauth2,github,djaxho/laravel-infusionsoft-oauth2,Install via Composer - Laravel package to use of the Infusionsoft API using OAUT,2,2021-08-06,master,infusionsoft language:PHP,ok,10,,8,dev
+gh:dmitrychurkin/keap,github,dmitrychurkin/keap,REST API migration port for Keap (Infusionsoft) CRM,0,2026-01-14,main,infusionsoft language:PHP,ok,39,,34,dev
+gh:domzkie00/plugins,github,domzkie00/plugins,for gravityforms infusionsoft,0,2018-07-15,master,infusionsoft language:PHP,ok,206,,16,dev
+gh:ehdesign/ehcronexpiry,github,ehdesign/ehcronexpiry,Plugin created for NHCPS to find expiration and push to InfusionSoft,0,2018-05-18,master,infusionsoft language:PHP,ok,320,,316,dev
+gh:elliotboney/InfusionsoftPHPSDKGenerator,github,elliotboney/InfusionsoftPHPSDKGenerator,Generates PHP SDK and Mysql Tables LIVE from Infusionsoft API Documentation,1,2021-08-25,master,infusionsoft language:PHP,ok,52,,4,dev
+gh:evandonovan/uc_infusionsoft,github,evandonovan/uc_infusionsoft,Ubercart/Infusionsoft Integration,0,2014-10-02,master,infusionsoft language:PHP,ok,1,,1,dev
+gh:gafenn08/infusionsoft,github,gafenn08/infusionsoft,This module was created to integrate infusionsoft to drupal ,1,2011-09-21,master,infusionsoft language:PHP,ok,11,,10,dev
+gh:gamerkrab/InfusionsoftScripts,github,gamerkrab/InfusionsoftScripts,,0,2016-10-14,master,infusionsoft language:PHP,ok,1,,1,dev
+gh:geniuswebtools/genius-ksdk,github,geniuswebtools/genius-ksdk,This library is intended to allow use of the Keap REST v2 API with a PAT or SAT ,1,2026-06-09,main,infusionsoft language:PHP,ok,41,,21,dev
+gh:gravityplus/Gravity-Forms-Infusionsoft,github,gravityplus/Gravity-Forms-Infusionsoft,Integrate the remarkable Gravity Forms plugin with Infusionsoft.,2,2016-08-17,master,infusionsoft language:PHP,ok,162,,162,dev
+gh:hardik-panchal/infusionsoft-api,github,hardik-panchal/infusionsoft-api,API integration for infusionsoft api and Fastway Couriers,0,2014-03-22,master,infusionsoft language:PHP,ok,250,,23,heldout
+gh:harmolipi/Keap-Custom-Field-Analyzer,github,harmolipi/Keap-Custom-Field-Analyzer,,0,2024-08-31,main,keap language:PHP,ok,2,,2,dev
+gh:hephhay/keap,github,hephhay/keap,,0,2023-08-04,main,keap language:PHP,ok,1,,1,dev
+gh:hitarthiCreole/Infusionsoft-api-integration-php,github,hitarthiCreole/Infusionsoft-api-integration-php,,0,2017-11-11,master,infusionsoft language:PHP,ok,2,,2,dev
+gh:hootsuite/oauth2-infusionsoft,github,hootsuite/oauth2-infusionsoft,[ex-adespresso] Transferred from adespresso/oauth2-infusionsoft (github.com org ,0,2018-05-11,master,infusionsoft language:PHP,ok,3,,3,dev
+gh:indietech/IS_OneWaySMS,github,indietech/IS_OneWaySMS,Infusionsoft OneWaySMS gateway SMS push code via HTTP Post,0,2013-01-17,master,infusionsoft language:PHP,ok,37,,3,dev
+gh:infusionsoft/infusionsoft-php,github,infusionsoft/infusionsoft-php,PHP client library for the Infusionsoft API.,129,2026-09-30,master,infusionsoft language:PHP,ok,69,,68,dev
+gh:infusionsoft/keap-sdk,github,infusionsoft/keap-sdk,SDKs to access the Keap APIs,2,2026-12-14,main,keap language:PHP,ok,1776,,1713,dev
+gh:infusionsoft/keap-sdk-php,github,infusionsoft/keap-sdk-php,SDKs to access the Keap APIs using PHP,4,2026-12-14,main,keap language:PHP,ok,441,,440,dev
+gh:itsoumya-d/loanflow,github,itsoumya-d/loanflow,"Clean-room regulated lending platform: Laravel 13 / PHP 8.x, OAuth 2.0, Keap CRM",0,2026-12-02,main,keap language:PHP,ok,116,,16,heldout
+gh:jakedewitt87/iSDK,github,jakedewitt87/iSDK,Old Infusionsoft iSDK,2,2021-03-23,master,isdk infusionsoft,ok,51,,4,dev
+gh:jimitit/infusionsoft-php-isdk,github,jimitit/infusionsoft-php-isdk,Infusionsoft PHP-isdk,3,2016-07-18,master,infusionsoft language:PHP,ok,51,,4,dev
+gh:joeynovak/infusionsoft-pem-fix,github,joeynovak/infusionsoft-pem-fix,,0,2014-09-12,master,infusionsoft language:PHP,ok,1,,1,dev
+gh:john-pantoja/old2new,github,john-pantoja/old2new,Infusionsoft iSDK to PHP-SDK conversion tool,0,2015-05-26,master,infusionsoft language:PHP,ok,7,,2,dev
+gh:joseph-eguna/infusionsoft,github,joseph-eguna/infusionsoft,,0,2016-09-09,master,infusionsoft language:PHP,ok,1,,1,dev
+gh:keapgeek/laravel-keap,github,keapgeek/laravel-keap,Laravel Package for Keap REST API (v1/2) ,3,2026-02-06,main,keap language:PHP,ok,80,,80,dev
+gh:kepler-12/InfusionsoftSDK,github,kepler-12/InfusionsoftSDK,InfusionsoftSDK,0,2017-07-28,master,infusionsoft language:PHP,ok,50,,49,dev
+gh:ksnider/Opportunity-Stage-Move,github,ksnider/Opportunity-Stage-Move,Script to change a stage from the Infusionsoft Campaign Builder using Infusionso,0,2014-06-23,master,infusionsoft language:PHP,ok,2,,2,dev
+gh:ksnider/files-to-filebox-diy,github,ksnider/files-to-filebox-diy,Required scripts to upload files to a contact's filebox in Infusionsoft,0,2015-06-08,master,infusionsoft language:PHP,ok,2,,2,dev
+gh:ksnider/iSDK,github,ksnider/iSDK,This is a clean copy of the deprecated Infusionsoft SDK (pre-oAuth),3,2015-05-26,master,infusionsoft language:PHP,ok,5,,3,dev
+gh:kusmayadi/kohana-infusionsoft,github,kusmayadi/kohana-infusionsoft,Infusionsoft integration module for Kohana,0,2012-11-17,master,infusionsoft language:PHP,ok,3,,3,dev
+gh:luongtran/infusionsoft,github,luongtran/infusionsoft,,0,2024-08-15,main,infusionsoft language:PHP,ok,56,,40,dev
+gh:luongtran/infusionsoft-php,github,luongtran/infusionsoft-php,,0,2024-08-22,main,infusionsoft language:PHP,ok,51,,50,dev
+gh:maryglo/quote_automation,github,maryglo/quote_automation,This is a wordpress plugin that uses Infusionsoft API to automate data from a fo,0,2018-12-20,master,infusionsoft language:PHP,ok,97,,10,dev
+gh:maxistar/Alternative-Infusionsoft-PHP-SDK,github,maxistar/Alternative-Infusionsoft-PHP-SDK,Object Oriented Infusionsoft API,2,2015-04-03,master,infusionsoft language:PHP,ok,75,,75,dev
+gh:mindsharelabs/ec-infusionsoft,github,mindsharelabs/ec-infusionsoft,Wordpress plugin (for client project) which sends email notifications through In,0,2013-10-22,master,infusionsoft language:PHP,ok,35,,2,dev
+gh:mubasherkhan22/infusionsoft,github,mubasherkhan22/infusionsoft,infusionsoft-php-sdk,0,2017-12-30,master,infusionsoft language:PHP,ok,2,,2,dev
+gh:nkulavic/Infusionsoft-Starter,github,nkulavic/Infusionsoft-Starter,A nice getting started package that you can easily install to start running Infu,0,2016-05-17,master,infusionsoft language:PHP,ok,36,,4,dev
+gh:nkulavic/powernet-unbounce-infusionsoft,github,nkulavic/powernet-unbounce-infusionsoft,Version 1,0,2015-07-15,master,infusionsoft language:PHP,ok,38,,6,dev
+gh:nova4005/infusionsoft-sdk-installer,github,nova4005/infusionsoft-sdk-installer,Used to install the new Infusionsoft PHP SDK and set up application keys,0,2017-07-03,master,infusionsoft language:PHP,ok,3,,2,dev
+gh:novaksolutions/infusionsoft-exit-optin,github,novaksolutions/infusionsoft-exit-optin,WordPress plugin to create opt-in popups using Infusionsoft web forms.,0,2014-12-18,master,infusionsoft language:PHP,ok,3,,2,dev
+gh:novaksolutions/infusionsoft-one-click-upsell,github,novaksolutions/infusionsoft-one-click-upsell,Easily offer one-click upsells to your customers using Infusionsoft and WordPres,1,2014-12-18,master,infusionsoft language:PHP,ok,3,,3,heldout
+gh:novaksolutions/infusionsoft-php-sdk,github,novaksolutions/infusionsoft-php-sdk,An OO Infusionsoft PHP SDK,67,2024-10-24,master,infusionsoft language:PHP,ok,331,,327,dev
+gh:novaksolutions/infusionsoft-php-sdk-playground,github,novaksolutions/infusionsoft-php-sdk-playground,,0,2015-05-14,master,infusionsoft language:PHP,ok,4,,4,dev
+gh:novaksolutions/infusionsoft-rest-php-sdk,github,novaksolutions/infusionsoft-rest-php-sdk,An easy to use OO sdk for Infusionsoft's REST api.,1,2023-06-06,master,infusionsoft language:PHP,ok,67,,66,heldout
+gh:novaksolutions/infusionsoft-sdk-for-wordpress,github,novaksolutions/infusionsoft-sdk-for-wordpress,WordPress plugin that gives other plugins access to the Infusionsoft API.,7,2020-12-22,master,infusionsoft language:PHP,ok,174,,173,dev
+gh:novaksolutions/infusionsoft-web-form-javascript,github,novaksolutions/infusionsoft-web-form-javascript,WordPress plugin that makes it easy to add web forms to your blog.,1,2014-12-18,master,infusionsoft language:PHP,ok,1,,1,dev
+gh:novaksolutions/infusionsoft-web-form-widget,github,novaksolutions/infusionsoft-web-form-widget,Easily add Infusionsoft web forms widgets to your WordPress blog.,0,2014-02-22,master,infusionsoft language:PHP,ok,1,,1,dev
+gh:obviobysage/infusionsoft-php,github,obviobysage/infusionsoft-php,,0,2026-11-30,master,infusionsoft language:PHP,ok,67,,66,dev
+gh:opcodespace/Infusionsoft-connector,github,opcodespace/Infusionsoft-connector,,0,2020-03-29,master,infusionsoft language:PHP,ok,2,,2,dev
+gh:open-function-computers-llc/infusion-token-getter,github,open-function-computers-llc/infusion-token-getter,This is a tiny PHP program that will do the initial OAuth communication with Inf,0,2019-07-12,master,infusionsoft language:PHP,ok,2,,2,dev
+gh:paragjagdale/php-isdk,github,paragjagdale/php-isdk,Clone of php-isdk from Infusionsoft. It includes the support for OAUTH,0,2016-10-12,master,infusionsoft language:PHP,ok,21,,5,dev
+gh:railroadmedia/infusionsoft-xml-isdk,github,railroadmedia/infusionsoft-xml-isdk,"Old infusionsoft xml isdk, updated for php 7.",0,2017-03-17,master,infusionsoft language:PHP,ok,35,,3,dev
+gh:raphcadiz/gravity2pdf-infusionsoft,github,raphcadiz/gravity2pdf-infusionsoft,,0,2017-08-12,master,infusionsoft language:PHP,ok,4,,4,dev
+gh:regiustech/laravel-infusionsoft,github,regiustech/laravel-infusionsoft,,1,2022-06-10,main,infusionsoft language:PHP,ok,12,,12,dev
+gh:rethink-group/infusionsoft-socialite,github,rethink-group/infusionsoft-socialite,Infusionsoft OAuth provider for Laravel Socialite,0,2017-03-15,master,infusionsoft language:PHP,ok,2,,2,dev
+gh:rnevius/contact-form-7-infusionsoft-add-on,github,rnevius/contact-form-7-infusionsoft-add-on,An open source add-on for WordPress Contact Form 7 that provides a way to captur,0,2015-09-02,master,infusionsoft language:PHP,ok,39,,7,dev
+gh:rohailparacha/RiseToFreedom-PHP,github,rohailparacha/RiseToFreedom-PHP,This is code written for Streak-INF integration for crowdbotics.com. The code is,0,2018-08-13,master,infusionsoft language:PHP,ok,330,,314,heldout
+gh:rolandobetara/wordpress-infusionsoft-plugin,github,rolandobetara/wordpress-infusionsoft-plugin,This plugin show how to use infusionsoft API in wordpress,0,2013-11-30,master,infusionsoft language:PHP,ok,16,,3,heldout
+gh:royfieldsmcclanahan/form-post-filter,github,royfieldsmcclanahan/form-post-filter,This backend form post data filter allowed me to reduce spam at my organization ,0,2022-08-26,main,infusionsoft language:PHP,ok,1,,1,dev
+gh:ryandroid226/fusionpress,github,ryandroid226/fusionpress,Wordpress plugin exposing the Infusionsoft SDK utilizing hooks,0,2023-04-19,master,infusionsoft language:PHP,ok,20,,5,heldout
+gh:ryanlholt/infused,github,ryanlholt/infused,Infusionsoft companion for Laravel,0,2021-12-19,master,infusionsoft language:PHP,ok,9,,8,dev
+gh:sairiz/infusionsoft,github,sairiz/infusionsoft,Infusionsoft Official iSDK Wrapper for Laravel 4,0,2014-06-08,master,infusionsoft language:PHP,ok,7,,5,heldout
+gh:sairiz/larafuse,github,sairiz/larafuse,Infusionsoft Database Syncronizer for Laravel 4,0,2014-06-08,master,infusionsoft language:PHP,ok,147,,2,dev
+gh:scriptmediala/api-oauth-php-lumen,github,scriptmediala/api-oauth-php-lumen,Example Infusionsoft Implementation in Laravel Lumen,0,2015-06-22,master,infusionsoft language:PHP,ok,14,,1,heldout
+gh:seta0909/Infusionsoft-SDK-Laravel4,github,seta0909/Infusionsoft-SDK-Laravel4,Laravel 4 port of the Infusionsoft PHP SDK,0,2014-10-27,master,infusionsoft language:PHP,ok,39,,6,dev
+gh:shah-hardik/php-rest-api-integration,github,shah-hardik/php-rest-api-integration,Integration of REST API for infusionsoft and dispatch api,0,2014-05-14,master,infusionsoft language:PHP,ok,246,,18,dev
+gh:slh1973/https-github.com-infusionsoft-api-oauth-php-lumen,github,slh1973/https-github.com-infusionsoft-api-oauth-php-lumen,,0,2017-06-14,master,infusionsoft language:PHP,ok,14,,1,heldout
+gh:strangerstudios/pmpro-infusionsoft,github,strangerstudios/pmpro-infusionsoft,Integrate Infusionsoft with Paid Memberships Pro. Members are tagged according t,5,2020-06-01,dev,infusionsoft language:PHP,ok,5,,3,dev
+gh:strangerstudios/pmpro-keap,github,strangerstudios/pmpro-keap,Integrate Keap with Paid Memberships Pro. The plugin creates and tags customers ,0,2026-12-07,dev,keap language:PHP,ok,4,,4,heldout
+gh:teodortalov/Infusionsoft,github,teodortalov/Infusionsoft,,0,2013-10-30,master,infusionsoft language:PHP,ok,5,,5,dev
+gh:timairey/Infusionsoft-API,github,timairey/Infusionsoft-API,Silverstripe Infusionsoft API and form generator,0,2015-09-04,master,infusionsoft language:PHP,ok,77,,31,dev
+gh:upwebdesign/infusionsoft-socialite,github,upwebdesign/infusionsoft-socialite,,0,2022-02-05,main,infusionsoft language:PHP,ok,4,,4,dev
+gh:upwebdesign/laravel-infusionsoft,github,upwebdesign/laravel-infusionsoft,Laravel 5 Port of the Infusionsoft SDK,2,2023-12-03,master,infusionsoft language:PHP,ok,10,,10,dev
+gh:venveo/craft-oauth-infusionsoft,github,venveo/craft-oauth-infusionsoft,OAuth provider from Venveo OAuth Client,0,2021-03-26,master,infusionsoft language:PHP,ok,2,,2,heldout
+gh:vrundakansara/connects-infusionsoft-gg,github,vrundakansara/connects-infusionsoft-gg,,1,2016-01-04,master,infusionsoft language:PHP,ok,6,,4,heldout
+gh:wesnick/infusionsoft,github,wesnick/infusionsoft,PSR-2 compatible Infusionsoft API client,0,2015-03-18,master,infusionsoft language:PHP,ok,69,,68,dev
+gh:wildsurfer/infusionsoft-sync,github,wildsurfer/infusionsoft-sync,,4,2014-11-27,master,infusionsoft language:PHP,ok,9,,8,heldout
+gh:wildsurfer/silex-provider-infusionsoft-sync,github,wildsurfer/silex-provider-infusionsoft-sync,,0,2021-04-16,master,infusionsoft language:PHP,ok,3,,2,dev
+gh:wordpressintegration/wordpress-to-infusionsoft,github,wordpressintegration/wordpress-to-infusionsoft,Save Lead form information in infusionsoft,0,2020-01-21,master,infusionsoft language:PHP,ok,16,,6,dev
+gh:wp-plugins/analytics-connect-google-analytics-ecommerce-for-infusionsoft,github,wp-plugins/analytics-connect-google-analytics-ecommerce-for-infusionsoft,WordPress.org Plugin Mirror,0,2015-08-09,master,infusionsoft language:PHP,ok,2,,2,dev
+gh:wp-plugins/email-open-tracking-for-infusionsoft,github,wp-plugins/email-open-tracking-for-infusionsoft,WordPress.org Plugin Mirror,0,2015-11-30,master,infusionsoft language:PHP,ok,9,,5,dev
+gh:wp-plugins/gg-infucaptcha-recaptcha-for-infusionsoft,github,wp-plugins/gg-infucaptcha-recaptcha-for-infusionsoft,WordPress.org Plugin Mirror,0,2015-04-29,master,infusionsoft language:PHP,ok,3,,1,dev
+gh:wp-plugins/icontact-infusionsoft-from-popup,github,wp-plugins/icontact-infusionsoft-from-popup,WordPress.org Plugin Mirror,0,2015-03-28,master,infusionsoft language:PHP,ok,13,,1,dev
+gh:wp-plugins/infusionsoft-affiliates,github,wp-plugins/infusionsoft-affiliates,WordPress.org Plugin Mirror,0,2015-02-08,master,infusionsoft language:PHP,ok,4,,3,dev
+gh:wp-plugins/infusionsoft-sdk,github,wp-plugins/infusionsoft-sdk,WordPress.org Plugin Mirror,0,2015-03-26,master,infusionsoft language:PHP,ok,174,,173,dev
+gh:wp-plugins/infusionsoft-web-tracker,github,wp-plugins/infusionsoft-web-tracker,WordPress.org Plugin Mirror,0,2015-01-26,master,infusionsoft language:PHP,ok,37,,3,dev
+gh:wp-plugins/novak-solutions-javascript-infusionsoft-webform-plugin,github,wp-plugins/novak-solutions-javascript-infusionsoft-webform-plugin,WordPress.org Plugin Mirror,0,2015-02-08,master,infusionsoft language:PHP,ok,1,,1,dev
+gh:wp-plugins/pmpro-infusionsoft,github,wp-plugins/pmpro-infusionsoft,WordPress.org Plugin Mirror,0,2015-02-11,master,infusionsoft language:PHP,ok,4,,3,dev
+gh:wp-plugins/surbma-infusionsoft-shortcode,github,wp-plugins/surbma-infusionsoft-shortcode,WordPress.org Plugin Mirror,0,2015-04-03,master,infusionsoft language:PHP,ok,1,,1,dev
+gh:wpremiumdev/autoresponder,github,wpremiumdev/autoresponder,"Auto subscribe to campaign monitor, constant contact, getresponse, icontact, inf",0,2016-08-12,master,infusionsoft language:PHP,ok,121,,6,heldout
+pkg:adachsoft/secrets-keeper,packagist,adachsoft/secrets-keeper,"Framework-independent core for secure, audited secret management and credential ",56,,,search:keap,ok,104,v0.2.3,6,dev
+pkg:adachsoft/secrets-keeper-tool,packagist,adachsoft/secrets-keeper-tool,Expose Secrets Keeper access requests and grant-backed operations as an AI tool.,62,,,search:keap,ok,20,v0.1.0,1,dev
+pkg:adespresso/oauth2-infusionsoft,packagist,adespresso/oauth2-infusionsoft,Infusionsoft OAuth 2 Client Provider for The PHP League OAuth2-Client package,2050,,,search:infusionsoft,ok,3,v0.1.1,3,heldout
+pkg:contrive/playz-infusionsoft-integration,packagist,contrive/playz-infusionsoft-integration,,19,,,dependent:infusionsoft/php-sdk,ok,212,v1.4,4,heldout
+pkg:darkgoldblade01/infusionsoft,packagist,darkgoldblade01/infusionsoft,Infusionsoft PHP API - an easy to use version of the PHP Infusionsoft API using ,39,,,search:infusionsoft,ok,9,v0.0.3.1,9,heldout
+pkg:djaxho/laravel-infusionsoft-oauth2,packagist,djaxho/laravel-infusionsoft-oauth2,Laravel package to facilitate the use of the Infusionsoft API using OAUTH2,423,,,dependent:infusionsoft/php-sdk,ok,10,1.1.0,8,dev
+pkg:dmitrychurkin/keap,packagist,dmitrychurkin/keap,Keap REST API Client for Laravel,0,,,dependent:keap/keap-sdk,ok,39,v1.0.3,34,heldout
+pkg:dpt/mcp-rector-warm,packagist,dpt/mcp-rector-warm,Warm-process MCP server for Rector. Keeps the Rector container bootstrapped acro,15196,,,search:keap,ok,134,v0.13.0,1,dev
+pkg:infusionsoft/php-sdk,packagist,infusionsoft/php-sdk,PHP SDK for the Infusionsoft,2327923,,,search:infusionsoft,ok,69,1.6.8,68,heldout
+pkg:jakedewitt87/php-isdk-php7,packagist,jakedewitt87/php-isdk-php7,The Unofficial Infusionsoft API PHP SDK for PHP 7.,272,,,search:infusionsoft,ok,64,1.0.0,3,dev
+pkg:jeeglo/email-service-sdk,packagist,jeeglo/email-service-sdk,Uniform SDK to integrate with popular marketing email services.,3542,,,dependent:infusionsoft/php-sdk,ok,34,2.0.6,2,heldout
+pkg:keap/keap-sdk,packagist,keap/keap-sdk,Keap Public API Documentation,1933,,,search:keap,ok,441,2.0.29,440,dev
+pkg:keapgeek/laravel-keap,packagist,keapgeek/laravel-keap,Laravel Package for accessing the Keap REST API (v1/v2),9440,,,search:infusionsoft,ok,80,1.4.0,80,heldout
+pkg:kodeio/keap-isdk,packagist,kodeio/keap-isdk,The unofficial Infusionsoft API PHP old SDK,11,,,search:infusionsoft,ok,37,1.9.1,2,dev
+pkg:laravel7/infusionsoft-php-sdk,packagist,laravel7/infusionsoft-php-sdk,PHP SDK for the Infusionsoft,5,,,search:infusionsoft,ok,69,1.4.9,68,dev
+pkg:luongtran/infusionsoft,packagist,luongtran/infusionsoft,Beta PHP SDK for the Infusionsoft,6,,,search:infusionsoft,ok,56,1.0.0,40,dev
+pkg:luongtran/infusionsoft-php,packagist,luongtran/infusionsoft-php,Beta PHP SDK for the Infusionsoft,18,,,search:infusionsoft,ok,51,1.1.2,50,heldout
+pkg:lzanette/infusionsoft-php,packagist,lzanette/infusionsoft-php,PHP SDK for the Infusionsoft,9,,,search:infusionsoft,ok,69,1.4.9,68,dev
+pkg:novaksolutions/infusionsoft-rest-php-sdk,packagist,novaksolutions/infusionsoft-rest-php-sdk,An easy to use SDK for Infusionsoft's API (REST API),202,,,search:infusionsoft,ok,33,v0.0.1-alpha,32,dev
+pkg:opcodespace/infusionsoft-connector,packagist,opcodespace/infusionsoft-connector,Infusionsoft connector in wordpress,6,,,dependent:infusionsoft/php-sdk,ok,2,v1.0.4,2,dev
+pkg:p2flux/sdk-php,packagist,p2flux/sdk-php,P2Flux payment execution client. Your application keeps the subscription lifecyc,396,,,search:keap,ok,35,v0.17.0,1,dev
+pkg:playerarm123/laravel-workflow-kit,packagist,playerarm123/laravel-workflow-kit,"The rules, generators and checks that keep every Laravel project built the same ",279,,,search:keap,ok,330,v0.3.1,2,dev
+pkg:railroad-infusionsoft/infusionsoft-xml-isdk,packagist,railroad-infusionsoft/infusionsoft-xml-isdk,An updated infusionsoft xml iSDK for php 7.,51678,,,search:infusionsoft,ok,35,1.0.0,3,dev
+pkg:rieznyk/laravel-infusionsoft,packagist,rieznyk/laravel-infusionsoft,This package provides port of the Infusionsoft SDK utilizing Laravel fascades.,6,,,dependent:infusionsoft/php-sdk,ok,7,4.0.0,7,heldout
+pkg:ryanlholt/infused,packagist,ryanlholt/infused,Infusionsoft companion for Laravel,1,,,dependent:infusionsoft/php-sdk,ok,9,v0.2.0-beta,8,dev
+pkg:s1mple/infusionsoft-php-sdk,packagist,s1mple/infusionsoft-php-sdk,A s1mpler Infusionsoft SDK for PHP with Laravel 4.2 support.,30,,,search:infusionsoft,ok,324,v1.3,318,dev
+pkg:sairiz/infusionsoft,packagist,sairiz/infusionsoft,Infusionsoft Official iSDK Wrapper for Laravel 4,94,,,search:infusionsoft,ok,7,1.0.1,5,dev
+pkg:shardj/zendframework1-php7.2,packagist,shardj/zendframework1-php7.2,Zend Framework 1. The aim is to keep ZF1 working with the latest PHP versions,56838,,,search:keap,ok,2236,1.28.0,1,dev
+pkg:shardj/zf1-future,packagist,shardj/zf1-future,Zend Framework 1. The aim is to keep ZF1 working with the latest PHP versions,5283007,,,search:keap,ok,2236,1.28.0,1,dev
+pkg:spiral/app-keeper,packagist,spiral/app-keeper,Spiral Skeleton Application - Keeper,1053,,,search:keap,ok,109,v0.8.1,1,dev
+pkg:tearoom1/kirby-content-watch,packagist,tearoom1/kirby-content-watch,Kirby plugin that allows you to keep track of what has been changed and by whom.,1570,,,search:keap,ok,39,4.1.1,14,dev
+pkg:theapiguys/api-helpers,packagist,theapiguys/api-helpers,"Helpers for Harvest, Asana and Infusionsoft APIs, standardizing some common task",49,,,search:infusionsoft,ok,4,v0.1.1,1,heldout
+pkg:theapiguys/infusionsoft-rate-limiter,packagist,theapiguys/infusionsoft-rate-limiter,This package extends Infusionsoft PHP client to handle rate limiting headers and,53,,,dependent:infusionsoft/php-sdk,ok,9,1.0.5,9,dev
+pkg:upwebdesign/infusionsoft-socialite,packagist,upwebdesign/infusionsoft-socialite,Infusionsoft OAuth2 Provider for Laravel Socialite,4,,,search:infusionsoft,ok,4,v1.0.1,4,dev
+pkg:upwebdesign/laravel-infusionsoft,packagist,upwebdesign/laravel-infusionsoft,This package provides port of the Infusionsoft SDK utilizing Laravel fascades.,52228,,,dependent:infusionsoft/php-sdk,ok,10,v4.2.0,10,heldout
+pkg:venveo/oauth-infusionsoft,packagist,venveo/oauth-infusionsoft,Infusionsoft provider for Venveo OAuth Client,347,,,search:infusionsoft,ok,2,1.0.1,2,dev
+pkg:wickedreports/old-php-isdk,packagist,wickedreports/old-php-isdk,The unofficial Infusionsoft API PHP SDK,15338,,,search:infusionsoft,ok,51,1.9.3,4,dev
+pkg:wildsurfer/infusionsoft-sync,packagist,wildsurfer/infusionsoft-sync,,25,,,search:infusionsoft,ok,9,v0.2.1,8,dev
+pkg:wildsurfer/silex-provider-infusionsoft-sync,packagist,wildsurfer/silex-provider-infusionsoft-sync,,18,,,search:infusionsoft,ok,3,v0.1.2,2,heldout
+pkg:woodynadobhar/infusionsoft,packagist,woodynadobhar/infusionsoft,A port of Infusionsoft's PHP SDK to composer package for Laravel 4,90,,,search:infusionsoft,ok,41,v1.0,5,dev
+wp:advanced-form-integration,wordpress.org,advanced-form-integration,Advanced Form Integration — Connect Forms to 300+ Apps,9000,2026-12-18,https://downloads.wordpress.org/plugin/advanced-form-integration.2.13.3.zip,keap,ok,1165,,5,heldout
+wp:affiliates-manager,wordpress.org,affiliates-manager,Affiliates Manager,7000,2026-11-03,https://downloads.wordpress.org/plugin/affiliates-manager.2.9.57.zip,infusionsoft,ok,167,,1,dev
+wp:apm-child,wordpress.org,apm-child,APM Child,40,2026-10-08,https://downloads.wordpress.org/plugin/apm-child.zip,infusionsoft,ok,57,,3,dev
+wp:auto-fill-infusionsoft-forms,wordpress.org,auto-fill-infusionsoft-forms,Auto-Fill Infusionsoft Forms,30,2024-07-03,https://downloads.wordpress.org/plugin/auto-fill-infusionsoft-forms.zip,infusionsoft,ok,2,,1,heldout
+wp:cf7-infusionsoft,wordpress.org,cf7-infusionsoft,"Integration for Keap/infusionsoft and Contact Form 7, WPForms, Elementor, Formid",200,2026-12-15,https://downloads.wordpress.org/plugin/cf7-infusionsoft.1.2.4.zip,infusionsoft,ok,23,,19,dev
+wp:contact-form-7-infusionsoft-add-on,wordpress.org,contact-form-7-infusionsoft-add-on,Contact Form 7 &#8211; InfusionSoft Add-on,200,2015-09-02,https://downloads.wordpress.org/plugin/contact-form-7-infusionsoft-add-on.zip,infusionsoft,ok,39,,7,heldout
+wp:cts-infusionsoft-form-shortcode,wordpress.org,cts-infusionsoft-form-shortcode,CTS InfusionSoft Form Shortcode,10,2013-12-12,https://downloads.wordpress.org/plugin/cts-infusionsoft-form-shortcode.1.1.zip,infusionsoft,ok,1,,1,heldout
+wp:easylink-automations,wordpress.org,easylink-automations,"Send Data from any wp form to Google Sheets, Mailchimp, Notion, Slack &amp; More",10,2026-09-22,https://downloads.wordpress.org/plugin/easylink-automations.1.2.2.zip,keap,ok,267,,2,dev
+wp:featured-images-for-rss-feeds,wordpress.org,featured-images-for-rss-feeds,Featured Images in RSS for Mailchimp &amp; More,20000,2026-11-09,https://downloads.wordpress.org/plugin/featured-images-for-rss-feeds.1.7.5.zip,infusionsoft,ok,152,,1,dev
+wp:formlift,wordpress.org,formlift,FormLift for Keap (Legacy) Web Forms,300,2026-05-20,https://downloads.wordpress.org/plugin/formlift.7.6.zip,infusionsoft,ok,53,,19,heldout
+wp:fusedesk,wordpress.org,fusedesk,FuseDesk,40,2026-03-26,https://downloads.wordpress.org/plugin/fusedesk.6.8.1.zip,infusionsoft,ok,12,,2,dev
+wp:fusewp,wordpress.org,fusewp,FuseWP &#8211; WordPress User Sync to Email List &amp; Marketing Automation (Mai,2000,2026-11-30,https://downloads.wordpress.org/plugin/fusewp.1.1.27.2.zip,infusionsoft,ok,297,,5,dev
+wp:gf-infusionsoft,wordpress.org,gf-infusionsoft,WP Gravity Forms Keap/Infusionsoft,300,2026-12-16,https://downloads.wordpress.org/plugin/gf-infusionsoft.1.2.9.zip,infusionsoft,ok,22,,18,dev
+wp:gg-infucaptcha-recaptcha-for-infusionsoft,wordpress.org,gg-infucaptcha-recaptcha-for-infusionsoft,GG Infucaptcha reCaptcha for Infusionsoft,40,2017-01-09,https://downloads.wordpress.org/plugin/gg-infucaptcha-recaptcha-for-infusionsoft.zip,infusionsoft,ok,3,,1,dev
+wp:grooveally,wordpress.org,grooveally,GrooveAlly for Infusionsoft,0,2016-09-20,https://downloads.wordpress.org/plugin/grooveally.1.0.0.zip,infusionsoft,ok,11,,6,dev
+wp:infusionsoft-affiliates,wordpress.org,infusionsoft-affiliates,Infusionsoft Affiliates,10,2014-07-07,https://downloads.wordpress.org/plugin/infusionsoft-affiliates.2.4.zip,infusionsoft,ok,4,,3,heldout
+wp:infusionsoft-exit-optin,wordpress.org,infusionsoft-exit-optin,Infusionsoft Exit Optin,10,2014-12-18,https://downloads.wordpress.org/plugin/infusionsoft-exit-optin.1.0.4.zip,infusionsoft,ok,3,,2,dev
+wp:infusionsoft-official-opt-in-forms,wordpress.org,infusionsoft-official-opt-in-forms,Keap Official Opt-in Forms,1000,2025-03-31,https://downloads.wordpress.org/plugin/infusionsoft-official-opt-in-forms.zip,infusionsoft,ok,103,,19,dev
+wp:infusionsoft-one-click-upsell,wordpress.org,infusionsoft-one-click-upsell,Infusionsoft One-click Upsell,10,2014-12-18,https://downloads.wordpress.org/plugin/infusionsoft-one-click-upsell.2.2.4.zip,infusionsoft,ok,3,,3,dev
+wp:infusionsoft-sdk,wordpress.org,infusionsoft-sdk,Infusionsoft SDK,100,2019-06-07,https://downloads.wordpress.org/plugin/infusionsoft-sdk.1.0.13.zip,infusionsoft,ok,185,,184,dev
+wp:infusionsoft-web-form-javascript,wordpress.org,infusionsoft-web-form-javascript,Infusionsoft Web Form JavaScript,40,2014-12-18,https://downloads.wordpress.org/plugin/infusionsoft-web-form-javascript.1.1.1.zip,infusionsoft,ok,1,,1,dev
+wp:infusionsoft-web-form-widget,wordpress.org,infusionsoft-web-form-widget,Infusionsoft Web Form Widget,10,2010-03-31,https://downloads.wordpress.org/plugin/infusionsoft-web-form-widget.1.0.2.zip,infusionsoft,ok,7,,6,dev
+wp:ipg-intelligent-page-generator,wordpress.org,ipg-intelligent-page-generator,IPG — Intelligent Page Generator,0,2026-11-28,https://downloads.wordpress.org/plugin/ipg-intelligent-page-generator.2.6.6.zip,keap,ok,2,,1,dev
+wp:mailoptin,wordpress.org,mailoptin,"MailOptin &#8211; Popup, Optin Forms &amp; Email Newsletters for Mailchimp, HubS",10000,2026-11-14,https://downloads.wordpress.org/plugin/mailoptin.1.2.78.8.zip,infusionsoft,ok,887,,7,dev
+wp:myvitalassistant,wordpress.org,myvitalassistant,MyVitalAssistant,0,2026-12-16,https://downloads.wordpress.org/plugin/myvitalassistant.1.6.64.zip,keap,ok,16,,6,dev
+wp:oauth-proxy-service,wordpress.org,oauth-proxy-service,Infusionsoft Proxy Service,10,2020-08-07,https://downloads.wordpress.org/plugin/oauth-proxy-service.zip,infusionsoft,ok,3,,3,dev
+wp:popupally,wordpress.org,popupally,PopupAlly,2000,2026-05-28,https://downloads.wordpress.org/plugin/popupally.2.1.7.zip,infusionsoft,ok,43,,1,heldout
+wp:post-to-infusionsoft,wordpress.org,post-to-infusionsoft,Post to infusionsoft,10,2020-01-13,https://downloads.wordpress.org/plugin/post-to-infusionsoft.zip,infusionsoft,ok,17,,6,dev
+wp:quillforms,wordpress.org,quillforms,"Quill Forms | Conversational Multi Step Forms, Surveys &amp; quizzes",3000,2026-12-14,https://downloads.wordpress.org/plugin/quillforms.5.7.8.zip,keap,ok,351,,1,heldout
+wp:sumome,wordpress.org,sumome,Website Pop-up Builder by BDOW! (formerly Sumo): Pop-ups + forms for email opt-i,10000,2026-10-19,https://downloads.wordpress.org/plugin/sumome.1.45.zip,infusionsoft,ok,11,,1,heldout
+wp:surbma-infusionsoft-shortcode,wordpress.org,surbma-infusionsoft-shortcode,Surbma | Infusionsoft Shortcode,10,2026-06-22,https://downloads.wordpress.org/plugin/surbma-infusionsoft-shortcode.2.0.2.zip,infusionsoft,ok,1,,1,heldout
+wp:systasis-gf-infusionsoft-feed,wordpress.org,systasis-gf-infusionsoft-feed,Gravity Forms Keap Feed,100,2026-08-03,https://downloads.wordpress.org/plugin/systasis-gf-infusionsoft-feed.3.1.zip,infusionsoft,ok,13,,13,dev
+wp:uncanny-automator,wordpress.org,uncanny-automator,"Uncanny Automator – MCP Server + Automation &#8211; Connect Claude, ChatGPT &amp",40000,2026-12-17,https://downloads.wordpress.org/plugin/uncanny-automator.8.3.0.zip,keap,ok,5149,,19,dev
+wp:wordpress-popup,wordpress.org,wordpress-popup,"Hustle &#8211; Email Marketing, Lead Generation, Optins, Popups",80000,2026-12-09,https://downloads.wordpress.org/plugin/wordpress-popup.7.8.14.7.zip,infusionsoft,ok,694,,20,dev
+wp:wp-fusion-lite,wordpress.org,wp-fusion-lite,WP Fusion Lite &#8211; Marketing Automation and CRM Integration for WordPress,4000,2026-11-20,https://downloads.wordpress.org/plugin/wp-fusion-lite.3.48.3.zip,infusionsoft,ok,264,,15,heldout
+wp:wp-infusionsoft,wordpress.org,wp-infusionsoft,WP InfusionSoft,10,2010-07-23,https://downloads.wordpress.org/plugin/wp-infusionsoft.1.0.0.zip,infusionsoft,ok,2,,2,heldout
+wp:wp-infusionsoft-woocommerce,wordpress.org,wp-infusionsoft-woocommerce,WP Keap/Infusionsoft WooCommerce Plugin,30,2026-12-15,https://downloads.wordpress.org/plugin/wp-infusionsoft-woocommerce.1.2.1.zip,infusionsoft,ok,21,,3,dev
+wp:wp-marketing-automations,wordpress.org,wp-marketing-automations,FunnelKit Automations &#8211; Email Marketing Automation and CRM for WordPress &,20000,2026-12-16,https://downloads.wordpress.org/plugin/wp-marketing-automations.3.10.0.1.zip,infusionsoft,ok,995,,2,dev

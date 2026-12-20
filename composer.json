@@ -1,0 +1,46 @@
+{
+    "name": "atokim4/keap-xmlrpc-exit",
+    "description": "Move Keap (Infusionsoft) XML-RPC integrations to REST v2: infusionsoft/php-sdk compatible shim, method atlas and keap-doctor scanner.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "keap",
+        "infusionsoft",
+        "xml-rpc",
+        "rest",
+        "migration"
+    ],
+    "require": {
+        "php": ">=8.3",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "infusionsoft/php-sdk": "^1.6",
+        "keap/keap-sdk": "^2.0",
+        "php-http/message-factory": "^1.1",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^11.5",
+        "symfony/yaml": "^7.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "KeapExit\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "KeapExit\\Tests\\": "tests/"
+        }
+    },
+    "bin": [
+        "bin/keap-doctor"
+    ],
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    },
+    "minimum-stability": "stable"
+}

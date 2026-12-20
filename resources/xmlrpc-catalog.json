@@ -1,0 +1,2076 @@
+{
+    "generated_by": "scripts/build-catalog.php",
+    "sources": [
+        "infusionsoft/php-sdk 1.6.8",
+        "PHP-iSDK (Infusionsoft, src/isdk.php)"
+    ],
+    "methods": [
+        {
+            "method": "APIAffiliateService.affClawbacks",
+            "service": "APIAffiliateService",
+            "name": "affClawbacks",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "AffiliateService::affClawbacks",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateService.php:15"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::affClawbacks",
+                    "source": "PHP-iSDK src/isdk.php:1024"
+                }
+            ]
+        },
+        {
+            "method": "APIAffiliateService.affCommissions",
+            "service": "APIAffiliateService",
+            "name": "affCommissions",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "AffiliateService::affCommissions",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateService.php:26"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::affCommissions",
+                    "source": "PHP-iSDK src/isdk.php:1037"
+                }
+            ]
+        },
+        {
+            "method": "APIAffiliateService.affPayouts",
+            "service": "APIAffiliateService",
+            "name": "affPayouts",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "AffiliateService::affPayouts",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateService.php:46"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::affPayouts",
+                    "source": "PHP-iSDK src/isdk.php:1049"
+                }
+            ]
+        },
+        {
+            "method": "APIAffiliateService.affRunningTotals",
+            "service": "APIAffiliateService",
+            "name": "affRunningTotals",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "AffiliateService::affRunningTotals",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateService.php:55"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::affRunningTotals",
+                    "source": "PHP-iSDK src/isdk.php:1060"
+                }
+            ]
+        },
+        {
+            "method": "APIAffiliateService.affSummary",
+            "service": "APIAffiliateService",
+            "name": "affSummary",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "AffiliateService::affSummary",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateService.php:66"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::affSummary",
+                    "source": "PHP-iSDK src/isdk.php:1072"
+                }
+            ]
+        },
+        {
+            "method": "APIEmailService.addEmailTemplate",
+            "service": "APIEmailService",
+            "name": "addEmailTemplate",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "APIEmailService::addEmailTemplate",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/APIEmailService.php:23"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::addEmailTemplate",
+                    "source": "PHP-iSDK src/isdk.php:936"
+                }
+            ]
+        },
+        {
+            "method": "APIEmailService.attachEmail",
+            "service": "APIEmailService",
+            "name": "attachEmail",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "APIEmailService::attachEmail",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/APIEmailService.php:45"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::attachEmail",
+                    "source": "PHP-iSDK src/isdk.php:857"
+                }
+            ]
+        },
+        {
+            "method": "APIEmailService.createEmailTemplate",
+            "service": "APIEmailService",
+            "name": "createEmailTemplate",
+            "aliases": [
+                {
+                    "client": "isdk",
+                    "call": "iSDK::createEmailTemplate",
+                    "source": "PHP-iSDK src/isdk.php:916"
+                }
+            ]
+        },
+        {
+            "method": "APIEmailService.getAvailableMergeFields",
+            "service": "APIEmailService",
+            "name": "getAvailableMergeFields",
+            "aliases": [
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getAvailableMergeFields",
+                    "source": "PHP-iSDK src/isdk.php:865"
+                }
+            ]
+        },
+        {
+            "method": "APIEmailService.getEmailTemplate",
+            "service": "APIEmailService",
+            "name": "getEmailTemplate",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "APIEmailService::getEmailTemplate",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/APIEmailService.php:54"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getEmailTemplate",
+                    "source": "PHP-iSDK src/isdk.php:943"
+                }
+            ]
+        },
+        {
+            "method": "APIEmailService.getOptStatus",
+            "service": "APIEmailService",
+            "name": "getOptStatus",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "APIEmailService::getOptStatus",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/APIEmailService.php:63"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::optStatus",
+                    "source": "PHP-iSDK src/isdk.php:987"
+                }
+            ]
+        },
+        {
+            "method": "APIEmailService.optIn",
+            "service": "APIEmailService",
+            "name": "optIn",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "APIEmailService::optIn",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/APIEmailService.php:73"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::optIn",
+                    "source": "PHP-iSDK src/isdk.php:999"
+                }
+            ]
+        },
+        {
+            "method": "APIEmailService.optOut",
+            "service": "APIEmailService",
+            "name": "optOut",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "APIEmailService::optOut",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/APIEmailService.php:83"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::optOut",
+                    "source": "PHP-iSDK src/isdk.php:1009"
+                }
+            ]
+        },
+        {
+            "method": "APIEmailService.sendEmail",
+            "service": "APIEmailService",
+            "name": "sendEmail",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "APIEmailService::sendEmail",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/APIEmailService.php:100"
+                },
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "APIEmailService::sendTemplate",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/APIEmailService.php:110"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::sendEmail",
+                    "source": "PHP-iSDK src/isdk.php:883"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::sendTemplate",
+                    "source": "PHP-iSDK src/isdk.php:895"
+                }
+            ]
+        },
+        {
+            "method": "APIEmailService.updateEmailTemplate",
+            "service": "APIEmailService",
+            "name": "updateEmailTemplate",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "APIEmailService::updateEmailTemplate",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/APIEmailService.php:130"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::updateEmailTemplate",
+                    "source": "PHP-iSDK src/isdk.php:979"
+                }
+            ]
+        },
+        {
+            "method": "AffiliateProgramService.getAffiliatePrograms",
+            "service": "AffiliateProgramService",
+            "name": "getAffiliatePrograms",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "AffiliateProgramService::getAffiliatePrograms",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateProgramService.php:30"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getAffiliatePrograms",
+                    "source": "PHP-iSDK src/isdk.php:1608"
+                }
+            ]
+        },
+        {
+            "method": "AffiliateProgramService.getAffiliatesByProgram",
+            "service": "AffiliateProgramService",
+            "name": "getAffiliatesByProgram",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "AffiliateProgramService::getAffiliatesByProgram",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateProgramService.php:13"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getAffiliatesByProgram",
+                    "source": "PHP-iSDK src/isdk.php:1590"
+                }
+            ]
+        },
+        {
+            "method": "AffiliateProgramService.getProgramsForAffiliate",
+            "service": "AffiliateProgramService",
+            "name": "getProgramsForAffiliate",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "AffiliateProgramService::getProgramsForAffiliate",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateProgramService.php:22"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getProgramsForAffiliate",
+                    "source": "PHP-iSDK src/isdk.php:1600"
+                }
+            ]
+        },
+        {
+            "method": "AffiliateProgramService.getResourcesForAffiliateProgram",
+            "service": "AffiliateProgramService",
+            "name": "getResourcesForAffiliateProgram",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "AffiliateProgramService::getResourcesForAffiliateProgram",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateProgramService.php:39"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getResourcesForAffiliateProgram",
+                    "source": "PHP-iSDK src/isdk.php:1618"
+                }
+            ]
+        },
+        {
+            "method": "AffiliateService.getRedirectLinksForAffiliate",
+            "service": "AffiliateService",
+            "name": "getRedirectLinksForAffiliate",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "AffiliateService::getRedirectLinksForAffiliate",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateService.php:35"
+                }
+            ]
+        },
+        {
+            "method": "ContactService.add",
+            "service": "ContactService",
+            "name": "add",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ContactService::add",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:13"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::addCon",
+                    "source": "PHP-iSDK src/isdk.php:233"
+                }
+            ]
+        },
+        {
+            "method": "ContactService.addToCampaign",
+            "service": "ContactService",
+            "name": "addToCampaign",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ContactService::addToCampaign",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:33"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::campAssign",
+                    "source": "PHP-iSDK src/isdk.php:305"
+                }
+            ]
+        },
+        {
+            "method": "ContactService.addToGroup",
+            "service": "ContactService",
+            "name": "addToGroup",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ContactService::addToGroup",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:43"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::grpAssign",
+                    "source": "PHP-iSDK src/isdk.php:285"
+                }
+            ]
+        },
+        {
+            "method": "ContactService.addWithDupCheck",
+            "service": "ContactService",
+            "name": "addWithDupCheck",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ContactService::addWithDupCheck",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:143"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::addWithDupCheck",
+                    "source": "PHP-iSDK src/isdk.php:1211"
+                }
+            ]
+        },
+        {
+            "method": "ContactService.applyActivityHistoryTemplate",
+            "service": "ContactService",
+            "name": "applyActivityHistoryTemplate",
+            "aliases": [
+                {
+                    "client": "isdk",
+                    "call": "iSDK::applyActivityHistoryTemplate",
+                    "source": "PHP-iSDK src/isdk.php:378"
+                }
+            ]
+        },
+        {
+            "method": "ContactService.findByEmail",
+            "service": "ContactService",
+            "name": "findByEmail",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ContactService::findByEmail",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:63"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::findByEmail",
+                    "source": "PHP-iSDK src/isdk.php:265"
+                }
+            ]
+        },
+        {
+            "method": "ContactService.getCampaigneeStepDetails",
+            "service": "ContactService",
+            "name": "getCampaigneeStepDetails",
+            "aliases": [
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getCampaigneeStepDetails",
+                    "source": "PHP-iSDK src/isdk.php:327"
+                }
+            ]
+        },
+        {
+            "method": "ContactService.getNextCampaignStep",
+            "service": "ContactService",
+            "name": "getNextCampaignStep",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ContactService::getNextCampaignStep",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:53"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getNextCampaignStep",
+                    "source": "PHP-iSDK src/isdk.php:316"
+                }
+            ]
+        },
+        {
+            "method": "ContactService.linkContacts",
+            "service": "ContactService",
+            "name": "linkContacts",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ContactService::linkContacts",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:164"
+                }
+            ]
+        },
+        {
+            "method": "ContactService.load",
+            "service": "ContactService",
+            "name": "load",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ContactService::load",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:73"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::loadCon",
+                    "source": "PHP-iSDK src/isdk.php:275"
+                }
+            ]
+        },
+        {
+            "method": "ContactService.merge",
+            "service": "ContactService",
+            "name": "merge",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ContactService::merge",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:23"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::mergeCon",
+                    "source": "PHP-iSDK src/isdk.php:256"
+                }
+            ]
+        },
+        {
+            "method": "ContactService.pauseCampaign",
+            "service": "ContactService",
+            "name": "pauseCampaign",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ContactService::pauseCampaign",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:83"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::campPause",
+                    "source": "PHP-iSDK src/isdk.php:358"
+                }
+            ]
+        },
+        {
+            "method": "ContactService.removeFromCampaign",
+            "service": "ContactService",
+            "name": "removeFromCampaign",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ContactService::removeFromCampaign",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:93"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::campRemove",
+                    "source": "PHP-iSDK src/isdk.php:348"
+                }
+            ]
+        },
+        {
+            "method": "ContactService.removeFromGroup",
+            "service": "ContactService",
+            "name": "removeFromGroup",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ContactService::removeFromGroup",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:103"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::grpRemove",
+                    "source": "PHP-iSDK src/isdk.php:295"
+                }
+            ]
+        },
+        {
+            "method": "ContactService.rescheduleCampaignStep",
+            "service": "ContactService",
+            "name": "rescheduleCampaignStep",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ContactService::rescheduleCampaignStep",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:123"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::rescheduleCampaignStep",
+                    "source": "PHP-iSDK src/isdk.php:338"
+                }
+            ]
+        },
+        {
+            "method": "ContactService.resumeCampaignForContact",
+            "service": "ContactService",
+            "name": "resumeCampaignForContact",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ContactService::resumeCampaignForContact",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:113"
+                }
+            ]
+        },
+        {
+            "method": "ContactService.runActionSequence",
+            "service": "ContactService",
+            "name": "runActionSequence",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ContactService::runActionSequence",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:133"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::runAS",
+                    "source": "PHP-iSDK src/isdk.php:368"
+                }
+            ]
+        },
+        {
+            "method": "ContactService.update",
+            "service": "ContactService",
+            "name": "update",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ContactService::update",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:153"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::updateCon",
+                    "source": "PHP-iSDK src/isdk.php:247"
+                }
+            ]
+        },
+        {
+            "method": "CreditCardSubmissionService.requestCreditCardId",
+            "service": "CreditCardSubmissionService",
+            "name": "requestCreditCardId",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "CreditCardSubmissionService::requestCreditCardId",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/CreditCardSubmissionService.php:23"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::requestCreditCardId",
+                    "source": "PHP-iSDK src/isdk.php:1561"
+                }
+            ]
+        },
+        {
+            "method": "CreditCardSubmissionService.requestSubmissionToken",
+            "service": "CreditCardSubmissionService",
+            "name": "requestSubmissionToken",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "CreditCardSubmissionService::requestCcSubmissionToken",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/CreditCardSubmissionService.php:13"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::requestCcSubmissionToken",
+                    "source": "PHP-iSDK src/isdk.php:1550"
+                }
+            ]
+        },
+        {
+            "method": "DataService.add",
+            "service": "DataService",
+            "name": "add",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DataService::add",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:14"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::dsAdd",
+                    "source": "PHP-iSDK src/isdk.php:400"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::dsAddWithImage",
+                    "source": "PHP-iSDK src/isdk.php:409"
+                }
+            ]
+        },
+        {
+            "method": "DataService.addCustomField",
+            "service": "DataService",
+            "name": "addCustomField",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DataService::addCustomField",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:97"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::addCustomField",
+                    "source": "PHP-iSDK src/isdk.php:508"
+                }
+            ]
+        },
+        {
+            "method": "DataService.authenticateUser",
+            "service": "DataService",
+            "name": "authenticateUser",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DataService::authenticateUser",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:107"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::authenticateUser",
+                    "source": "PHP-iSDK src/isdk.php:519"
+                }
+            ]
+        },
+        {
+            "method": "DataService.count",
+            "service": "DataService",
+            "name": "count",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DataService::count",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:85"
+                }
+            ]
+        },
+        {
+            "method": "DataService.delete",
+            "service": "DataService",
+            "name": "delete",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DataService::delete",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:46"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::dsDelete",
+                    "source": "PHP-iSDK src/isdk.php:418"
+                }
+            ]
+        },
+        {
+            "method": "DataService.echo",
+            "service": "DataService",
+            "name": "echo",
+            "aliases": [
+                {
+                    "client": "isdk",
+                    "call": "iSDK::appEcho",
+                    "source": "PHP-iSDK src/isdk.php:137"
+                }
+            ]
+        },
+        {
+            "method": "DataService.findByField",
+            "service": "DataService",
+            "name": "findByField",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DataService::findByField",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:60"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::dsFind",
+                    "source": "PHP-iSDK src/isdk.php:468"
+                }
+            ]
+        },
+        {
+            "method": "DataService.getAppSetting",
+            "service": "DataService",
+            "name": "getAppSetting",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DataService::getAppSetting",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:117"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::dsGetSetting",
+                    "source": "PHP-iSDK src/isdk.php:390"
+                }
+            ]
+        },
+        {
+            "method": "DataService.getAppointmentCal",
+            "service": "DataService",
+            "name": "getAppointmentCal",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DataService::getAppointmentCal",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:126"
+                }
+            ]
+        },
+        {
+            "method": "DataService.getTemporaryKey",
+            "service": "DataService",
+            "name": "getTemporaryKey",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DataService::getTemporaryKey",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:136"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::vendorCon",
+                    "source": "PHP-iSDK src/isdk.php:121"
+                }
+            ]
+        },
+        {
+            "method": "DataService.getUserInfo",
+            "service": "DataService",
+            "name": "getUserInfo",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DataService::getUserInfo",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:156"
+                }
+            ]
+        },
+        {
+            "method": "DataService.load",
+            "service": "DataService",
+            "name": "load",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DataService::load",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:25"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::dsLoad",
+                    "source": "PHP-iSDK src/isdk.php:453"
+                }
+            ]
+        },
+        {
+            "method": "DataService.query",
+            "service": "DataService",
+            "name": "query",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DataService::query",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:75"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::dsQuery",
+                    "source": "PHP-iSDK src/isdk.php:482"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::dsQueryOrderBy",
+                    "source": "PHP-iSDK src/isdk.php:495"
+                }
+            ]
+        },
+        {
+            "method": "DataService.update",
+            "service": "DataService",
+            "name": "update",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DataService::update",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:36"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::dsUpdate",
+                    "source": "PHP-iSDK src/isdk.php:430"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::dsUpdateWithImage",
+                    "source": "PHP-iSDK src/isdk.php:441"
+                }
+            ]
+        },
+        {
+            "method": "DataService.updateCustomField",
+            "service": "DataService",
+            "name": "updateCustomField",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DataService::updateCustomField",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:146"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::updateCustomField",
+                    "source": "PHP-iSDK src/isdk.php:529"
+                }
+            ]
+        },
+        {
+            "method": "DiscountService.addCategoryAssignmentToCategoryDiscount",
+            "service": "DiscountService",
+            "name": "addCategoryAssignmentToCategoryDiscount",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DiscountService::addCategoryAssignmentToCategoryDiscount",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:80"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::addCategoryAssignmentToCategoryDiscount",
+                    "source": "PHP-iSDK src/isdk.php:1443"
+                }
+            ]
+        },
+        {
+            "method": "DiscountService.addCategoryDiscount",
+            "service": "DiscountService",
+            "name": "addCategoryDiscount",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DiscountService::addCategoryDiscount",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:61"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::addCategoryDiscount",
+                    "source": "PHP-iSDK src/isdk.php:1426"
+                }
+            ]
+        },
+        {
+            "method": "DiscountService.addFreeTrial",
+            "service": "DiscountService",
+            "name": "addFreeTrial",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DiscountService::addFreeTrial",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:17"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::addFreeTrial",
+                    "source": "PHP-iSDK src/isdk.php:1384"
+                }
+            ]
+        },
+        {
+            "method": "DiscountService.addOrderTotalDiscount",
+            "service": "DiscountService",
+            "name": "addOrderTotalDiscount",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DiscountService::addOrderTotalDiscount",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:40"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::addOrderTotalDiscount",
+                    "source": "PHP-iSDK src/isdk.php:1407"
+                }
+            ]
+        },
+        {
+            "method": "DiscountService.addProductTotalDiscount",
+            "service": "DiscountService",
+            "name": "addProductTotalDiscount",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DiscountService::addProductTotalDiscount",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:103"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::addProductTotalDiscount",
+                    "source": "PHP-iSDK src/isdk.php:1465"
+                }
+            ]
+        },
+        {
+            "method": "DiscountService.addShippingTotalDiscount",
+            "service": "DiscountService",
+            "name": "addShippingTotalDiscount",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DiscountService::addShippingTotalDiscount",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:125"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::addShippingTotalDiscount",
+                    "source": "PHP-iSDK src/isdk.php:1486"
+                }
+            ]
+        },
+        {
+            "method": "DiscountService.getCategoryAssignmentsForCategoryDiscount",
+            "service": "DiscountService",
+            "name": "getCategoryAssignmentsForCategoryDiscount",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DiscountService::getCategoryAssignmentsForCategoryDiscount",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:89"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getCategoryAssignmentsForCategoryDiscount",
+                    "source": "PHP-iSDK src/isdk.php:1451"
+                }
+            ]
+        },
+        {
+            "method": "DiscountService.getCategoryDiscount",
+            "service": "DiscountService",
+            "name": "getCategoryDiscount",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DiscountService::getCategoryDiscount",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:70"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getCategoryDiscount",
+                    "source": "PHP-iSDK src/isdk.php:1434"
+                }
+            ]
+        },
+        {
+            "method": "DiscountService.getFreeTrial",
+            "service": "DiscountService",
+            "name": "getFreeTrial",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DiscountService::getFreeTrial",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:26"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getFreeTrial",
+                    "source": "PHP-iSDK src/isdk.php:1392"
+                }
+            ]
+        },
+        {
+            "method": "DiscountService.getOrderTotalDiscount",
+            "service": "DiscountService",
+            "name": "getOrderTotalDiscount",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DiscountService::getOrderTotalDiscount",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:49"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getOrderTotalDiscount",
+                    "source": "PHP-iSDK src/isdk.php:1415"
+                }
+            ]
+        },
+        {
+            "method": "DiscountService.getProductTotalDiscount",
+            "service": "DiscountService",
+            "name": "getProductTotalDiscount",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DiscountService::getProductTotalDiscount",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:112"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getProductTotalDiscount",
+                    "source": "PHP-iSDK src/isdk.php:1473"
+                }
+            ]
+        },
+        {
+            "method": "DiscountService.getShippingTotalDiscount",
+            "service": "DiscountService",
+            "name": "getShippingTotalDiscount",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "DiscountService::getShippingTotalDiscount",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:134"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getShippingTotalDiscount",
+                    "source": "PHP-iSDK src/isdk.php:1494"
+                }
+            ]
+        },
+        {
+            "method": "FileService.getDownloadUrl",
+            "service": "FileService",
+            "name": "getDownloadUrl",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "FileService::getDownloadUrl",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/FileService.php:22"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getDownloadUrl",
+                    "source": "PHP-iSDK src/isdk.php:220"
+                }
+            ]
+        },
+        {
+            "method": "FileService.getFile",
+            "service": "FileService",
+            "name": "getFile",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "FileService::getFile",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/FileService.php:13"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getFile",
+                    "source": "PHP-iSDK src/isdk.php:171"
+                }
+            ]
+        },
+        {
+            "method": "FileService.renameFile",
+            "service": "FileService",
+            "name": "renameFile",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "FileService::renameFile",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/FileService.php:53"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::renameFile",
+                    "source": "PHP-iSDK src/isdk.php:211"
+                }
+            ]
+        },
+        {
+            "method": "FileService.replaceFile",
+            "service": "FileService",
+            "name": "replaceFile",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "FileService::replaceFile",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/FileService.php:43"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::replaceFile",
+                    "source": "PHP-iSDK src/isdk.php:201"
+                }
+            ]
+        },
+        {
+            "method": "FileService.uploadFile",
+            "service": "FileService",
+            "name": "uploadFile",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "FileService::uploadFile",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/FileService.php:33"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::uploadFile",
+                    "source": "PHP-iSDK src/isdk.php:183"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::uploadFile",
+                    "source": "PHP-iSDK src/isdk.php:190"
+                }
+            ]
+        },
+        {
+            "method": "FunnelService.achieveGoal",
+            "service": "FunnelService",
+            "name": "achieveGoal",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "FunnelService::achieveGoal",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/FunnelService.php:15"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::achieveGoal",
+                    "source": "PHP-iSDK src/isdk.php:1578"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.addManualPayment",
+            "service": "InvoiceService",
+            "name": "addManualPayment",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::addManualPayment",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:117"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::manualPmt",
+                    "source": "PHP-iSDK src/isdk.php:617"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.addOrderCommissionOverride",
+            "service": "InvoiceService",
+            "name": "addOrderCommissionOverride",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::addOrderCommissionOverride",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:238"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::commOverride",
+                    "source": "PHP-iSDK src/isdk.php:635"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.addOrderItem",
+            "service": "InvoiceService",
+            "name": "addOrderItem",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::addOrderItem",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:32"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::addOrderItem",
+                    "source": "PHP-iSDK src/isdk.php:652"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.addPaymentPlan",
+            "service": "InvoiceService",
+            "name": "addPaymentPlan",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::addPaymentPlan",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:136"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::payPlan",
+                    "source": "PHP-iSDK src/isdk.php:672"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.addRecurringCommissionOverride",
+            "service": "InvoiceService",
+            "name": "addRecurringCommissionOverride",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::addRecurringCommissionOverride",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:94"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::recurringCommOverride",
+                    "source": "PHP-iSDK src/isdk.php:687"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.addRecurringOrder",
+            "service": "InvoiceService",
+            "name": "addRecurringOrder",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::addRecurringOrder",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:81"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::addRecurring",
+                    "source": "PHP-iSDK src/isdk.php:703"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::addRecurringAdv",
+                    "source": "PHP-iSDK src/isdk.php:721"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.calculateAmountOwed",
+            "service": "InvoiceService",
+            "name": "calculateAmountOwed",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::calculateAmountOwed",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:145"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::amtOwed",
+                    "source": "PHP-iSDK src/isdk.php:732"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.chargeInvoice",
+            "service": "InvoiceService",
+            "name": "chargeInvoice",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::chargeInvoice",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:45"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::chargeInvoice",
+                    "source": "PHP-iSDK src/isdk.php:766"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.createBlankOrder",
+            "service": "InvoiceService",
+            "name": "createBlankOrder",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::createBlankOrder",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:17"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::blankOrder",
+                    "source": "PHP-iSDK src/isdk.php:780"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.createInvoiceForRecurring",
+            "service": "InvoiceService",
+            "name": "createInvoiceForRecurring",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::createInvoiceForRecurring",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:103"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::recurringInvoice",
+                    "source": "PHP-iSDK src/isdk.php:791"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.deleteInvoice",
+            "service": "InvoiceService",
+            "name": "deleteInvoice",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::deleteInvoice",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:63"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::deleteInvoice",
+                    "source": "PHP-iSDK src/isdk.php:539"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.deleteSubscription",
+            "service": "InvoiceService",
+            "name": "deleteSubscription",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::deleteSubscription",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:54"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::deleteSubscription",
+                    "source": "PHP-iSDK src/isdk.php:546"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.getAllPaymentOptions",
+            "service": "InvoiceService",
+            "name": "getAllPaymentOptions",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::getAllPaymentOptions",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:153"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getAllPaymentOptions",
+                    "source": "PHP-iSDK src/isdk.php:601"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.getAllShippingOptions",
+            "service": "InvoiceService",
+            "name": "getAllShippingOptions",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::getAllShippingOptions",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:212"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getAllShippingOptions",
+                    "source": "PHP-iSDK src/isdk.php:594"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.getInvoiceId",
+            "service": "InvoiceService",
+            "name": "getInvoiceId",
+            "aliases": [
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getInvoiceId",
+                    "source": "PHP-iSDK src/isdk.php:742"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.getOrderId",
+            "service": "InvoiceService",
+            "name": "getOrderId",
+            "aliases": [
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getOrderId",
+                    "source": "PHP-iSDK src/isdk.php:752"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.getPayments",
+            "service": "InvoiceService",
+            "name": "getPayments",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::getPayments",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:162"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getPayments",
+                    "source": "PHP-iSDK src/isdk.php:557"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.getPluginStatus",
+            "service": "InvoiceService",
+            "name": "getPluginStatus",
+            "aliases": [
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getPluginStatus",
+                    "source": "PHP-iSDK src/isdk.php:587"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.locateExistingCard",
+            "service": "InvoiceService",
+            "name": "locateExistingCard",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::locateExistingCard",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:172"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::locateCard",
+                    "source": "PHP-iSDK src/isdk.php:802"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.recalculateTax",
+            "service": "InvoiceService",
+            "name": "recalculateTax",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::recalculateTax",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:181"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::recalculateTax",
+                    "source": "PHP-iSDK src/isdk.php:1220"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.setInvoiceSyncStatus",
+            "service": "InvoiceService",
+            "name": "setInvoiceSyncStatus",
+            "aliases": [
+                {
+                    "client": "isdk",
+                    "call": "iSDK::setInvoiceSyncStatus",
+                    "source": "PHP-iSDK src/isdk.php:569"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.setPaymentSyncStatus",
+            "service": "InvoiceService",
+            "name": "setPaymentSyncStatus",
+            "aliases": [
+                {
+                    "client": "isdk",
+                    "call": "iSDK::setPaymentSyncStatus",
+                    "source": "PHP-iSDK src/isdk.php:579"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.updateJobRecurringNextBillDate",
+            "service": "InvoiceService",
+            "name": "updateJobRecurringNextBillDate",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::updateJobRecurringNextBillDate",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:222"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::updateSubscriptionNextBillDate",
+                    "source": "PHP-iSDK src/isdk.php:827"
+                }
+            ]
+        },
+        {
+            "method": "InvoiceService.validateCreditCard",
+            "service": "InvoiceService",
+            "name": "validateCreditCard",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "InvoiceService::validateCreditCard",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:204"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::validateCard",
+                    "source": "PHP-iSDK src/isdk.php:815"
+                }
+            ]
+        },
+        {
+            "method": "OrderService.placeOrder",
+            "service": "OrderService",
+            "name": "placeOrder",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "OrderService::placeOrder",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/OrderService.php:21"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::placeOrder",
+                    "source": "PHP-iSDK src/isdk.php:1532"
+                }
+            ]
+        },
+        {
+            "method": "ProductService.deactivateCreditCard",
+            "service": "ProductService",
+            "name": "deactivateCreditCard",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ProductService::deactivateCreditCard",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ProductService.php:60"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::deactivateCreditCard",
+                    "source": "PHP-iSDK src/isdk.php:1287"
+                }
+            ]
+        },
+        {
+            "method": "ProductService.decreaseInventory",
+            "service": "ProductService",
+            "name": "decreaseInventory",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ProductService::decreaseInventory",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ProductService.php:51"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::decreaseInventory",
+                    "source": "PHP-iSDK src/isdk.php:1279"
+                }
+            ]
+        },
+        {
+            "method": "ProductService.decrementInventory",
+            "service": "ProductService",
+            "name": "decrementInventory",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ProductService::decrementInventory",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ProductService.php:31"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::decrementInventory",
+                    "source": "PHP-iSDK src/isdk.php:1261"
+                }
+            ]
+        },
+        {
+            "method": "ProductService.getInventory",
+            "service": "ProductService",
+            "name": "getInventory",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ProductService::getInventory",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ProductService.php:13"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getInventory",
+                    "source": "PHP-iSDK src/isdk.php:1245"
+                }
+            ]
+        },
+        {
+            "method": "ProductService.increaseInventory",
+            "service": "ProductService",
+            "name": "increaseInventory",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ProductService::increaseInventory",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ProductService.php:41"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::increaseInventory",
+                    "source": "PHP-iSDK src/isdk.php:1270"
+                }
+            ]
+        },
+        {
+            "method": "ProductService.incrementInventory",
+            "service": "ProductService",
+            "name": "incrementInventory",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ProductService::incrementInventory",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ProductService.php:22"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::incrementInventory",
+                    "source": "PHP-iSDK src/isdk.php:1253"
+                }
+            ]
+        },
+        {
+            "method": "SearchService.getAllReportColumns",
+            "service": "SearchService",
+            "name": "getAllReportColumns",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "SearchService::getAllReportColumns",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/SearchService.php:14"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getAvailableFields",
+                    "source": "PHP-iSDK src/isdk.php:1164"
+                }
+            ]
+        },
+        {
+            "method": "SearchService.getAvailableQuickSearches",
+            "service": "SearchService",
+            "name": "getAvailableQuickSearches",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "SearchService::getAvailableQuickSearches",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/SearchService.php:46"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getQuickSearches",
+                    "source": "PHP-iSDK src/isdk.php:1186"
+                }
+            ]
+        },
+        {
+            "method": "SearchService.getDefaultQuickSearch",
+            "service": "SearchService",
+            "name": "getDefaultQuickSearch",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "SearchService::getDefaultQuickSearch",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/SearchService.php:68"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getDefaultQuickSearch",
+                    "source": "PHP-iSDK src/isdk.php:1175"
+                }
+            ]
+        },
+        {
+            "method": "SearchService.getSavedSearchResults",
+            "service": "SearchService",
+            "name": "getSavedSearchResults",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "SearchService::getSavedSearchResults",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/SearchService.php:37"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::savedSearch",
+                    "source": "PHP-iSDK src/isdk.php:1153"
+                }
+            ]
+        },
+        {
+            "method": "SearchService.getSavedSearchResultsAllFields",
+            "service": "SearchService",
+            "name": "getSavedSearchResultsAllFields",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "SearchService::getSavedSearchResultsAllFields",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/SearchService.php:25"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::savedSearchAllFields",
+                    "source": "PHP-iSDK src/isdk.php:1139"
+                }
+            ]
+        },
+        {
+            "method": "SearchService.quickSearch",
+            "service": "SearchService",
+            "name": "quickSearch",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "SearchService::quickSearch",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/SearchService.php:59"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::quickSearch",
+                    "source": "PHP-iSDK src/isdk.php:1201"
+                }
+            ]
+        },
+        {
+            "method": "ServiceCallService.addMoveNotes",
+            "service": "ServiceCallService",
+            "name": "addMoveNotes",
+            "aliases": [
+                {
+                    "client": "isdk",
+                    "call": "iSDK::addMoveNotes",
+                    "source": "PHP-iSDK src/isdk.php:1089"
+                }
+            ]
+        },
+        {
+            "method": "ServiceCallService.moveTicketStage",
+            "service": "ServiceCallService",
+            "name": "moveTicketStage",
+            "aliases": [
+                {
+                    "client": "isdk",
+                    "call": "iSDK::moveTicketStage",
+                    "source": "PHP-iSDK src/isdk.php:1104"
+                }
+            ]
+        },
+        {
+            "method": "ShippingService.getAllShippingOptions",
+            "service": "ShippingService",
+            "name": "getAllShippingOptions",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ShippingService::getAllShippingOptions",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ShippingService.php:12"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getAllConfiguredShippingOptions",
+                    "source": "PHP-iSDK src/isdk.php:1297"
+                }
+            ]
+        },
+        {
+            "method": "ShippingService.getFlatRateShippingOption",
+            "service": "ShippingService",
+            "name": "getFlatRateShippingOption",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ShippingService::getFlatRateShippingOption",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ShippingService.php:21"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getFlatRateShippingOption",
+                    "source": "PHP-iSDK src/isdk.php:1305"
+                }
+            ]
+        },
+        {
+            "method": "ShippingService.getOrderQuantityShippingOption",
+            "service": "ShippingService",
+            "name": "getOrderQuantityShippingOption",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ShippingService::getOrderQuantityShippingOption",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ShippingService.php:57"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getOrderQuantityShippingOption",
+                    "source": "PHP-iSDK src/isdk.php:1345"
+                }
+            ]
+        },
+        {
+            "method": "ShippingService.getOrderTotalShippingOption",
+            "service": "ShippingService",
+            "name": "getOrderTotalShippingOption",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ShippingService::getOrderTotalShippingOption",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ShippingService.php:30"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getOrderTotalShippingOption",
+                    "source": "PHP-iSDK src/isdk.php:1313"
+                }
+            ]
+        },
+        {
+            "method": "ShippingService.getOrderTotalShippingRanges",
+            "service": "ShippingService",
+            "name": "getOrderTotalShippingRanges",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ShippingService::getOrderTotalShippingRanges",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ShippingService.php:39"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getOrderTotalShippingRanges",
+                    "source": "PHP-iSDK src/isdk.php:1321"
+                }
+            ]
+        },
+        {
+            "method": "ShippingService.getProductBasedShippingOption",
+            "service": "ShippingService",
+            "name": "getProductBasedShippingOption",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ShippingService::getProductBasedShippingOption",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ShippingService.php:48"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getProductBasedShippingOption",
+                    "source": "PHP-iSDK src/isdk.php:1329"
+                }
+            ]
+        },
+        {
+            "method": "ShippingService.getProductShippingPricesForProductShippingOption",
+            "service": "ShippingService",
+            "name": "getProductShippingPricesForProductShippingOption",
+            "aliases": [
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getProductShippingPricesForProductShippingOption",
+                    "source": "PHP-iSDK src/isdk.php:1337"
+                }
+            ]
+        },
+        {
+            "method": "ShippingService.getUpsShippingOption",
+            "service": "ShippingService",
+            "name": "getUpsShippingOption",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ShippingService::getUpsShippingOption",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ShippingService.php:75"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getUpsShippingOption",
+                    "source": "PHP-iSDK src/isdk.php:1369"
+                }
+            ]
+        },
+        {
+            "method": "ShippingService.getWeightBasedShippingOption",
+            "service": "ShippingService",
+            "name": "getWeightBasedShippingOption",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "ShippingService::getWeightBasedShippingOption",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ShippingService.php:66"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getWeightBasedShippingOption",
+                    "source": "PHP-iSDK src/isdk.php:1353"
+                }
+            ]
+        },
+        {
+            "method": "ShippingService.getWeightBasedShippingRanges",
+            "service": "ShippingService",
+            "name": "getWeightBasedShippingRanges",
+            "aliases": [
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getWeightBasedShippingRanges",
+                    "source": "PHP-iSDK src/isdk.php:1361"
+                }
+            ]
+        },
+        {
+            "method": "WebFormService.getHTML",
+            "service": "WebFormService",
+            "name": "getHTML",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "WebFormService::getHTML",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/WebFormService.php:21"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getWebFormHtml",
+                    "source": "PHP-iSDK src/isdk.php:1234"
+                }
+            ]
+        },
+        {
+            "method": "WebFormService.getMap",
+            "service": "WebFormService",
+            "name": "getMap",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "WebFormService::getMap",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/WebFormService.php:12"
+                },
+                {
+                    "client": "isdk",
+                    "call": "iSDK::getWebFormMap",
+                    "source": "PHP-iSDK src/isdk.php:1226"
+                }
+            ]
+        },
+        {
+            "method": "WebTrackingService.getWebTrackingScriptTag",
+            "service": "WebTrackingService",
+            "name": "getWebTrackingScriptTag",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "WebTrackingService::getWebTrackingScriptTag",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/WebTrackingService.php:12"
+                }
+            ]
+        },
+        {
+            "method": "WebTrackingService.getWebTrackingScriptUrl",
+            "service": "WebTrackingService",
+            "name": "getWebTrackingScriptUrl",
+            "aliases": [
+                {
+                    "client": "infusionsoft/php-sdk",
+                    "call": "WebTrackingService::getWebTrackingScriptUrl",
+                    "source": "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/WebTrackingService.php:21"
+                }
+            ]
+        }
+    ]
+}

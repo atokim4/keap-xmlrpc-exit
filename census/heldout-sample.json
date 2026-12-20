@@ -1,0 +1,362 @@
+[
+ {
+  "key": "gh:Banjerr/infusionRest",
+  "dir": "corpus/gh__Banjerr__infusionRest",
+  "source": "github",
+  "id": "Banjerr/infusionRest"
+ },
+ {
+  "key": "gh:F2KLabs/infusionsoft",
+  "dir": "corpus/gh__F2KLabs__infusionsoft",
+  "source": "github",
+  "id": "F2KLabs/infusionsoft"
+ },
+ {
+  "key": "gh:IonutBajescu/infusionsoft-isdk",
+  "dir": "corpus/gh__IonutBajescu__infusionsoft-isdk",
+  "source": "github",
+  "id": "IonutBajescu/infusionsoft-isdk"
+ },
+ {
+  "key": "gh:Ratne/keap-wordpress",
+  "dir": "corpus/gh__Ratne__keap-wordpress",
+  "source": "github",
+  "id": "Ratne/keap-wordpress"
+ },
+ {
+  "key": "gh:ThemeHouse-XF/Infusionsoft",
+  "dir": "corpus/gh__ThemeHouse-XF__Infusionsoft",
+  "source": "github",
+  "id": "ThemeHouse-XF/Infusionsoft"
+ },
+ {
+  "key": "gh:True-Productions/TP-Infusionsoft-Test",
+  "dir": "corpus/gh__True-Productions__TP-Infusionsoft-Test",
+  "source": "github",
+  "id": "True-Productions/TP-Infusionsoft-Test"
+ },
+ {
+  "key": "gh:WPPlugins/infusionsoft-web-tracking-code",
+  "dir": "corpus/gh__WPPlugins__infusionsoft-web-tracking-code",
+  "source": "github",
+  "id": "WPPlugins/infusionsoft-web-tracking-code"
+ },
+ {
+  "key": "gh:WPPlugins/novak-solutions-javascript-infusionsoft-webform-plugin",
+  "dir": "corpus/gh__WPPlugins__novak-solutions-javascript-infusionsoft-webform-plugin",
+  "source": "github",
+  "id": "WPPlugins/novak-solutions-javascript-infusionsoft-webform-plugin"
+ },
+ {
+  "key": "gh:astralarkitekt/wordpress-infusionsoft-connector",
+  "dir": "corpus/gh__astralarkitekt__wordpress-infusionsoft-connector",
+  "source": "github",
+  "id": "astralarkitekt/wordpress-infusionsoft-connector"
+ },
+ {
+  "key": "gh:bmoelk/cerb-infusionsoft",
+  "dir": "corpus/gh__bmoelk__cerb-infusionsoft",
+  "source": "github",
+  "id": "bmoelk/cerb-infusionsoft"
+ },
+ {
+  "key": "gh:bright-cloud-studio/keap_integration",
+  "dir": "corpus/gh__bright-cloud-studio__keap_integration",
+  "source": "github",
+  "id": "bright-cloud-studio/keap_integration"
+ },
+ {
+  "key": "gh:common-repository/infusionsoft-landing-pages",
+  "dir": "corpus/gh__common-repository__infusionsoft-landing-pages",
+  "source": "github",
+  "id": "common-repository/infusionsoft-landing-pages"
+ },
+ {
+  "key": "gh:common-repository/infusionsoft-official-opt-in-forms",
+  "dir": "corpus/gh__common-repository__infusionsoft-official-opt-in-forms",
+  "source": "github",
+  "id": "common-repository/infusionsoft-official-opt-in-forms"
+ },
+ {
+  "key": "gh:common-repository/infusionsoft-one-click-upsell",
+  "dir": "corpus/gh__common-repository__infusionsoft-one-click-upsell",
+  "source": "github",
+  "id": "common-repository/infusionsoft-one-click-upsell"
+ },
+ {
+  "key": "gh:common-repository/infusionsoft-sdk",
+  "dir": "corpus/gh__common-repository__infusionsoft-sdk",
+  "source": "github",
+  "id": "common-repository/infusionsoft-sdk"
+ },
+ {
+  "key": "gh:common-repository/infusionsoft-web-tracking-code",
+  "dir": "corpus/gh__common-repository__infusionsoft-web-tracking-code",
+  "source": "github",
+  "id": "common-repository/infusionsoft-web-tracking-code"
+ },
+ {
+  "key": "gh:common-repository/leadsources-for-gravityforms-infusionsoft",
+  "dir": "corpus/gh__common-repository__leadsources-for-gravityforms-infusionsoft",
+  "source": "github",
+  "id": "common-repository/leadsources-for-gravityforms-infusionsoft"
+ },
+ {
+  "key": "gh:common-repository/mwb-cf7-integration-with-keap",
+  "dir": "corpus/gh__common-repository__mwb-cf7-integration-with-keap",
+  "source": "github",
+  "id": "common-repository/mwb-cf7-integration-with-keap"
+ },
+ {
+  "key": "gh:common-repository/wp-infusionsoft",
+  "dir": "corpus/gh__common-repository__wp-infusionsoft",
+  "source": "github",
+  "id": "common-repository/wp-infusionsoft"
+ },
+ {
+  "key": "gh:common-repository/wp-infusionsoft-woocommerce",
+  "dir": "corpus/gh__common-repository__wp-infusionsoft-woocommerce",
+  "source": "github",
+  "id": "common-repository/wp-infusionsoft-woocommerce"
+ },
+ {
+  "key": "gh:defter1760/InfusionSoftPHP",
+  "dir": "corpus/gh__defter1760__InfusionSoftPHP",
+  "source": "github",
+  "id": "defter1760/InfusionSoftPHP"
+ },
+ {
+  "key": "gh:hardik-panchal/infusionsoft-api",
+  "dir": "corpus/gh__hardik-panchal__infusionsoft-api",
+  "source": "github",
+  "id": "hardik-panchal/infusionsoft-api"
+ },
+ {
+  "key": "gh:itsoumya-d/loanflow",
+  "dir": "corpus/gh__itsoumya-d__loanflow",
+  "source": "github",
+  "id": "itsoumya-d/loanflow"
+ },
+ {
+  "key": "gh:novaksolutions/infusionsoft-one-click-upsell",
+  "dir": "corpus/gh__novaksolutions__infusionsoft-one-click-upsell",
+  "source": "github",
+  "id": "novaksolutions/infusionsoft-one-click-upsell"
+ },
+ {
+  "key": "gh:novaksolutions/infusionsoft-rest-php-sdk",
+  "dir": "corpus/gh__novaksolutions__infusionsoft-rest-php-sdk",
+  "source": "github",
+  "id": "novaksolutions/infusionsoft-rest-php-sdk"
+ },
+ {
+  "key": "gh:rohailparacha/RiseToFreedom-PHP",
+  "dir": "corpus/gh__rohailparacha__RiseToFreedom-PHP",
+  "source": "github",
+  "id": "rohailparacha/RiseToFreedom-PHP"
+ },
+ {
+  "key": "gh:rolandobetara/wordpress-infusionsoft-plugin",
+  "dir": "corpus/gh__rolandobetara__wordpress-infusionsoft-plugin",
+  "source": "github",
+  "id": "rolandobetara/wordpress-infusionsoft-plugin"
+ },
+ {
+  "key": "gh:ryandroid226/fusionpress",
+  "dir": "corpus/gh__ryandroid226__fusionpress",
+  "source": "github",
+  "id": "ryandroid226/fusionpress"
+ },
+ {
+  "key": "gh:sairiz/infusionsoft",
+  "dir": "corpus/gh__sairiz__infusionsoft",
+  "source": "github",
+  "id": "sairiz/infusionsoft"
+ },
+ {
+  "key": "gh:scriptmediala/api-oauth-php-lumen",
+  "dir": "corpus/gh__scriptmediala__api-oauth-php-lumen",
+  "source": "github",
+  "id": "scriptmediala/api-oauth-php-lumen"
+ },
+ {
+  "key": "gh:slh1973/https-github.com-infusionsoft-api-oauth-php-lumen",
+  "dir": "corpus/gh__slh1973__https-github.com-infusionsoft-api-oauth-php-lumen",
+  "source": "github",
+  "id": "slh1973/https-github.com-infusionsoft-api-oauth-php-lumen"
+ },
+ {
+  "key": "gh:strangerstudios/pmpro-keap",
+  "dir": "corpus/gh__strangerstudios__pmpro-keap",
+  "source": "github",
+  "id": "strangerstudios/pmpro-keap"
+ },
+ {
+  "key": "gh:venveo/craft-oauth-infusionsoft",
+  "dir": "corpus/gh__venveo__craft-oauth-infusionsoft",
+  "source": "github",
+  "id": "venveo/craft-oauth-infusionsoft"
+ },
+ {
+  "key": "gh:vrundakansara/connects-infusionsoft-gg",
+  "dir": "corpus/gh__vrundakansara__connects-infusionsoft-gg",
+  "source": "github",
+  "id": "vrundakansara/connects-infusionsoft-gg"
+ },
+ {
+  "key": "gh:wildsurfer/infusionsoft-sync",
+  "dir": "corpus/gh__wildsurfer__infusionsoft-sync",
+  "source": "github",
+  "id": "wildsurfer/infusionsoft-sync"
+ },
+ {
+  "key": "gh:wpremiumdev/autoresponder",
+  "dir": "corpus/gh__wpremiumdev__autoresponder",
+  "source": "github",
+  "id": "wpremiumdev/autoresponder"
+ },
+ {
+  "key": "pkg:adespresso/oauth2-infusionsoft",
+  "dir": "corpus/pkg__adespresso__oauth2-infusionsoft",
+  "source": "packagist",
+  "id": "adespresso/oauth2-infusionsoft"
+ },
+ {
+  "key": "pkg:contrive/playz-infusionsoft-integration",
+  "dir": "corpus/pkg__contrive__playz-infusionsoft-integration",
+  "source": "packagist",
+  "id": "contrive/playz-infusionsoft-integration"
+ },
+ {
+  "key": "pkg:darkgoldblade01/infusionsoft",
+  "dir": "corpus/pkg__darkgoldblade01__infusionsoft",
+  "source": "packagist",
+  "id": "darkgoldblade01/infusionsoft"
+ },
+ {
+  "key": "pkg:dmitrychurkin/keap",
+  "dir": "corpus/pkg__dmitrychurkin__keap",
+  "source": "packagist",
+  "id": "dmitrychurkin/keap"
+ },
+ {
+  "key": "pkg:infusionsoft/php-sdk",
+  "dir": "corpus/pkg__infusionsoft__php-sdk",
+  "source": "packagist",
+  "id": "infusionsoft/php-sdk"
+ },
+ {
+  "key": "pkg:jeeglo/email-service-sdk",
+  "dir": "corpus/pkg__jeeglo__email-service-sdk",
+  "source": "packagist",
+  "id": "jeeglo/email-service-sdk"
+ },
+ {
+  "key": "pkg:keapgeek/laravel-keap",
+  "dir": "corpus/pkg__keapgeek__laravel-keap",
+  "source": "packagist",
+  "id": "keapgeek/laravel-keap"
+ },
+ {
+  "key": "pkg:luongtran/infusionsoft-php",
+  "dir": "corpus/pkg__luongtran__infusionsoft-php",
+  "source": "packagist",
+  "id": "luongtran/infusionsoft-php"
+ },
+ {
+  "key": "pkg:rieznyk/laravel-infusionsoft",
+  "dir": "corpus/pkg__rieznyk__laravel-infusionsoft",
+  "source": "packagist",
+  "id": "rieznyk/laravel-infusionsoft"
+ },
+ {
+  "key": "pkg:theapiguys/api-helpers",
+  "dir": "corpus/pkg__theapiguys__api-helpers",
+  "source": "packagist",
+  "id": "theapiguys/api-helpers"
+ },
+ {
+  "key": "pkg:upwebdesign/laravel-infusionsoft",
+  "dir": "corpus/pkg__upwebdesign__laravel-infusionsoft",
+  "source": "packagist",
+  "id": "upwebdesign/laravel-infusionsoft"
+ },
+ {
+  "key": "pkg:wildsurfer/silex-provider-infusionsoft-sync",
+  "dir": "corpus/pkg__wildsurfer__silex-provider-infusionsoft-sync",
+  "source": "packagist",
+  "id": "wildsurfer/silex-provider-infusionsoft-sync"
+ },
+ {
+  "key": "wp:advanced-form-integration",
+  "dir": "corpus/wp__advanced-form-integration",
+  "source": "wordpress.org",
+  "id": "advanced-form-integration"
+ },
+ {
+  "key": "wp:auto-fill-infusionsoft-forms",
+  "dir": "corpus/wp__auto-fill-infusionsoft-forms",
+  "source": "wordpress.org",
+  "id": "auto-fill-infusionsoft-forms"
+ },
+ {
+  "key": "wp:contact-form-7-infusionsoft-add-on",
+  "dir": "corpus/wp__contact-form-7-infusionsoft-add-on",
+  "source": "wordpress.org",
+  "id": "contact-form-7-infusionsoft-add-on"
+ },
+ {
+  "key": "wp:cts-infusionsoft-form-shortcode",
+  "dir": "corpus/wp__cts-infusionsoft-form-shortcode",
+  "source": "wordpress.org",
+  "id": "cts-infusionsoft-form-shortcode"
+ },
+ {
+  "key": "wp:formlift",
+  "dir": "corpus/wp__formlift",
+  "source": "wordpress.org",
+  "id": "formlift"
+ },
+ {
+  "key": "wp:infusionsoft-affiliates",
+  "dir": "corpus/wp__infusionsoft-affiliates",
+  "source": "wordpress.org",
+  "id": "infusionsoft-affiliates"
+ },
+ {
+  "key": "wp:popupally",
+  "dir": "corpus/wp__popupally",
+  "source": "wordpress.org",
+  "id": "popupally"
+ },
+ {
+  "key": "wp:quillforms",
+  "dir": "corpus/wp__quillforms",
+  "source": "wordpress.org",
+  "id": "quillforms"
+ },
+ {
+  "key": "wp:sumome",
+  "dir": "corpus/wp__sumome",
+  "source": "wordpress.org",
+  "id": "sumome"
+ },
+ {
+  "key": "wp:surbma-infusionsoft-shortcode",
+  "dir": "corpus/wp__surbma-infusionsoft-shortcode",
+  "source": "wordpress.org",
+  "id": "surbma-infusionsoft-shortcode"
+ },
+ {
+  "key": "wp:wp-fusion-lite",
+  "dir": "corpus/wp__wp-fusion-lite",
+  "source": "wordpress.org",
+  "id": "wp-fusion-lite"
+ },
+ {
+  "key": "wp:wp-infusionsoft",
+  "dir": "corpus/wp__wp-infusionsoft",
+  "source": "wordpress.org",
+  "id": "wp-infusionsoft"
+ }
+]

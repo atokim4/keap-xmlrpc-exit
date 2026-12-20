@@ -1,0 +1,3210 @@
+{
+    "generated_by": "scripts/build-atlas.php",
+    "summary": {
+        "exact": 53,
+        "multi-call": 3,
+        "partial": 43,
+        "none": 27,
+        "verified_by_parity": 18
+    },
+    "methods": [
+        {
+            "method": "APIAffiliateService.affClawbacks",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "listSummaries",
+                    "method": "GET",
+                    "path": "/rest/v2/affiliates/summaries",
+                    "spec_line": 31539
+                }
+            ],
+            "note": "Only the clawbacks total per affiliate (AffiliateSummaryRecord); no per-clawback rows in REST v2.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateService.php:15",
+                "PHP-iSDK src/isdk.php:1024"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "APIAffiliateService.affCommissions",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "getAffiliateCommissions",
+                    "method": "GET",
+                    "path": "/rest/v2/affiliates/{affiliate_id}:commissions",
+                    "spec_line": 31129
+                }
+            ],
+            "note": "Time-window paginated (since_time).",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateService.php:26",
+                "PHP-iSDK src/isdk.php:1037"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "APIAffiliateService.affPayouts",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "listAffiliatePayments",
+                    "method": "GET",
+                    "path": "/rest/v2/affiliates/{affiliate_id}/payments",
+                    "spec_line": 31358
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateService.php:46",
+                "PHP-iSDK src/isdk.php:1049"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "APIAffiliateService.affRunningTotals",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "listSummaries",
+                    "method": "GET",
+                    "path": "/rest/v2/affiliates/summaries",
+                    "spec_line": 31539
+                }
+            ],
+            "note": "Running totals come from summary records (balance, amount_earned); verify field names per integration.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateService.php:55",
+                "PHP-iSDK src/isdk.php:1060"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "APIAffiliateService.affSummary",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "listSummaries",
+                    "method": "GET",
+                    "path": "/rest/v2/affiliates/summaries",
+                    "spec_line": 31539
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateService.php:66",
+                "PHP-iSDK src/isdk.php:1072"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "APIEmailService.addEmailTemplate",
+            "status": "none",
+            "rest": [],
+            "note": "REST v2 can read, list and send templates but not create them.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/APIEmailService.php:23",
+                "PHP-iSDK src/isdk.php:936"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "APIEmailService.attachEmail",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "createEmail",
+                    "method": "POST",
+                    "path": "/rest/v2/emails",
+                    "spec_line": 7467
+                }
+            ],
+            "note": "Records an email on a contact; legacy header fields need mapping.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/APIEmailService.php:45",
+                "PHP-iSDK src/isdk.php:857"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "APIEmailService.createEmailTemplate",
+            "status": "none",
+            "rest": [],
+            "note": "No template create operation in REST v2.",
+            "legacy_sources": [
+                "PHP-iSDK src/isdk.php:916"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "APIEmailService.getAvailableMergeFields",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "PHP-iSDK src/isdk.php:865"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "APIEmailService.getEmailTemplate",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "getEmailTemplate",
+                    "method": "GET",
+                    "path": "/rest/v2/emails/templates/{email_template_id}",
+                    "spec_line": 29513
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/APIEmailService.php:54",
+                "PHP-iSDK src/isdk.php:943"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "APIEmailService.getOptStatus",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "getEmailAddressStatus",
+                    "method": "GET",
+                    "path": "/rest/v2/emailAddresses/{email}/status",
+                    "spec_line": 20945
+                }
+            ],
+            "note": "Returns a status enum (17 values) instead of the legacy integer; the shim maps it back.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/APIEmailService.php:63",
+                "PHP-iSDK src/isdk.php:987"
+            ],
+            "verified": "parity",
+            "parity_scenarios": 1
+        },
+        {
+            "method": "APIEmailService.optIn",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "updateEmailAddressOptStatus",
+                    "method": "PATCH",
+                    "path": "/rest/v2/emailAddresses/{email}/status",
+                    "spec_line": 21030
+                }
+            ],
+            "note": "Body {opted_in: true, reason}; reason is required.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/APIEmailService.php:73",
+                "PHP-iSDK src/isdk.php:999"
+            ],
+            "verified": "parity",
+            "parity_scenarios": 1
+        },
+        {
+            "method": "APIEmailService.optOut",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "updateEmailAddressOptStatus",
+                    "method": "PATCH",
+                    "path": "/rest/v2/emailAddresses/{email}/status",
+                    "spec_line": 21030
+                }
+            ],
+            "note": "Body {opted_in: false, reason}.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/APIEmailService.php:83",
+                "PHP-iSDK src/isdk.php:1009"
+            ],
+            "verified": "parity",
+            "parity_scenarios": 1
+        },
+        {
+            "method": "APIEmailService.sendEmail",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "sendEmail",
+                    "method": "POST",
+                    "path": "/rest/v2/emails:send",
+                    "spec_line": 7535
+                },
+                {
+                    "operationId": "sendEmailTemplate",
+                    "method": "POST",
+                    "path": "/rest/v2/emails/templates:send",
+                    "spec_line": 7736
+                }
+            ],
+            "note": "Raw-content form -> sendEmail; template form -> sendEmailTemplate.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/APIEmailService.php:100",
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/APIEmailService.php:110",
+                "PHP-iSDK src/isdk.php:883",
+                "PHP-iSDK src/isdk.php:895"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "APIEmailService.updateEmailTemplate",
+            "status": "none",
+            "rest": [],
+            "note": "No template update operation in REST v2.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/APIEmailService.php:130",
+                "PHP-iSDK src/isdk.php:979"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "AffiliateProgramService.getAffiliatePrograms",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "listAffiliateCommissionPrograms",
+                    "method": "GET",
+                    "path": "/rest/v2/affiliates/commissionPrograms",
+                    "spec_line": 12579
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateProgramService.php:30",
+                "PHP-iSDK src/isdk.php:1608"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "AffiliateProgramService.getAffiliatesByProgram",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "listAffiliate",
+                    "method": "GET",
+                    "path": "/rest/v2/affiliates",
+                    "spec_line": 11721
+                }
+            ],
+            "note": "listAffiliate filters: id, name, contact_id, referral_contact_id, status, code; no program filter, so filter client-side.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateProgramService.php:13",
+                "PHP-iSDK src/isdk.php:1590"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "AffiliateProgramService.getProgramsForAffiliate",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "listAffiliateCommissionPrograms",
+                    "method": "GET",
+                    "path": "/rest/v2/affiliates/commissionPrograms",
+                    "spec_line": 12579
+                }
+            ],
+            "note": "Client-side filter by affiliate.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateProgramService.php:22",
+                "PHP-iSDK src/isdk.php:1600"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "AffiliateProgramService.getResourcesForAffiliateProgram",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "listCommissionProgramResources",
+                    "method": "GET",
+                    "path": "/rest/v2/affiliates/commissionPrograms/{commission_program_id}/resources",
+                    "spec_line": 31713
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateProgramService.php:39",
+                "PHP-iSDK src/isdk.php:1618"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "AffiliateService.getRedirectLinksForAffiliate",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "listAffiliateLinks",
+                    "method": "GET",
+                    "path": "/rest/v2/affiliates/redirects",
+                    "spec_line": 12073
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/AffiliateService.php:35"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ContactService.add",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "createContact",
+                    "method": "POST",
+                    "path": "/rest/v2/contacts",
+                    "spec_line": 9260
+                }
+            ],
+            "note": "Flat fields become nested arrays (Email -> email_addresses[EMAIL1], Phone1 -> phone_numbers[PHONE1]); Password, Username, Validated have no REST v2 Contact property.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:13",
+                "PHP-iSDK src/isdk.php:233"
+            ],
+            "verified": "parity",
+            "parity_scenarios": 4
+        },
+        {
+            "method": "ContactService.addToCampaign",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "addContactsToCampaignSequence",
+                    "method": "POST",
+                    "path": "/rest/v2/campaigns/{campaign_id}/sequences/{sequence_id}:addContacts",
+                    "spec_line": 11169
+                }
+            ],
+            "note": "Legacy follow-up sequences vs campaign sequences: needs the campaign and sequence id.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:33",
+                "PHP-iSDK src/isdk.php:305"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ContactService.addToGroup",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "applyTags",
+                    "method": "POST",
+                    "path": "/rest/v2/tags/{tag_id}/contacts:applyTags",
+                    "spec_line": 923
+                }
+            ],
+            "note": "Group = tag. Body {contact_ids: [...]}; bulk-capable.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:43",
+                "PHP-iSDK src/isdk.php:285"
+            ],
+            "verified": "parity",
+            "parity_scenarios": 2
+        },
+        {
+            "method": "ContactService.addWithDupCheck",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "createContact",
+                    "method": "POST",
+                    "path": "/rest/v2/contacts",
+                    "spec_line": 9260
+                }
+            ],
+            "note": "duplicate_option=Email|EmailAndName|EmailAndNameAndCompany; same field gaps as add.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:143",
+                "PHP-iSDK src/isdk.php:1211"
+            ],
+            "verified": "parity",
+            "parity_scenarios": 3
+        },
+        {
+            "method": "ContactService.applyActivityHistoryTemplate",
+            "status": "multi-call",
+            "rest": [
+                {
+                    "operationId": "listNoteTemplates",
+                    "method": "GET",
+                    "path": "/rest/v2/notes/templates",
+                    "spec_line": 28549
+                },
+                {
+                    "operationId": "createNote",
+                    "method": "POST",
+                    "path": "/rest/v2/contacts/{contact_id}/notes",
+                    "spec_line": 9799
+                }
+            ],
+            "note": "Read the note template, then create the note.",
+            "legacy_sources": [
+                "PHP-iSDK src/isdk.php:378"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ContactService.findByEmail",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "listContacts",
+                    "method": "GET",
+                    "path": "/rest/v2/contacts",
+                    "spec_line": 9076
+                }
+            ],
+            "note": "filter=email==...; returns REST objects, legacy selectedFields need mapping.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:63",
+                "PHP-iSDK src/isdk.php:265"
+            ],
+            "verified": "parity",
+            "parity_scenarios": 1
+        },
+        {
+            "method": "ContactService.getCampaigneeStepDetails",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "PHP-iSDK src/isdk.php:327"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ContactService.getNextCampaignStep",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:53",
+                "PHP-iSDK src/isdk.php:316"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ContactService.linkContacts",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "linkContacts",
+                    "method": "POST",
+                    "path": "/rest/v2/contacts:link",
+                    "spec_line": 9508
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:164"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ContactService.load",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "getContact",
+                    "method": "GET",
+                    "path": "/rest/v2/contacts/{contact_id}",
+                    "spec_line": 22210
+                }
+            ],
+            "note": "fields= selection uses REST names; legacy-only fields cannot be returned.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:73",
+                "PHP-iSDK src/isdk.php:275"
+            ],
+            "verified": "parity",
+            "parity_scenarios": 8
+        },
+        {
+            "method": "ContactService.merge",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "mergeContacts",
+                    "method": "POST",
+                    "path": "/rest/v2/contacts:merge",
+                    "spec_line": 9425
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:23",
+                "PHP-iSDK src/isdk.php:256"
+            ],
+            "verified": "parity",
+            "parity_scenarios": 1
+        },
+        {
+            "method": "ContactService.pauseCampaign",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:83",
+                "PHP-iSDK src/isdk.php:358"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ContactService.removeFromCampaign",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "removeContactsFromCampaignSequence",
+                    "method": "POST",
+                    "path": "/rest/v2/campaigns/{campaign_id}/sequences/{sequence_id}:removeContacts",
+                    "spec_line": 11088
+                }
+            ],
+            "note": "Needs campaign and sequence id.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:93",
+                "PHP-iSDK src/isdk.php:348"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ContactService.removeFromGroup",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "removeTags",
+                    "method": "POST",
+                    "path": "/rest/v2/tags/{tag_id}/contacts:removeTags",
+                    "spec_line": 853
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:103",
+                "PHP-iSDK src/isdk.php:295"
+            ],
+            "verified": "parity",
+            "parity_scenarios": 1
+        },
+        {
+            "method": "ContactService.rescheduleCampaignStep",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:123",
+                "PHP-iSDK src/isdk.php:338"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ContactService.resumeCampaignForContact",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:113"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ContactService.runActionSequence",
+            "status": "none",
+            "rest": [],
+            "note": "Legacy action sets have no REST v2 equivalent; rebuild as an automation and use achieveGoal.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:133",
+                "PHP-iSDK src/isdk.php:368"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ContactService.update",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "updateContact",
+                    "method": "PATCH",
+                    "path": "/rest/v2/contacts/{contact_id}",
+                    "spec_line": 22354
+                }
+            ],
+            "note": "PATCH with update_mask; same field gaps as add.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ContactService.php:153",
+                "PHP-iSDK src/isdk.php:247"
+            ],
+            "verified": "parity",
+            "parity_scenarios": 2
+        },
+        {
+            "method": "CreditCardSubmissionService.requestCreditCardId",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/CreditCardSubmissionService.php:23",
+                "PHP-iSDK src/isdk.php:1561"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "CreditCardSubmissionService.requestSubmissionToken",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/CreditCardSubmissionService.php:13",
+                "PHP-iSDK src/isdk.php:1550"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DataService.add",
+            "status": "partial",
+            "rest": [],
+            "note": "Per table, see tables.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:14",
+                "PHP-iSDK src/isdk.php:400",
+                "PHP-iSDK src/isdk.php:409"
+            ],
+            "verified": "parity",
+            "parity_scenarios": 4
+        },
+        {
+            "method": "DataService.addCustomField",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "createContactCustomField",
+                    "method": "POST",
+                    "path": "/rest/v2/contacts/model/customFields",
+                    "spec_line": 9884
+                },
+                {
+                    "operationId": "createOrderCustomField",
+                    "method": "POST",
+                    "path": "/rest/v2/orders/model/customFields",
+                    "spec_line": 4519
+                },
+                {
+                    "operationId": "createSubscriptionCustomField",
+                    "method": "POST",
+                    "path": "/rest/v2/subscriptions/model/customFields",
+                    "spec_line": 1529
+                }
+            ],
+            "note": "Only contact, order and subscription custom fields (plus company via its model).",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:97",
+                "PHP-iSDK src/isdk.php:508"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DataService.authenticateUser",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:107",
+                "PHP-iSDK src/isdk.php:519"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DataService.count",
+            "status": "multi-call",
+            "rest": [
+                {
+                    "operationId": "countContactsForTag",
+                    "method": "GET",
+                    "path": "/rest/v2/tags/{tag_id}/contacts/count",
+                    "spec_line": 26613
+                },
+                {
+                    "operationId": "listContacts",
+                    "method": "GET",
+                    "path": "/rest/v2/contacts",
+                    "spec_line": 9076
+                }
+            ],
+            "note": "Only tag membership has a count endpoint; other counts walk the listing.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:85"
+            ],
+            "verified": "parity",
+            "parity_scenarios": 3
+        },
+        {
+            "method": "DataService.delete",
+            "status": "partial",
+            "rest": [],
+            "note": "Per table, see tables.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:46",
+                "PHP-iSDK src/isdk.php:418"
+            ],
+            "verified": "parity",
+            "parity_scenarios": 1
+        },
+        {
+            "method": "DataService.echo",
+            "status": "none",
+            "rest": [],
+            "note": "Use any cheap GET (e.g. getUserInfo) as a connectivity check.",
+            "legacy_sources": [
+                "PHP-iSDK src/isdk.php:137"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DataService.findByField",
+            "status": "partial",
+            "rest": [],
+            "note": "Per table; only fields listed in each list operation filter are searchable.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:60",
+                "PHP-iSDK src/isdk.php:468"
+            ],
+            "verified": "parity",
+            "parity_scenarios": 1
+        },
+        {
+            "method": "DataService.getAppSetting",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "getApplicationConfigurations",
+                    "method": "GET",
+                    "path": "/rest/v2/settings/applications:getConfiguration",
+                    "spec_line": 27185
+                }
+            ],
+            "note": "Only the settings exposed by the configuration endpoint.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:117",
+                "PHP-iSDK src/isdk.php:390"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DataService.getAppointmentCal",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:126"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DataService.getTemporaryKey",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:136",
+                "PHP-iSDK src/isdk.php:121"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DataService.getUserInfo",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "getUserInfo",
+                    "method": "GET",
+                    "path": "/rest/v2/oauth/connect/userinfo",
+                    "spec_line": 28339
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:156"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DataService.load",
+            "status": "partial",
+            "rest": [],
+            "note": "Per table, see tables.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:25",
+                "PHP-iSDK src/isdk.php:453"
+            ],
+            "verified": "parity",
+            "parity_scenarios": 6
+        },
+        {
+            "method": "DataService.query",
+            "status": "partial",
+            "rest": [],
+            "note": "Per table. XML-RPC % matched anywhere; REST v2 wildcards are trailing * (prefix) only, per the filter descriptions.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:75",
+                "PHP-iSDK src/isdk.php:482",
+                "PHP-iSDK src/isdk.php:495"
+            ],
+            "verified": "parity",
+            "parity_scenarios": 11
+        },
+        {
+            "method": "DataService.update",
+            "status": "partial",
+            "rest": [],
+            "note": "Per table, see tables.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:36",
+                "PHP-iSDK src/isdk.php:430",
+                "PHP-iSDK src/isdk.php:441"
+            ],
+            "verified": "parity",
+            "parity_scenarios": 3
+        },
+        {
+            "method": "DataService.updateCustomField",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "updateOrderCustomField",
+                    "method": "PATCH",
+                    "path": "/rest/v2/orders/model/customFields/{custom_field_id}",
+                    "spec_line": 17804
+                },
+                {
+                    "operationId": "updateSubscriptionCustomField",
+                    "method": "PATCH",
+                    "path": "/rest/v2/subscriptions/model/customFields/{custom_field_id}",
+                    "spec_line": 15131
+                }
+            ],
+            "note": "No update operation for contact custom fields in REST v2 (create/delete only).",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DataService.php:146",
+                "PHP-iSDK src/isdk.php:529"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DiscountService.addCategoryAssignmentToCategoryDiscount",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "createCategoryDiscountCriteria",
+                    "method": "POST",
+                    "path": "/rest/v2/discounts/productCategories/{discount_id}/criteria",
+                    "spec_line": 8491
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:80",
+                "PHP-iSDK src/isdk.php:1443"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DiscountService.addCategoryDiscount",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "createCategoryDiscount",
+                    "method": "POST",
+                    "path": "/rest/v2/discounts/productCategories",
+                    "spec_line": 8423
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:61",
+                "PHP-iSDK src/isdk.php:1426"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DiscountService.addFreeTrial",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "createFreeTrialDiscount",
+                    "method": "POST",
+                    "path": "/rest/v2/discounts/freeTrials",
+                    "spec_line": 8934
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:17",
+                "PHP-iSDK src/isdk.php:1384"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DiscountService.addOrderTotalDiscount",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "createOrderTotalDiscount",
+                    "method": "POST",
+                    "path": "/rest/v2/discounts/orderTotals",
+                    "spec_line": 8680
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:40",
+                "PHP-iSDK src/isdk.php:1407"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DiscountService.addProductTotalDiscount",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "createProductDiscount",
+                    "method": "POST",
+                    "path": "/rest/v2/discounts/products",
+                    "spec_line": 8166
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:103",
+                "PHP-iSDK src/isdk.php:1465"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DiscountService.addShippingTotalDiscount",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "createShippingDiscount",
+                    "method": "POST",
+                    "path": "/rest/v2/discounts/shipping",
+                    "spec_line": 7909
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:125",
+                "PHP-iSDK src/isdk.php:1486"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DiscountService.getCategoryAssignmentsForCategoryDiscount",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "getCategoryDiscount",
+                    "method": "GET",
+                    "path": "/rest/v2/discounts/productCategories/{discount_id}",
+                    "spec_line": 21546
+                }
+            ],
+            "note": "Criteria are read from the discount object.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:89",
+                "PHP-iSDK src/isdk.php:1451"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DiscountService.getCategoryDiscount",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "getCategoryDiscount",
+                    "method": "GET",
+                    "path": "/rest/v2/discounts/productCategories/{discount_id}",
+                    "spec_line": 21546
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:70",
+                "PHP-iSDK src/isdk.php:1434"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DiscountService.getFreeTrial",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "getFreeTrialDiscount",
+                    "method": "GET",
+                    "path": "/rest/v2/discounts/freeTrials/{discount_id}",
+                    "spec_line": 21989
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:26",
+                "PHP-iSDK src/isdk.php:1392"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DiscountService.getOrderTotalDiscount",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "getOrderTotalDiscount",
+                    "method": "GET",
+                    "path": "/rest/v2/discounts/orderTotals/{discount_id}",
+                    "spec_line": 21767
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:49",
+                "PHP-iSDK src/isdk.php:1415"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DiscountService.getProductTotalDiscount",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "getProductDiscount",
+                    "method": "GET",
+                    "path": "/rest/v2/discounts/products/{discount_id}",
+                    "spec_line": 21324
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:112",
+                "PHP-iSDK src/isdk.php:1473"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "DiscountService.getShippingTotalDiscount",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "getShippingDiscount",
+                    "method": "GET",
+                    "path": "/rest/v2/discounts/shipping/{discount_id}",
+                    "spec_line": 21104
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/DiscountService.php:134",
+                "PHP-iSDK src/isdk.php:1494"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "FileService.getDownloadUrl",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "getFile",
+                    "method": "GET",
+                    "path": "/rest/v2/files/{file_id}",
+                    "spec_line": 7136
+                }
+            ],
+            "note": "File metadata; download through getFileData_1.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/FileService.php:22",
+                "PHP-iSDK src/isdk.php:220"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "FileService.getFile",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "getFileData_1",
+                    "method": "GET",
+                    "path": "/rest/v2/files/{file_id}:data",
+                    "spec_line": 29216
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/FileService.php:13",
+                "PHP-iSDK src/isdk.php:171"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "FileService.renameFile",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "updateFile",
+                    "method": "POST",
+                    "path": "/rest/v2/files/{file_id}",
+                    "spec_line": 7204
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/FileService.php:53",
+                "PHP-iSDK src/isdk.php:211"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "FileService.replaceFile",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "updateFile",
+                    "method": "POST",
+                    "path": "/rest/v2/files/{file_id}",
+                    "spec_line": 7204
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/FileService.php:43",
+                "PHP-iSDK src/isdk.php:201"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "FileService.uploadFile",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "createFile",
+                    "method": "POST",
+                    "path": "/rest/v2/files",
+                    "spec_line": 7048
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/FileService.php:33",
+                "PHP-iSDK src/isdk.php:183",
+                "PHP-iSDK src/isdk.php:190"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "FunnelService.achieveGoal",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "achieveGoal",
+                    "method": "POST",
+                    "path": "/rest/v2/automations/goals/achieve",
+                    "spec_line": 11329
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/FunnelService.php:15",
+                "PHP-iSDK src/isdk.php:1578"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.addManualPayment",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "createPaymentForAnOrder",
+                    "method": "POST",
+                    "path": "/rest/v2/orders/{order_id}/payments",
+                    "spec_line": 4291
+                }
+            ],
+            "note": "payment_method_type must match a manual payment type configured in the app (spec).",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:117",
+                "PHP-iSDK src/isdk.php:617"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.addOrderCommissionOverride",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "applyCommissionOnOrderItems",
+                    "method": "POST",
+                    "path": "/rest/v2/orders/{order_id}/items/{order_item_id}:applyCommission",
+                    "spec_line": 4439
+                }
+            ],
+            "note": "Per order item, not per order.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:238",
+                "PHP-iSDK src/isdk.php:635"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.addOrderItem",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "createOrderItem",
+                    "method": "POST",
+                    "path": "/rest/v2/orders/{order_id}/items",
+                    "spec_line": 4365
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:32",
+                "PHP-iSDK src/isdk.php:652"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.addPaymentPlan",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "updateOrder",
+                    "method": "PATCH",
+                    "path": "/rest/v2/orders/{order_id}",
+                    "spec_line": 17294
+                }
+            ],
+            "note": "UpdateOrderRequest.payment_plan (UpdatedPaymentPlan).",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:136",
+                "PHP-iSDK src/isdk.php:672"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.addRecurringCommissionOverride",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:94",
+                "PHP-iSDK src/isdk.php:687"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.addRecurringOrder",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "createSubscription",
+                    "method": "POST",
+                    "path": "/rest/v2/subscriptions",
+                    "spec_line": 1321
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:81",
+                "PHP-iSDK src/isdk.php:703",
+                "PHP-iSDK src/isdk.php:721"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.calculateAmountOwed",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "getOrder",
+                    "method": "GET",
+                    "path": "/rest/v2/orders/{order_id}",
+                    "spec_line": 17162
+                }
+            ],
+            "note": "total_due is a CurrencyValue in minor units; XML-RPC returned a double.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:145",
+                "PHP-iSDK src/isdk.php:732"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.chargeInvoice",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "createPaymentForAnOrder",
+                    "method": "POST",
+                    "path": "/rest/v2/orders/{order_id}/payments",
+                    "spec_line": 4291
+                }
+            ],
+            "note": "Charge a stored method via payment_method_id; merchant selection and the legacy result struct differ.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:45",
+                "PHP-iSDK src/isdk.php:766"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.createBlankOrder",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "createOrder",
+                    "method": "POST",
+                    "path": "/rest/v2/orders",
+                    "spec_line": 3885
+                }
+            ],
+            "note": "order_type ONLINE|OFFLINE and order_time are required.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:17",
+                "PHP-iSDK src/isdk.php:780"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.createInvoiceForRecurring",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "invoiceSubscription",
+                    "method": "POST",
+                    "path": "/rest/v2/subscriptions/{subscription_id}:invoice",
+                    "spec_line": 1390
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:103",
+                "PHP-iSDK src/isdk.php:791"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.deleteInvoice",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "deleteOrder",
+                    "method": "DELETE",
+                    "path": "/rest/v2/orders/{order_id}",
+                    "spec_line": 17231
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:63",
+                "PHP-iSDK src/isdk.php:539"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.deleteSubscription",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "cancelSubscription",
+                    "method": "POST",
+                    "path": "/rest/v2/subscriptions/{subscription_id}:deactivate",
+                    "spec_line": 1458
+                }
+            ],
+            "note": "Deactivates rather than deletes.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:54",
+                "PHP-iSDK src/isdk.php:546"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.getAllPaymentOptions",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:153",
+                "PHP-iSDK src/isdk.php:601"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.getAllShippingOptions",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "listShippingMethods",
+                    "method": "GET",
+                    "path": "/rest/v2/shipping",
+                    "spec_line": 26999
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:212",
+                "PHP-iSDK src/isdk.php:594"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.getInvoiceId",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "getOrder",
+                    "method": "GET",
+                    "path": "/rest/v2/orders/{order_id}",
+                    "spec_line": 17162
+                }
+            ],
+            "note": "invoice_id property.",
+            "legacy_sources": [
+                "PHP-iSDK src/isdk.php:742"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.getOrderId",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "listOrders",
+                    "method": "GET",
+                    "path": "/rest/v2/orders",
+                    "spec_line": 3732
+                }
+            ],
+            "note": "filter=invoice_id==...",
+            "legacy_sources": [
+                "PHP-iSDK src/isdk.php:752"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.getPayments",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "listOrderPayments",
+                    "method": "GET",
+                    "path": "/rest/v2/orders/{order_id}/payments",
+                    "spec_line": 4170
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:162",
+                "PHP-iSDK src/isdk.php:557"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.getPluginStatus",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "PHP-iSDK src/isdk.php:587"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.locateExistingCard",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "listPaymentMethods_1",
+                    "method": "GET",
+                    "path": "/rest/v2/contacts/{contact_id}/paymentMethods",
+                    "spec_line": 29821
+                }
+            ],
+            "note": "Filter supports merchant_account_id only; match last four digits client-side.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:172",
+                "PHP-iSDK src/isdk.php:802"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.recalculateTax",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "applyTax",
+                    "method": "POST",
+                    "path": "/rest/v2/orders/{order_id}:applyTax",
+                    "spec_line": 4101
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:181",
+                "PHP-iSDK src/isdk.php:1220"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.setInvoiceSyncStatus",
+            "status": "none",
+            "rest": [],
+            "note": "OrderV2.synced is readable but UpdateOrderRequest has no synced property.",
+            "legacy_sources": [
+                "PHP-iSDK src/isdk.php:569"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.setPaymentSyncStatus",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "updatePayment",
+                    "method": "PATCH",
+                    "path": "/rest/v2/orders/{order_id}/payments/{payment_id}",
+                    "spec_line": 17399
+                }
+            ],
+            "note": "external_* fields instead of a sync flag.",
+            "legacy_sources": [
+                "PHP-iSDK src/isdk.php:579"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.updateJobRecurringNextBillDate",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "updateSubscription",
+                    "method": "PATCH",
+                    "path": "/rest/v2/subscriptions/{subscription_id}",
+                    "spec_line": 14961
+                }
+            ],
+            "note": "next_bill_date.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:222",
+                "PHP-iSDK src/isdk.php:827"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "InvoiceService.validateCreditCard",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/InvoiceService.php:204",
+                "PHP-iSDK src/isdk.php:815"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "OrderService.placeOrder",
+            "status": "multi-call",
+            "rest": [
+                {
+                    "operationId": "createOrder",
+                    "method": "POST",
+                    "path": "/rest/v2/orders",
+                    "spec_line": 3885
+                },
+                {
+                    "operationId": "createOrderItem",
+                    "method": "POST",
+                    "path": "/rest/v2/orders/{order_id}/items",
+                    "spec_line": 4365
+                },
+                {
+                    "operationId": "applyTax",
+                    "method": "POST",
+                    "path": "/rest/v2/orders/{order_id}:applyTax",
+                    "spec_line": 4101
+                },
+                {
+                    "operationId": "createPaymentForAnOrder",
+                    "method": "POST",
+                    "path": "/rest/v2/orders/{order_id}/payments",
+                    "spec_line": 4291
+                }
+            ],
+            "note": "One legacy call becomes 3+ REST calls; a failed charge leaves an unpaid order you must handle.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/OrderService.php:21",
+                "PHP-iSDK src/isdk.php:1532"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ProductService.deactivateCreditCard",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "deactivatePaymentMethod",
+                    "method": "POST",
+                    "path": "/rest/v2/contacts/{contact_id}/paymentMethods/{payment_method_id}:deactivate",
+                    "spec_line": 9576
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ProductService.php:60",
+                "PHP-iSDK src/isdk.php:1287"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ProductService.decreaseInventory",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "adjustInventory",
+                    "method": "POST",
+                    "path": "/rest/v2/products/{product_id}:adjustInventory",
+                    "spec_line": 2387
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ProductService.php:51",
+                "PHP-iSDK src/isdk.php:1279"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ProductService.decrementInventory",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "adjustInventory",
+                    "method": "POST",
+                    "path": "/rest/v2/products/{product_id}:adjustInventory",
+                    "spec_line": 2387
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ProductService.php:31",
+                "PHP-iSDK src/isdk.php:1261"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ProductService.getInventory",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "getProduct",
+                    "method": "GET",
+                    "path": "/rest/v2/products/{product_id}",
+                    "spec_line": 15658
+                }
+            ],
+            "note": "inventory property.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ProductService.php:13",
+                "PHP-iSDK src/isdk.php:1245"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ProductService.increaseInventory",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "adjustInventory",
+                    "method": "POST",
+                    "path": "/rest/v2/products/{product_id}:adjustInventory",
+                    "spec_line": 2387
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ProductService.php:41",
+                "PHP-iSDK src/isdk.php:1270"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ProductService.incrementInventory",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "adjustInventory",
+                    "method": "POST",
+                    "path": "/rest/v2/products/{product_id}:adjustInventory",
+                    "spec_line": 2387
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ProductService.php:22",
+                "PHP-iSDK src/isdk.php:1253"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "SearchService.getAllReportColumns",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "retrieveReport",
+                    "method": "GET",
+                    "path": "/rest/v2/reporting/reports/{report_id}",
+                    "spec_line": 27619
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/SearchService.php:14",
+                "PHP-iSDK src/isdk.php:1164"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "SearchService.getAvailableQuickSearches",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/SearchService.php:46",
+                "PHP-iSDK src/isdk.php:1186"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "SearchService.getDefaultQuickSearch",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/SearchService.php:68",
+                "PHP-iSDK src/isdk.php:1175"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "SearchService.getSavedSearchResults",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "runReport",
+                    "method": "POST",
+                    "path": "/rest/v2/reporting/reports/{report_id}:run",
+                    "spec_line": 1931
+                }
+            ],
+            "note": "Saved searches become reports; ids and column names change.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/SearchService.php:37",
+                "PHP-iSDK src/isdk.php:1153"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "SearchService.getSavedSearchResultsAllFields",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "runReport",
+                    "method": "POST",
+                    "path": "/rest/v2/reporting/reports/{report_id}:run",
+                    "spec_line": 1931
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/SearchService.php:25",
+                "PHP-iSDK src/isdk.php:1139"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "SearchService.quickSearch",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "listContacts",
+                    "method": "GET",
+                    "path": "/rest/v2/contacts",
+                    "spec_line": 9076
+                }
+            ],
+            "note": "Contacts only, with listContacts filter fields.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/SearchService.php:59",
+                "PHP-iSDK src/isdk.php:1201"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ServiceCallService.addMoveNotes",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "PHP-iSDK src/isdk.php:1089"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ServiceCallService.moveTicketStage",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "PHP-iSDK src/isdk.php:1104"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ShippingService.getAllShippingOptions",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "listShippingMethods",
+                    "method": "GET",
+                    "path": "/rest/v2/shipping",
+                    "spec_line": 26999
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ShippingService.php:12",
+                "PHP-iSDK src/isdk.php:1297"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ShippingService.getFlatRateShippingOption",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "listShippingMethods",
+                    "method": "GET",
+                    "path": "/rest/v2/shipping",
+                    "spec_line": 26999
+                }
+            ],
+            "note": "Only the method list; per-type rate tables are not exposed.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ShippingService.php:21",
+                "PHP-iSDK src/isdk.php:1305"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ShippingService.getOrderQuantityShippingOption",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "listShippingMethods",
+                    "method": "GET",
+                    "path": "/rest/v2/shipping",
+                    "spec_line": 26999
+                }
+            ],
+            "note": "Only the method list; per-type rate tables are not exposed.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ShippingService.php:57",
+                "PHP-iSDK src/isdk.php:1345"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ShippingService.getOrderTotalShippingOption",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "listShippingMethods",
+                    "method": "GET",
+                    "path": "/rest/v2/shipping",
+                    "spec_line": 26999
+                }
+            ],
+            "note": "Only the method list; per-type rate tables are not exposed.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ShippingService.php:30",
+                "PHP-iSDK src/isdk.php:1313"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ShippingService.getOrderTotalShippingRanges",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "listShippingMethods",
+                    "method": "GET",
+                    "path": "/rest/v2/shipping",
+                    "spec_line": 26999
+                }
+            ],
+            "note": "Only the method list; per-type rate tables are not exposed.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ShippingService.php:39",
+                "PHP-iSDK src/isdk.php:1321"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ShippingService.getProductBasedShippingOption",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "listShippingMethods",
+                    "method": "GET",
+                    "path": "/rest/v2/shipping",
+                    "spec_line": 26999
+                }
+            ],
+            "note": "Only the method list; per-type rate tables are not exposed.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ShippingService.php:48",
+                "PHP-iSDK src/isdk.php:1329"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ShippingService.getProductShippingPricesForProductShippingOption",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "listShippingMethods",
+                    "method": "GET",
+                    "path": "/rest/v2/shipping",
+                    "spec_line": 26999
+                }
+            ],
+            "note": "Only the method list; per-type rate tables are not exposed.",
+            "legacy_sources": [
+                "PHP-iSDK src/isdk.php:1337"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ShippingService.getUpsShippingOption",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "listShippingMethods",
+                    "method": "GET",
+                    "path": "/rest/v2/shipping",
+                    "spec_line": 26999
+                }
+            ],
+            "note": "Only the method list; per-type rate tables are not exposed.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ShippingService.php:75",
+                "PHP-iSDK src/isdk.php:1369"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ShippingService.getWeightBasedShippingOption",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "listShippingMethods",
+                    "method": "GET",
+                    "path": "/rest/v2/shipping",
+                    "spec_line": 26999
+                }
+            ],
+            "note": "Only the method list; per-type rate tables are not exposed.",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/ShippingService.php:66",
+                "PHP-iSDK src/isdk.php:1353"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "ShippingService.getWeightBasedShippingRanges",
+            "status": "partial",
+            "rest": [
+                {
+                    "operationId": "listShippingMethods",
+                    "method": "GET",
+                    "path": "/rest/v2/shipping",
+                    "spec_line": 26999
+                }
+            ],
+            "note": "Only the method list; per-type rate tables are not exposed.",
+            "legacy_sources": [
+                "PHP-iSDK src/isdk.php:1361"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "WebFormService.getHTML",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "getHtml",
+                    "method": "GET",
+                    "path": "/rest/v2/webforms/{webform_id}:data",
+                    "spec_line": 25921
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/WebFormService.php:21",
+                "PHP-iSDK src/isdk.php:1234"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "WebFormService.getMap",
+            "status": "exact",
+            "rest": [
+                {
+                    "operationId": "listWebforms",
+                    "method": "GET",
+                    "path": "/rest/v2/webforms",
+                    "spec_line": 25808
+                }
+            ],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/WebFormService.php:12",
+                "PHP-iSDK src/isdk.php:1226"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "WebTrackingService.getWebTrackingScriptTag",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/WebTrackingService.php:12"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        },
+        {
+            "method": "WebTrackingService.getWebTrackingScriptUrl",
+            "status": "none",
+            "rest": [],
+            "note": "",
+            "legacy_sources": [
+                "infusionsoft/php-sdk 1.6.8 src/Infusionsoft/Api/WebTrackingService.php:21"
+            ],
+            "verified": "spec-read",
+            "parity_scenarios": 0
+        }
+    ],
+    "tables": [
+        {
+            "table": "Contact",
+            "status": "partial",
+            "rest": {
+                "list": {
+                    "operationId": "listContacts",
+                    "method": "GET",
+                    "path": "/rest/v2/contacts",
+                    "spec_line": 9076
+                },
+                "get": {
+                    "operationId": "getContact",
+                    "method": "GET",
+                    "path": "/rest/v2/contacts/{contact_id}",
+                    "spec_line": 22210
+                },
+                "create": {
+                    "operationId": "createContact",
+                    "method": "POST",
+                    "path": "/rest/v2/contacts",
+                    "spec_line": 9260
+                },
+                "update": {
+                    "operationId": "updateContact",
+                    "method": "PATCH",
+                    "path": "/rest/v2/contacts/{contact_id}",
+                    "spec_line": 22354
+                },
+                "delete": {
+                    "operationId": "deleteContact",
+                    "method": "DELETE",
+                    "path": "/rest/v2/contacts/{contact_id}",
+                    "spec_line": 22291
+                }
+            },
+            "note": "Query only on documented filter fields (email, given_name, family_name, ids, company_id, city, state, ...); % anywhere-wildcards become prefix-only.",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Contact.php:86"
+        },
+        {
+            "table": "ContactGroup",
+            "status": "exact",
+            "rest": {
+                "list": {
+                    "operationId": "listTags",
+                    "method": "GET",
+                    "path": "/rest/v2/tags",
+                    "spec_line": 665
+                },
+                "get": {
+                    "operationId": "getTag",
+                    "method": "GET",
+                    "path": "/rest/v2/tags/{tag_id}",
+                    "spec_line": 14459
+                },
+                "create": {
+                    "operationId": "createTag",
+                    "method": "POST",
+                    "path": "/rest/v2/tags",
+                    "spec_line": 785
+                },
+                "update": {
+                    "operationId": "updateTag",
+                    "method": "PATCH",
+                    "path": "/rest/v2/tags/{tag_id}",
+                    "spec_line": 14589
+                },
+                "delete": {
+                    "operationId": "deleteTag",
+                    "method": "DELETE",
+                    "path": "/rest/v2/tags/{tag_id}",
+                    "spec_line": 14526
+                }
+            },
+            "note": "Groups are tags.",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/ContactGroup.php:9"
+        },
+        {
+            "table": "ContactGroupCategory",
+            "status": "exact",
+            "rest": {
+                "list": {
+                    "operationId": "listTagCategories",
+                    "method": "GET",
+                    "path": "/rest/v2/tags/categories",
+                    "spec_line": 999
+                },
+                "get": {
+                    "operationId": "getCategory",
+                    "method": "GET",
+                    "path": "/rest/v2/tags/categories/{tag_category_id}",
+                    "spec_line": 14677
+                },
+                "create": {
+                    "operationId": "createTagCategory",
+                    "method": "POST",
+                    "path": "/rest/v2/tags/categories",
+                    "spec_line": 1112
+                },
+                "update": {
+                    "operationId": "updateTagCategory",
+                    "method": "PATCH",
+                    "path": "/rest/v2/tags/categories/{tag_category_id}",
+                    "spec_line": 14807
+                },
+                "delete": {
+                    "operationId": "deleteTagCategory",
+                    "method": "DELETE",
+                    "path": "/rest/v2/tags/categories/{tag_category_id}",
+                    "spec_line": 14744
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/ContactGroupCategory.php:8"
+        },
+        {
+            "table": "ContactGroupAssign",
+            "status": "multi-call",
+            "rest": {
+                "list": {
+                    "operationId": "listTagsForContact",
+                    "method": "GET",
+                    "path": "/rest/v2/contacts/{contact_id}/tags",
+                    "spec_line": 29697
+                }
+            },
+            "note": "Query by ContactId -> listTagsForContact; by GroupId -> listContactsWithTagId; whole table -> listTagsAcrossContacts.",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/ContactGroupAssign.php:9"
+        },
+        {
+            "table": "Company",
+            "status": "partial",
+            "rest": {
+                "list": {
+                    "operationId": "listCompanies",
+                    "method": "GET",
+                    "path": "/rest/v2/companies",
+                    "spec_line": 10392
+                },
+                "get": {
+                    "operationId": "getCompany",
+                    "method": "GET",
+                    "path": "/rest/v2/companies/{company_id}",
+                    "spec_line": 23343
+                },
+                "create": {
+                    "operationId": "createCompany",
+                    "method": "POST",
+                    "path": "/rest/v2/companies",
+                    "spec_line": 10545
+                },
+                "update": {
+                    "operationId": "updateCompany",
+                    "method": "PATCH",
+                    "path": "/rest/v2/companies/{company_id}",
+                    "spec_line": 23483
+                },
+                "delete": {
+                    "operationId": "deleteCompany",
+                    "method": "DELETE",
+                    "path": "/rest/v2/companies/{company_id}",
+                    "spec_line": 23420
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Company.php:81"
+        },
+        {
+            "table": "Job",
+            "status": "partial",
+            "rest": {
+                "list": {
+                    "operationId": "listOrders",
+                    "method": "GET",
+                    "path": "/rest/v2/orders",
+                    "spec_line": 3732
+                },
+                "get": {
+                    "operationId": "getOrder",
+                    "method": "GET",
+                    "path": "/rest/v2/orders/{order_id}",
+                    "spec_line": 17162
+                },
+                "create": {
+                    "operationId": "createOrder",
+                    "method": "POST",
+                    "path": "/rest/v2/orders",
+                    "spec_line": 3885
+                },
+                "update": {
+                    "operationId": "updateOrder",
+                    "method": "PATCH",
+                    "path": "/rest/v2/orders/{order_id}",
+                    "spec_line": 17294
+                },
+                "delete": {
+                    "operationId": "deleteOrder",
+                    "method": "DELETE",
+                    "path": "/rest/v2/orders/{order_id}",
+                    "spec_line": 17231
+                }
+            },
+            "note": "Job and Invoice are merged into one order object.",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Job.php:29"
+        },
+        {
+            "table": "Invoice",
+            "status": "partial",
+            "rest": {
+                "list": {
+                    "operationId": "listOrders",
+                    "method": "GET",
+                    "path": "/rest/v2/orders",
+                    "spec_line": 3732
+                },
+                "get": {
+                    "operationId": "getOrder",
+                    "method": "GET",
+                    "path": "/rest/v2/orders/{order_id}",
+                    "spec_line": 17162
+                }
+            },
+            "note": "Read through the order (total, total_paid, total_due as CurrencyValue minor units).",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Invoice.php:24"
+        },
+        {
+            "table": "OrderItem",
+            "status": "multi-call",
+            "rest": {
+                "get": {
+                    "operationId": "getOrderItem",
+                    "method": "GET",
+                    "path": "/rest/v2/orders/{order_id}/items/{order_item_id}",
+                    "spec_line": 17498
+                },
+                "create": {
+                    "operationId": "createOrderItem",
+                    "method": "POST",
+                    "path": "/rest/v2/orders/{order_id}/items",
+                    "spec_line": 4365
+                },
+                "update": {
+                    "operationId": "updateOrderItem",
+                    "method": "PATCH",
+                    "path": "/rest/v2/orders/{order_id}/items/{order_item_id}",
+                    "spec_line": 17638
+                },
+                "delete": {
+                    "operationId": "deleteOrderItem",
+                    "method": "DELETE",
+                    "path": "/rest/v2/orders/{order_id}/items/{order_item_id}",
+                    "spec_line": 17570
+                }
+            },
+            "note": "No cross-order item listing; read order_items per order.",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/OrderItem.php:16"
+        },
+        {
+            "table": "InvoiceItem",
+            "status": "partial",
+            "rest": {
+                "get": {
+                    "operationId": "getOrder",
+                    "method": "GET",
+                    "path": "/rest/v2/orders/{order_id}",
+                    "spec_line": 17162
+                }
+            },
+            "note": "Read via order_items.",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/InvoiceItem.php:13"
+        },
+        {
+            "table": "Payment",
+            "status": "partial",
+            "rest": {
+                "list": {
+                    "operationId": "listPayments",
+                    "method": "GET",
+                    "path": "/rest/v2/sales/payments",
+                    "spec_line": 27387
+                }
+            },
+            "note": "Payment.PayAmt double; REST amount types differ per endpoint (R13).",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Payment.php:17"
+        },
+        {
+            "table": "InvoicePayment",
+            "status": "exact",
+            "rest": {
+                "list": {
+                    "operationId": "listOrderPayments",
+                    "method": "GET",
+                    "path": "/rest/v2/orders/{order_id}/payments",
+                    "spec_line": 4170
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/InvoicePayment.php:12"
+        },
+        {
+            "table": "PayPlan",
+            "status": "partial",
+            "rest": {
+                "get": {
+                    "operationId": "getOrder",
+                    "method": "GET",
+                    "path": "/rest/v2/orders/{order_id}",
+                    "spec_line": 17162
+                },
+                "update": {
+                    "operationId": "updateOrder",
+                    "method": "PATCH",
+                    "path": "/rest/v2/orders/{order_id}",
+                    "spec_line": 17294
+                }
+            },
+            "note": "payment_plan on the order.",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/PayPlan.php:13"
+        },
+        {
+            "table": "Product",
+            "status": "partial",
+            "rest": {
+                "list": {
+                    "operationId": "listProducts",
+                    "method": "GET",
+                    "path": "/rest/v2/products",
+                    "spec_line": 2195
+                },
+                "get": {
+                    "operationId": "getProduct",
+                    "method": "GET",
+                    "path": "/rest/v2/products/{product_id}",
+                    "spec_line": 15658
+                },
+                "create": {
+                    "operationId": "createProduct",
+                    "method": "POST",
+                    "path": "/rest/v2/products",
+                    "spec_line": 2319
+                },
+                "update": {
+                    "operationId": "updateProduct",
+                    "method": "PATCH",
+                    "path": "/rest/v2/products/{product_id}",
+                    "spec_line": 15790
+                },
+                "delete": {
+                    "operationId": "deleteProduct",
+                    "method": "DELETE",
+                    "path": "/rest/v2/products/{product_id}",
+                    "spec_line": 15726
+                }
+            },
+            "note": "ProductPrice double -> price in minor units (create) / CurrencyValue (read).",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Product.php:22"
+        },
+        {
+            "table": "ProductCategory",
+            "status": "exact",
+            "rest": {
+                "list": {
+                    "operationId": "listProductCategories",
+                    "method": "GET",
+                    "path": "/rest/v2/productCategories",
+                    "spec_line": 3267
+                },
+                "get": {
+                    "operationId": "getProductCategory",
+                    "method": "GET",
+                    "path": "/rest/v2/productCategories/{category_id}",
+                    "spec_line": 16943
+                },
+                "create": {
+                    "operationId": "createProductCategory",
+                    "method": "POST",
+                    "path": "/rest/v2/productCategories",
+                    "spec_line": 3384
+                },
+                "update": {
+                    "operationId": "updateProductCategory",
+                    "method": "PATCH",
+                    "path": "/rest/v2/productCategories/{category_id}",
+                    "spec_line": 17074
+                },
+                "delete": {
+                    "operationId": "deleteProductCategory",
+                    "method": "DELETE",
+                    "path": "/rest/v2/productCategories/{category_id}",
+                    "spec_line": 17011
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/ProductCategory.php:9"
+        },
+        {
+            "table": "ProductOption",
+            "status": "exact",
+            "rest": {
+                "list": {
+                    "operationId": "listProductOptions",
+                    "method": "GET",
+                    "path": "/rest/v2/products/{product_id}/options",
+                    "spec_line": 2650
+                },
+                "get": {
+                    "operationId": "getProductOption",
+                    "method": "GET",
+                    "path": "/rest/v2/products/{product_id}/options/{product_option_id}",
+                    "spec_line": 16141
+                },
+                "create": {
+                    "operationId": "createProductOption",
+                    "method": "POST",
+                    "path": "/rest/v2/products/{product_id}/options",
+                    "spec_line": 2718
+                },
+                "update": {
+                    "operationId": "updateProductOption",
+                    "method": "PATCH",
+                    "path": "/rest/v2/products/{product_id}/options/{product_option_id}",
+                    "spec_line": 16285
+                },
+                "delete": {
+                    "operationId": "deleteProductOption",
+                    "method": "DELETE",
+                    "path": "/rest/v2/products/{product_id}/options/{product_option_id}",
+                    "spec_line": 16215
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/ProductOption.php:19"
+        },
+        {
+            "table": "RecurringOrder",
+            "status": "partial",
+            "rest": {
+                "list": {
+                    "operationId": "listSubscriptions",
+                    "method": "GET",
+                    "path": "/rest/v2/subscriptions",
+                    "spec_line": 1180
+                },
+                "get": {
+                    "operationId": "getSubscription",
+                    "method": "GET",
+                    "path": "/rest/v2/subscriptions/{subscription_id}",
+                    "spec_line": 14894
+                },
+                "create": {
+                    "operationId": "createSubscription",
+                    "method": "POST",
+                    "path": "/rest/v2/subscriptions",
+                    "spec_line": 1321
+                },
+                "update": {
+                    "operationId": "updateSubscription",
+                    "method": "PATCH",
+                    "path": "/rest/v2/subscriptions/{subscription_id}",
+                    "spec_line": 14961
+                }
+            },
+            "note": "No delete; cancelSubscription deactivates.",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/RecurringOrder.php:31"
+        },
+        {
+            "table": "SubscriptionPlan",
+            "status": "exact",
+            "rest": {
+                "list": {
+                    "operationId": "listSubscriptionPlans",
+                    "method": "GET",
+                    "path": "/rest/v2/products/{product_id}/subscriptions",
+                    "spec_line": 2462
+                },
+                "get": {
+                    "operationId": "fetchSubscriptionPlan",
+                    "method": "GET",
+                    "path": "/rest/v2/products/{product_id}/subscriptions/{subscription_plan_id}",
+                    "spec_line": 15898
+                },
+                "create": {
+                    "operationId": "createSubscriptionPlans",
+                    "method": "POST",
+                    "path": "/rest/v2/products/{product_id}/subscriptions",
+                    "spec_line": 2576
+                },
+                "update": {
+                    "operationId": "updateSubscriptionPlan",
+                    "method": "PATCH",
+                    "path": "/rest/v2/products/{product_id}/subscriptions/{subscription_plan_id}",
+                    "spec_line": 16042
+                },
+                "delete": {
+                    "operationId": "deleteSubscriptionPlan",
+                    "method": "DELETE",
+                    "path": "/rest/v2/products/{product_id}/subscriptions/{subscription_plan_id}",
+                    "spec_line": 15972
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/SubscriptionPlan.php:19"
+        },
+        {
+            "table": "Affiliate",
+            "status": "exact",
+            "rest": {
+                "list": {
+                    "operationId": "listAffiliate",
+                    "method": "GET",
+                    "path": "/rest/v2/affiliates",
+                    "spec_line": 11721
+                },
+                "get": {
+                    "operationId": "getAffiliate",
+                    "method": "GET",
+                    "path": "/rest/v2/affiliates/{id}",
+                    "spec_line": 24414
+                },
+                "create": {
+                    "operationId": "addAffiliate",
+                    "method": "POST",
+                    "path": "/rest/v2/affiliates",
+                    "spec_line": 11865
+                },
+                "update": {
+                    "operationId": "updateAffiliate",
+                    "method": "PATCH",
+                    "path": "/rest/v2/affiliates/{id}",
+                    "spec_line": 24544
+                },
+                "delete": {
+                    "operationId": "deleteAffiliate",
+                    "method": "DELETE",
+                    "path": "/rest/v2/affiliates/{id}",
+                    "spec_line": 24481
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Affiliate.php:21"
+        },
+        {
+            "table": "Referral",
+            "status": "partial",
+            "rest": {
+                "list": {
+                    "operationId": "listReferrals",
+                    "method": "GET",
+                    "path": "/rest/v2/referrals",
+                    "spec_line": 2006
+                },
+                "create": {
+                    "operationId": "createReferral",
+                    "method": "POST",
+                    "path": "/rest/v2/referrals",
+                    "spec_line": 2127
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Referral.php:14"
+        },
+        {
+            "table": "Lead",
+            "status": "partial",
+            "rest": {
+                "list": {
+                    "operationId": "listOpportunities",
+                    "method": "GET",
+                    "path": "/rest/v2/opportunities",
+                    "spec_line": 4854
+                },
+                "get": {
+                    "operationId": "getOpportunity",
+                    "method": "GET",
+                    "path": "/rest/v2/opportunities/{opportunity_id}",
+                    "spec_line": 18331
+                },
+                "create": {
+                    "operationId": "createOpportunity",
+                    "method": "POST",
+                    "path": "/rest/v2/opportunities",
+                    "spec_line": 5002
+                },
+                "update": {
+                    "operationId": "updateOpportunity",
+                    "method": "PATCH",
+                    "path": "/rest/v2/opportunities/{opportunity_id}",
+                    "spec_line": 18484
+                },
+                "delete": {
+                    "operationId": "deleteOpportunity",
+                    "method": "DELETE",
+                    "path": "/rest/v2/opportunities/{opportunity_id}",
+                    "spec_line": 18421
+                }
+            },
+            "note": "Leads are opportunities.",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Lead.php:21"
+        },
+        {
+            "table": "Stage",
+            "status": "exact",
+            "rest": {
+                "list": {
+                    "operationId": "listOpportunityStages",
+                    "method": "GET",
+                    "path": "/rest/v2/opportunities/stages",
+                    "spec_line": 5094
+                },
+                "get": {
+                    "operationId": "getOpportunityStage",
+                    "method": "GET",
+                    "path": "/rest/v2/opportunities/stages/{stage_id}",
+                    "spec_line": 18605
+                },
+                "create": {
+                    "operationId": "createOpportunityStage",
+                    "method": "POST",
+                    "path": "/rest/v2/opportunities/stages",
+                    "spec_line": 5194
+                },
+                "update": {
+                    "operationId": "updateOpportunityStage",
+                    "method": "PATCH",
+                    "path": "/rest/v2/opportunities/stages/{stage_id}",
+                    "spec_line": 18735
+                },
+                "delete": {
+                    "operationId": "deleteOpportunityStage",
+                    "method": "DELETE",
+                    "path": "/rest/v2/opportunities/stages/{stage_id}",
+                    "spec_line": 18672
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Stage.php:9"
+        },
+        {
+            "table": "StageMove",
+            "status": "exact",
+            "rest": {
+                "list": {
+                    "operationId": "listOpportunityStageMoves",
+                    "method": "GET",
+                    "path": "/rest/v2/opportunities/stageMoves",
+                    "spec_line": 28107
+                },
+                "get": {
+                    "operationId": "getOpportunityStageMove",
+                    "method": "GET",
+                    "path": "/rest/v2/opportunities/stageMoves/{stage_move_id}",
+                    "spec_line": 28208
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/StageMove.php:14"
+        },
+        {
+            "table": "ContactAction",
+            "status": "multi-call",
+            "rest": {
+                "list": {
+                    "operationId": "listAllNotes",
+                    "method": "GET",
+                    "path": "/rest/v2/notes",
+                    "spec_line": 28401
+                }
+            },
+            "note": "Split into notes, tasks (listTasks) and appointments (listAppointments).",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/ContactAction.php:24"
+        },
+        {
+            "table": "LeadSource",
+            "status": "exact",
+            "rest": {
+                "list": {
+                    "operationId": "listLeadSources",
+                    "method": "GET",
+                    "path": "/rest/v2/leadSources",
+                    "spec_line": 5941
+                },
+                "get": {
+                    "operationId": "getLeadSource",
+                    "method": "GET",
+                    "path": "/rest/v2/leadSources/{lead_source_id}",
+                    "spec_line": 20015
+                },
+                "create": {
+                    "operationId": "createLeadSource",
+                    "method": "POST",
+                    "path": "/rest/v2/leadSources",
+                    "spec_line": 6074
+                },
+                "update": {
+                    "operationId": "updateLeadSource",
+                    "method": "PATCH",
+                    "path": "/rest/v2/leadSources/{lead_source_id}",
+                    "spec_line": 20147
+                },
+                "delete": {
+                    "operationId": "deleteLeadSource",
+                    "method": "DELETE",
+                    "path": "/rest/v2/leadSources/{lead_source_id}",
+                    "spec_line": 20083
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/LeadSource.php:16"
+        },
+        {
+            "table": "LeadSourceCategory",
+            "status": "exact",
+            "rest": {
+                "list": {
+                    "operationId": "listLeadSourceCategories",
+                    "method": "GET",
+                    "path": "/rest/v2/leadSourceCategories",
+                    "spec_line": 6541
+                },
+                "get": {
+                    "operationId": "getLeadSourceCategory",
+                    "method": "GET",
+                    "path": "/rest/v2/leadSourceCategories/{lead_source_category_id}",
+                    "spec_line": 20725
+                },
+                "create": {
+                    "operationId": "createLeadSourceCategory",
+                    "method": "POST",
+                    "path": "/rest/v2/leadSourceCategories",
+                    "spec_line": 6657
+                },
+                "update": {
+                    "operationId": "updateLeadSourceCategory",
+                    "method": "PATCH",
+                    "path": "/rest/v2/leadSourceCategories/{lead_source_category_id}",
+                    "spec_line": 20857
+                },
+                "delete": {
+                    "operationId": "deleteLeadSourceCategory",
+                    "method": "DELETE",
+                    "path": "/rest/v2/leadSourceCategories/{lead_source_category_id}",
+                    "spec_line": 20793
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/LeadSourceCategory.php:8"
+        },
+        {
+            "table": "LeadSourceExpense",
+            "status": "exact",
+            "rest": {
+                "list": {
+                    "operationId": "listLeadSourceExpenses",
+                    "method": "GET",
+                    "path": "/rest/v2/leadSources/{lead_source_id}/expenses",
+                    "spec_line": 6344
+                },
+                "get": {
+                    "operationId": "getLeadSourceExpense",
+                    "method": "GET",
+                    "path": "/rest/v2/leadSources/{lead_source_id}/expenses/{lead_source_expense_id}",
+                    "spec_line": 20485
+                },
+                "create": {
+                    "operationId": "createLeadSourceExpense",
+                    "method": "POST",
+                    "path": "/rest/v2/leadSources/{lead_source_id}/expenses",
+                    "spec_line": 6466
+                },
+                "update": {
+                    "operationId": "updateLeadSourceExpense",
+                    "method": "PATCH",
+                    "path": "/rest/v2/leadSources/{lead_source_id}/expenses/{lead_source_expense_id}",
+                    "spec_line": 20629
+                },
+                "delete": {
+                    "operationId": "deleteLeadSourceExpense",
+                    "method": "DELETE",
+                    "path": "/rest/v2/leadSources/{lead_source_id}/expenses/{lead_source_expense_id}",
+                    "spec_line": 20559
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/LeadSourceExpense.php:12"
+        },
+        {
+            "table": "LeadSourceRecurringExpense",
+            "status": "exact",
+            "rest": {
+                "list": {
+                    "operationId": "listLeadSourceRecurringExpenses",
+                    "method": "GET",
+                    "path": "/rest/v2/leadSources/{lead_source_id}/recurringExpenses",
+                    "spec_line": 6143
+                },
+                "get": {
+                    "operationId": "getLeadSourceRecurringExpense",
+                    "method": "GET",
+                    "path": "/rest/v2/leadSources/{lead_source_id}/recurringExpenses/{lead_source_recurring_expense_id}",
+                    "spec_line": 20243
+                },
+                "create": {
+                    "operationId": "createLeadSourceRecurringExpense",
+                    "method": "POST",
+                    "path": "/rest/v2/leadSources/{lead_source_id}/recurringExpenses",
+                    "spec_line": 6269
+                },
+                "update": {
+                    "operationId": "updateLeadSourceRecurringExpense",
+                    "method": "PATCH",
+                    "path": "/rest/v2/leadSources/{lead_source_id}/recurringExpenses/{lead_source_recurring_expense_id}",
+                    "spec_line": 20388
+                },
+                "delete": {
+                    "operationId": "deleteLeadSourceRecurringExpense",
+                    "method": "DELETE",
+                    "path": "/rest/v2/leadSources/{lead_source_id}/recurringExpenses/{lead_source_recurring_expense_id}",
+                    "spec_line": 20318
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/LeadSourceRecurringExpense.php:13"
+        },
+        {
+            "table": "Campaign",
+            "status": "partial",
+            "rest": {
+                "list": {
+                    "operationId": "listCampaigns",
+                    "method": "GET",
+                    "path": "/rest/v2/campaigns",
+                    "spec_line": 30431
+                },
+                "get": {
+                    "operationId": "getCampaign",
+                    "method": "GET",
+                    "path": "/rest/v2/campaigns/{campaign_id}",
+                    "spec_line": 30543
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Campaign.php:8"
+        },
+        {
+            "table": "CreditCard",
+            "status": "partial",
+            "rest": {
+                "list": {
+                    "operationId": "listPaymentMethods_1",
+                    "method": "GET",
+                    "path": "/rest/v2/contacts/{contact_id}/paymentMethods",
+                    "spec_line": 29821
+                },
+                "delete": {
+                    "operationId": "deletePaymentMethod",
+                    "method": "DELETE",
+                    "path": "/rest/v2/contacts/{contact_id}/paymentMethods/{payment_method_id}",
+                    "spec_line": 32190
+                }
+            },
+            "note": "Card numbers are never returned; filter by merchant_account_id only.",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/CreditCard.php:41"
+        },
+        {
+            "table": "User",
+            "status": "partial",
+            "rest": {
+                "list": {
+                    "operationId": "listPaginatedUsers",
+                    "method": "GET",
+                    "path": "/rest/v2/users",
+                    "spec_line": 25990
+                },
+                "get": {
+                    "operationId": "getUserById",
+                    "method": "GET",
+                    "path": "/rest/v2/users/{user_id}",
+                    "spec_line": 13448
+                },
+                "update": {
+                    "operationId": "updateUser",
+                    "method": "PATCH",
+                    "path": "/rest/v2/users/{user_id}",
+                    "spec_line": 13515
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/User.php:31"
+        },
+        {
+            "table": "UserGroup",
+            "status": "exact",
+            "rest": {
+                "list": {
+                    "operationId": "listUserGroups",
+                    "method": "GET",
+                    "path": "/rest/v2/userGroups",
+                    "spec_line": 26170
+                },
+                "get": {
+                    "operationId": "getUserGroup",
+                    "method": "GET",
+                    "path": "/rest/v2/userGroups/{user_group_id}",
+                    "spec_line": 26232
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/UserGroup.php:8"
+        },
+        {
+            "table": "FileBox",
+            "status": "exact",
+            "rest": {
+                "list": {
+                    "operationId": "listFiles",
+                    "method": "GET",
+                    "path": "/rest/v2/files",
+                    "spec_line": 6928
+                },
+                "get": {
+                    "operationId": "getFile",
+                    "method": "GET",
+                    "path": "/rest/v2/files/{file_id}",
+                    "spec_line": 7136
+                },
+                "create": {
+                    "operationId": "createFile",
+                    "method": "POST",
+                    "path": "/rest/v2/files",
+                    "spec_line": 7048
+                },
+                "update": {
+                    "operationId": "updateFile",
+                    "method": "POST",
+                    "path": "/rest/v2/files/{file_id}",
+                    "spec_line": 7204
+                },
+                "delete": {
+                    "operationId": "deleteFile",
+                    "method": "DELETE",
+                    "path": "/rest/v2/files/{file_id}",
+                    "spec_line": 7301
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/FileBox.php:11"
+        },
+        {
+            "table": "Template",
+            "status": "partial",
+            "rest": {
+                "list": {
+                    "operationId": "listEmailTemplates",
+                    "method": "GET",
+                    "path": "/rest/v2/emails/templates",
+                    "spec_line": 29416
+                },
+                "get": {
+                    "operationId": "getEmailTemplate",
+                    "method": "GET",
+                    "path": "/rest/v2/emails/templates/{email_template_id}",
+                    "spec_line": 29513
+                }
+            },
+            "note": "Email templates read-only; note templates via listNoteTemplates.",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Template.php:9"
+        },
+        {
+            "table": "EmailAddStatus",
+            "status": "partial",
+            "rest": {
+                "list": {
+                    "operationId": "listEmailAddressStatuses",
+                    "method": "GET",
+                    "path": "/rest/v2/emailAddresses",
+                    "spec_line": 29581
+                }
+            },
+            "note": "",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/EmailAddStatus.php:13"
+        },
+        {
+            "table": "DataFormField",
+            "status": "partial",
+            "rest": {
+                "get": {
+                    "operationId": "retrieveContactModel",
+                    "method": "GET",
+                    "path": "/rest/v2/contacts/model",
+                    "spec_line": 30068
+                }
+            },
+            "note": "Custom field definitions via the contact/order/subscription model endpoints.",
+            "legacy_source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/DataFormField.php:14"
+        }
+    ]
+}

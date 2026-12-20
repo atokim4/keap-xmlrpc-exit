@@ -1,0 +1,1009 @@
+{
+    "generated_by": "scripts/build-tables.php",
+    "source": "novaksolutions/infusionsoft-php-sdk@master",
+    "tables": {
+        "ActionSequence": {
+            "fields": [
+                "Id",
+                "TemplateName",
+                "VisibleToTheseUsers"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/ActionSequence.php:8"
+        },
+        "Affiliate": {
+            "fields": [
+                "Id",
+                "ContactId",
+                "ParentId",
+                "LeadAmt",
+                "LeadPercent",
+                "SaleAmt",
+                "SalePercent",
+                "PayoutType",
+                "DefCommissionType",
+                "Status",
+                "AffName",
+                "Password",
+                "AffCode",
+                "NotifyLead",
+                "NotifySale",
+                "LeadCookieFor"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Affiliate.php:21"
+        },
+        "CCharge": {
+            "fields": [
+                "Id",
+                "CCId",
+                "PaymentId",
+                "PaymentGatewayId",
+                "MerchantId",
+                "OrderNum",
+                "RefNum",
+                "ApprCode",
+                "Amt"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/CCharge.php:14"
+        },
+        "CProgram": {
+            "fields": [
+                "Id",
+                "ProgramName",
+                "DefaultPrice",
+                "DefaultCycle",
+                "DefaultFrequency",
+                "Sku",
+                "ShortDescription",
+                "BillingType",
+                "Description",
+                "HideInStore",
+                "Status",
+                "Taxable",
+                "Family"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/CProgram.php:18"
+        },
+        "Campaign": {
+            "fields": [
+                "Id",
+                "Name",
+                "Status"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Campaign.php:8"
+        },
+        "CampaignStep": {
+            "fields": [
+                "Id",
+                "CampaignId",
+                "TemplateId",
+                "StepStatus",
+                "StepTitle"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/CampaignStep.php:10"
+        },
+        "Campaignee": {
+            "fields": [
+                "CampaignId",
+                "Status",
+                "Campaign",
+                "ContactId"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Campaignee.php:10"
+        },
+        "Company": {
+            "fields": [
+                "Address1Type",
+                "Address2Street1",
+                "Address2Street2",
+                "Address2Type",
+                "Address3Street1",
+                "Address3Street2",
+                "Address3Type",
+                "Anniversary",
+                "AssistantName",
+                "AssistantPhone",
+                "BillingInformation",
+                "Birthday",
+                "City",
+                "City2",
+                "City3",
+                "Company",
+                "AccountId",
+                "CompanyID",
+                "ContactNotes",
+                "ContactType",
+                "Country",
+                "Country2",
+                "Country3",
+                "CreatedBy",
+                "DateCreated",
+                "Email",
+                "EmailAddress2",
+                "EmailAddress3",
+                "Fax1",
+                "Fax1Type",
+                "Fax2",
+                "Fax2Type",
+                "FirstName",
+                "Groups",
+                "Id",
+                "JobTitle",
+                "LastName",
+                "LastUpdated",
+                "LastUpdatedBy",
+                "MiddleName",
+                "Nickname",
+                "OwnerID",
+                "Password",
+                "Phone1",
+                "Phone1Ext",
+                "Phone1Type",
+                "Phone2",
+                "Phone2Ext",
+                "Phone2Type",
+                "Phone3",
+                "Phone3Ext",
+                "Phone3Type",
+                "Phone4",
+                "Phone4Ext",
+                "Phone4Type",
+                "Phone5",
+                "Phone5Ext",
+                "Phone5Type",
+                "PostalCode",
+                "PostalCode2",
+                "PostalCode3",
+                "ReferralCode",
+                "SpouseName",
+                "State",
+                "State2",
+                "State3",
+                "StreetAddress1",
+                "StreetAddress2",
+                "Suffix",
+                "Title",
+                "Username",
+                "Validated",
+                "Website",
+                "ZipFour1",
+                "ZipFour2",
+                "ZipFour3"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Company.php:81"
+        },
+        "Contact": {
+            "fields": [
+                "Address1Type",
+                "Address2Street1",
+                "Address2Street2",
+                "Address2Type",
+                "Address3Street1",
+                "Address3Street2",
+                "Address3Type",
+                "Anniversary",
+                "AssistantName",
+                "AssistantPhone",
+                "BillingInformation",
+                "Birthday",
+                "City",
+                "City2",
+                "City3",
+                "Company",
+                "AccountId",
+                "CompanyID",
+                "ContactNotes",
+                "ContactType",
+                "Country",
+                "Country2",
+                "Country3",
+                "CreatedBy",
+                "DateCreated",
+                "Email",
+                "EmailAddress2",
+                "EmailAddress3",
+                "Fax1",
+                "Fax1Type",
+                "Fax2",
+                "Fax2Type",
+                "FirstName",
+                "Groups",
+                "Id",
+                "JobTitle",
+                "Language",
+                "LastName",
+                "LastUpdated",
+                "LastUpdatedBy",
+                "Leadsource",
+                "LeadSourceId",
+                "MiddleName",
+                "Nickname",
+                "OwnerID",
+                "Password",
+                "Phone1",
+                "Phone1Ext",
+                "Phone1Type",
+                "Phone2",
+                "Phone2Ext",
+                "Phone2Type",
+                "Phone3",
+                "Phone3Ext",
+                "Phone3Type",
+                "Phone4",
+                "Phone4Ext",
+                "Phone4Type",
+                "Phone5",
+                "Phone5Ext",
+                "Phone5Type",
+                "PostalCode",
+                "PostalCode2",
+                "PostalCode3",
+                "ReferralCode",
+                "SpouseName",
+                "State",
+                "State2",
+                "State3",
+                "StreetAddress1",
+                "StreetAddress2",
+                "Suffix",
+                "TimeZone",
+                "Title",
+                "Username",
+                "Validated",
+                "Website",
+                "ZipFour1",
+                "ZipFour2",
+                "ZipFour3"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Contact.php:86"
+        },
+        "ContactAction": {
+            "fields": [
+                "Id",
+                "ContactId",
+                "OpportunityId",
+                "ObjectType",
+                "ActionType",
+                "ActionDescription",
+                "CreationDate",
+                "CreationNotes",
+                "CompletionDate",
+                "ActionDate",
+                "EndDate",
+                "PopupDate",
+                "UserID",
+                "Accepted",
+                "CreatedBy",
+                "LastUpdated",
+                "LastUpdatedBy",
+                "Priority",
+                "IsAppointment"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/ContactAction.php:24"
+        },
+        "ContactGroup": {
+            "fields": [
+                "Id",
+                "GroupName",
+                "GroupCategoryId",
+                "GroupDescription"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/ContactGroup.php:9"
+        },
+        "ContactGroupAssign": {
+            "fields": [
+                "GroupId",
+                "ContactGroup",
+                "DateCreated",
+                "ContactId"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/ContactGroupAssign.php:9"
+        },
+        "ContactGroupCategory": {
+            "fields": [
+                "Id",
+                "CategoryName",
+                "CategoryDescription"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/ContactGroupCategory.php:8"
+        },
+        "CreditCard": {
+            "fields": [
+                "Id",
+                "ContactId",
+                "BillName",
+                "FirstName",
+                "LastName",
+                "PhoneNumber",
+                "Email",
+                "BillAddress1",
+                "BillAddress2",
+                "BillCity",
+                "BillState",
+                "BillZip",
+                "BillCountry",
+                "ShipFirstName",
+                "ShipMiddleName",
+                "ShipLastName",
+                "ShipCompanyName",
+                "ShipPhoneNumber",
+                "ShipAddress1",
+                "ShipAddress2",
+                "ShipCity",
+                "ShipState",
+                "ShipZip",
+                "ShipCountry",
+                "ShipName",
+                "NameOnCard",
+                "CardNumber",
+                "Last4",
+                "ExpirationMonth",
+                "ExpirationYear",
+                "CVV2",
+                "Status",
+                "CardType",
+                "StartDateMonth",
+                "StartDateYear",
+                "MaestroIssueNumber"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/CreditCard.php:41"
+        },
+        "DataFormField": {
+            "fields": [
+                "DataType",
+                "Id",
+                "FormId",
+                "GroupId",
+                "Name",
+                "Label",
+                "DefaultValue",
+                "Values",
+                "ListRows"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/DataFormField.php:14"
+        },
+        "DataFormGroup": {
+            "fields": [
+                "Id",
+                "TabId",
+                "Name"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/DataFormGroup.php:8"
+        },
+        "DataFormTab": {
+            "fields": [
+                "Id",
+                "FormId",
+                "TabName"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/DataFormTab.php:8"
+        },
+        "EmailAddStatus": {
+            "fields": [
+                "Id",
+                "DateCreated",
+                "Email",
+                "LastClickDate",
+                "LastOpenDate",
+                "LastSentDate",
+                "Type"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/EmailAddStatus.php:13"
+        },
+        "Expense": {
+            "fields": [
+                "Id",
+                "ContactId",
+                "ExpenseType",
+                "TypeId",
+                "ExpenseAmt",
+                "DateIncurred"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Expense.php:11"
+        },
+        "FileBox": {
+            "fields": [
+                "Id",
+                "FileName",
+                "Extension",
+                "FileSize",
+                "ContactId",
+                "Public"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/FileBox.php:11"
+        },
+        "GroupAssign": {
+            "fields": [
+                "Id",
+                "UserId",
+                "GroupId",
+                "Admin"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/GroupAssign.php:9"
+        },
+        "Invoice": {
+            "fields": [
+                "Id",
+                "ContactId",
+                "JobId",
+                "DateCreated",
+                "InvoiceTotal",
+                "TotalPaid",
+                "TotalDue",
+                "PayStatus",
+                "CreditStatus",
+                "RefundStatus",
+                "PayPlanStatus",
+                "AffiliateId",
+                "LeadAffiliateId",
+                "PromoCode",
+                "InvoiceType",
+                "Description",
+                "ProductSold",
+                "Synced",
+                "LastUpdated"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Invoice.php:24"
+        },
+        "InvoiceItem": {
+            "fields": [
+                "Id",
+                "InvoiceId",
+                "OrderItemId",
+                "InvoiceAmt",
+                "Discount",
+                "DateCreated",
+                "Description",
+                "CommissionStatus"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/InvoiceItem.php:13"
+        },
+        "InvoicePayment": {
+            "fields": [
+                "Id",
+                "InvoiceId",
+                "Amt",
+                "PayDate",
+                "PayStatus",
+                "PaymentId",
+                "SkipCommission"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/InvoicePayment.php:12"
+        },
+        "Job": {
+            "fields": [
+                "Id",
+                "JobTitle",
+                "ContactId",
+                "StartDate",
+                "DueDate",
+                "JobNotes",
+                "ProductId",
+                "JobRecurringId",
+                "JobStatus",
+                "DateCreated",
+                "OrderType",
+                "OrderStatus",
+                "ShipFirstName",
+                "ShipMiddleName",
+                "ShipLastName",
+                "ShipCompany",
+                "ShipPhone",
+                "ShipStreet1",
+                "ShipStreet2",
+                "ShipCity",
+                "ShipState",
+                "ShipZip",
+                "ShipCountry",
+                "LastUpdated"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Job.php:29"
+        },
+        "JobRecurringInstance": {
+            "fields": [
+                "Id",
+                "RecurringId",
+                "InvoiceItemId",
+                "Status",
+                "AutoCharge",
+                "StartDate",
+                "EndDate",
+                "DateCreated",
+                "Description"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/JobRecurringInstance.php:14"
+        },
+        "Lead": {
+            "fields": [
+                "Id",
+                "OpportunityTitle",
+                "ContactID",
+                "AffiliateId",
+                "UserID",
+                "StageID",
+                "StatusID",
+                "Leadsource",
+                "Objection",
+                "ProjectedRevenueLow",
+                "ProjectedRevenueHigh",
+                "OpportunityNotes",
+                "DateCreated",
+                "LastUpdated",
+                "LastUpdatedBy",
+                "CreatedBy",
+                "EstimatedCloseDate",
+                "NextActionDate",
+                "NextActionNotes"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Lead.php:21"
+        },
+        "LeadSource": {
+            "fields": [
+                "Id",
+                "Name",
+                "Description",
+                "StartDate",
+                "EndDate",
+                "CostPerLead",
+                "Vendor",
+                "Medium",
+                "Message",
+                "LeadSourceCategoryId",
+                "Status"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/LeadSource.php:16"
+        },
+        "LeadSourceCategory": {
+            "fields": [
+                "Id",
+                "Name",
+                "Description"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/LeadSourceCategory.php:8"
+        },
+        "LeadSourceExpense": {
+            "fields": [
+                "Id",
+                "LeadSourceRecurringExpenseId",
+                "LeadSourceId",
+                "Title",
+                "Notes",
+                "Amount",
+                "DateIncurred"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/LeadSourceExpense.php:12"
+        },
+        "LeadSourceRecurringExpense": {
+            "fields": [
+                "Id",
+                "LeadSourceId",
+                "Title",
+                "Notes",
+                "Amount",
+                "StartDate",
+                "EndDate",
+                "NextExpenseDate"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/LeadSourceRecurringExpense.php:13"
+        },
+        "LinkedContactType": {
+            "fields": [
+                "Id",
+                "TypeName",
+                "MaxLinked"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/LinkedContactType.php:8"
+        },
+        "MtgLead": {
+            "fields": [
+                "Id",
+                "OpportunityId",
+                "DateAppraisalOrdered",
+                "DateAppraisalDone",
+                "DateAppraisalReceived",
+                "DateTitleOrdered",
+                "DateTitleReceived",
+                "DateRateLocked",
+                "DateRateLockExpires",
+                "CreditReportDate",
+                "ApplicationDate",
+                "EstimatedCloseDate",
+                "ActualCloseDate",
+                "FundingDate",
+                "MtgNotes"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/MtgLead.php:20"
+        },
+        "OrderItem": {
+            "fields": [
+                "Id",
+                "OrderId",
+                "ProductId",
+                "SubscriptionPlanId",
+                "ItemName",
+                "Qty",
+                "CPU",
+                "PPU",
+                "ItemDescription",
+                "ItemType",
+                "Notes"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/OrderItem.php:16"
+        },
+        "PayPlan": {
+            "fields": [
+                "Id",
+                "InvoiceId",
+                "DateDue",
+                "AmtDue",
+                "Type",
+                "InitDate",
+                "StartDate",
+                "FirstPayAmt"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/PayPlan.php:13"
+        },
+        "PayPlanItem": {
+            "fields": [
+                "Id",
+                "PayPlanId",
+                "DateDue",
+                "AmtDue",
+                "Status",
+                "AmtPaid"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/PayPlanItem.php:11"
+        },
+        "Payment": {
+            "fields": [
+                "Id",
+                "PayDate",
+                "UserId",
+                "PayAmt",
+                "PayType",
+                "ContactId",
+                "PayNote",
+                "InvoiceId",
+                "RefundId",
+                "ChargeId",
+                "Commission",
+                "Synced"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Payment.php:17"
+        },
+        "Product": {
+            "fields": [
+                "Id",
+                "ProductName",
+                "ProductPrice",
+                "Sku",
+                "ShortDescription",
+                "Taxable",
+                "Weight",
+                "IsPackage",
+                "NeedsDigitalDelivery",
+                "Description",
+                "HideInStore",
+                "Status",
+                "TopHTML",
+                "BottomHTML",
+                "ShippingTime",
+                "InventoryNotifiee",
+                "InventoryLimit",
+                "Shippable"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Product.php:22"
+        },
+        "ProductCategory": {
+            "fields": [
+                "Id",
+                "CategoryDisplayName",
+                "CategoryOrder",
+                "ParentId"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/ProductCategory.php:9"
+        },
+        "ProductCategoryAssign": {
+            "fields": [
+                "Id",
+                "ProductId",
+                "ProductCategoryId"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/ProductCategoryAssign.php:8"
+        },
+        "ProductInterest": {
+            "fields": [
+                "Id",
+                "ObjectId",
+                "ObjType",
+                "ProductId",
+                "ProductType",
+                "Qty",
+                "DiscountPercent"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/ProductInterest.php:12"
+        },
+        "ProductInterestBundle": {
+            "fields": [
+                "Id",
+                "BundleName",
+                "Description"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/ProductInterestBundle.php:8"
+        },
+        "ProductOption": {
+            "fields": [
+                "Id",
+                "ProductId",
+                "AllowSpaces",
+                "CanContain",
+                "CanEndWith",
+                "CanStartWith",
+                "IsRequired",
+                "Label",
+                "MaxChars",
+                "MinChars",
+                "Name",
+                "OptionType",
+                "Order",
+                "TextMessage"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/ProductOption.php:19"
+        },
+        "ProductOptionValue": {
+            "fields": [
+                "Id",
+                "IsDefault",
+                "Label",
+                "Name",
+                "OptionIndex",
+                "PriceAdjustment",
+                "ProductOptionId",
+                "Sku"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/ProductOptionValue.php:13"
+        },
+        "RecurringOrder": {
+            "fields": [
+                "Id",
+                "ContactId",
+                "OriginatingOrderId",
+                "ProgramId",
+                "SubscriptionPlanId",
+                "ProductId",
+                "StartDate",
+                "EndDate",
+                "LastBillDate",
+                "NextBillDate",
+                "PaidThruDate",
+                "BillingCycle",
+                "Frequency",
+                "BillingAmt",
+                "Status",
+                "ReasonStopped",
+                "AutoCharge",
+                "CC1",
+                "CC2",
+                "NumDaysBetweenRetry",
+                "MaxRetry",
+                "MerchantAccountId",
+                "AffiliateId",
+                "PromoCode",
+                "LeadAffiliateId",
+                "Qty"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/RecurringOrder.php:31"
+        },
+        "RecurringOrderWithContact": {
+            "fields": [
+                "RecurringOrderId",
+                "ContactId",
+                "SubscriptionPlanId",
+                "ProgramId",
+                "StartDate",
+                "EndDate",
+                "LastBillDate",
+                "NextBillDate",
+                "PaidThruDate",
+                "BillingCycle",
+                "Frequency",
+                "BillingAmt",
+                "Status",
+                "ReasonStopped",
+                "AutoCharge",
+                "CC1",
+                "CC2",
+                "NumDaysBetweenRetry",
+                "MaxRetry",
+                "MerchantAccountId",
+                "AffiliateId",
+                "PromoCode",
+                "LeadAffiliateId",
+                "City",
+                "Email",
+                "EmailAddress2",
+                "EmailAddress3",
+                "FirstName",
+                "HTMLSignature",
+                "LastName",
+                "MiddleName",
+                "Nickname",
+                "Phone1",
+                "Phone1Ext",
+                "Phone1Type",
+                "Phone2",
+                "Phone2Ext",
+                "Phone2Type",
+                "PostalCode",
+                "Signature",
+                "SpouseName",
+                "State",
+                "StreetAddress1",
+                "StreetAddress2",
+                "Suffix",
+                "Title",
+                "ZipFour1"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/RecurringOrderWithContact.php:52"
+        },
+        "Referral": {
+            "fields": [
+                "Id",
+                "ContactId",
+                "AffiliateId",
+                "DateSet",
+                "DateExpires",
+                "IPAddress",
+                "Source",
+                "Info",
+                "Type"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Referral.php:14"
+        },
+        "SavedFilter": {
+            "fields": [
+                "Id",
+                "FilterName",
+                "ReportStoredName",
+                "UserId"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/SavedFilter.php:9"
+        },
+        "Stage": {
+            "fields": [
+                "Id",
+                "StageName",
+                "StageOrder",
+                "TargetNumDays"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Stage.php:9"
+        },
+        "StageMove": {
+            "fields": [
+                "Id",
+                "OpportunityId",
+                "MoveDate",
+                "MoveToStage",
+                "MoveFromStage",
+                "PrevStageMoveDate",
+                "CreatedBy",
+                "DateCreated",
+                "UserId"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/StageMove.php:14"
+        },
+        "Status": {
+            "fields": [
+                "Id",
+                "StatusName",
+                "StatusOrder",
+                "TargetNumDays"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Status.php:9"
+        },
+        "SubscriptionPlan": {
+            "fields": [
+                "Id",
+                "ProductId",
+                "Cycle",
+                "Frequency",
+                "PreAuthorizeAmount",
+                "Prorate",
+                "Active",
+                "PlanPrice",
+                "NumberOfCycles"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/SubscriptionPlan.php:19"
+        },
+        "Template": {
+            "fields": [
+                "Id",
+                "PieceType",
+                "PieceTitle",
+                "Categories"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Template.php:9"
+        },
+        "Ticket": {
+            "fields": [
+                "Id",
+                "IssueId",
+                "ContactId",
+                "UserId",
+                "DevId",
+                "TicketTitle",
+                "TicketApplication",
+                "TicketCategory",
+                "TicketTypeId",
+                "Summary",
+                "Stage",
+                "Priority",
+                "Ordering",
+                "DateCreated",
+                "CreatedBy",
+                "LastUpdated",
+                "LastUpdatedBy",
+                "CloseDate",
+                "FolowUpDate",
+                "TargetCompletionDate",
+                "DateInStage",
+                "TimeSpent",
+                "HasCustomerCalled"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/Ticket.php:28"
+        },
+        "TicketStage": {
+            "fields": [
+                "Id",
+                "StageName"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/TicketStage.php:7"
+        },
+        "TicketType": {
+            "fields": [
+                "Id",
+                "CategoryId",
+                "Label"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/TicketType.php:8"
+        },
+        "User": {
+            "fields": [
+                "City",
+                "Email",
+                "EmailAddress2",
+                "EmailAddress3",
+                "FirstName",
+                "HTMLSignature",
+                "Id",
+                "LastName",
+                "MiddleName",
+                "Nickname",
+                "Partner",
+                "Phone1",
+                "Phone1Ext",
+                "Phone1Type",
+                "Phone2",
+                "Phone2Ext",
+                "Phone2Type",
+                "PostalCode",
+                "Signature",
+                "SpouseName",
+                "State",
+                "StreetAddress1",
+                "StreetAddress2",
+                "Suffix",
+                "Title",
+                "ZipFour1"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/User.php:31"
+        },
+        "UserGroup": {
+            "fields": [
+                "Id",
+                "Name",
+                "OwnerId"
+            ],
+            "source": "novaksolutions/infusionsoft-php-sdk@master Infusionsoft/Generated/UserGroup.php:8"
+        }
+    }
+}

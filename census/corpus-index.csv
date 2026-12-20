@@ -1,0 +1,606 @@
+key,source,id,name,installs,updated,download,query,status,files,version
+gh:0330Jyoti/wpski-smart-keap-integration,github,0330Jyoti/wpski-smart-keap-integration,This is a Keap plugin .,0,2023-10-05,main,keap language:PHP,ok,22,
+gh:AnimasWeb/PHP-iSDK,github,AnimasWeb/PHP-iSDK,The Offical Infusionsoft API PHP SDK,0,2013-03-13,master,infusionsoft language:PHP,ok,49,
+gh:AxiTechDev/infusionsoft-plugin,github,AxiTechDev/infusionsoft-plugin,Plugin to integrate Infusionsoft API with OctoberCMS,1,2016-02-06,master,infusionsoft language:PHP,ok,6,
+gh:Banjerr/infusionPress_Forms,github,Banjerr/infusionPress_Forms,Wordpress plugin that requests authorization from an Infusionsoft app and pulls ,0,2015-11-16,master,infusionsoft language:PHP,err:too big,0,
+gh:Banjerr/infusionRest,github,Banjerr/infusionRest,because Infusionsoft doesn't have the REST endpoints we need yet...,0,2016-05-01,master,infusionsoft language:PHP,ok,50,
+gh:Banjerr/infusionWholesaler,github,Banjerr/infusionWholesaler,Provides a whole sale solution to the Infusionsoft shopping cart  ,0,2016-01-11,master,infusionsoft language:PHP,ok,7,
+gh:CodeWire/Afuser,github,CodeWire/Afuser,WordPress user login and authorization using Infusionsoft oAuth,0,2016-07-31,master,infusionsoft language:PHP,ok,34,
+gh:CodeWire/Checkery,github,CodeWire/Checkery,Infusionsoft client ID checklist for mobile and WP websites.,0,2016-07-31,master,infusionsoft language:PHP,ok,49,
+gh:F2KLabs/infusionsoft,github,F2KLabs/infusionsoft,,0,2015-08-18,master,infusionsoft language:PHP,ok,39,
+gh:GenesisFrame/infusionsoft-for-developers-wpcustom,github,GenesisFrame/infusionsoft-for-developers-wpcustom,,0,2014-07-02,master,infusionsoft language:PHP,ok,5,
+gh:GetUWired/infusionsoft-order-form-wordpress-plugin,github,GetUWired/infusionsoft-order-form-wordpress-plugin,,0,2020-04-14,master,infusionsoft language:PHP,ok,3,
+gh:GetUWired/is-audit-tool,github,GetUWired/is-audit-tool,Infusionsoft audit tool,0,2018-11-10,master,infusionsoft language:PHP,ok,6,
+gh:IonutBajescu/infusionsoft-isdk,github,IonutBajescu/infusionsoft-isdk,,0,2015-09-02,master,infusionsoft language:PHP,ok,9,
+gh:JoshFialkoff/forwardjump-infusionsoft-api,github,JoshFialkoff/forwardjump-infusionsoft-api,A WordPress plugin that integrates WP with the Infusionsoft API using OAuth 2.0.,0,2017-06-19,master,infusionsoft language:PHP,ok,10,
+gh:KeapArchive/wordpress-plugin,github,KeapArchive/wordpress-plugin,Infusionsoft WordPress Plugin,9,2023-01-27,master,infusionsoft language:PHP,ok,5,
+gh:Lotmanine/learndash-roadmap-plugin,github,Lotmanine/learndash-roadmap-plugin,Custom WordPress plugin: a gamified LearnDash roadmap with ownership-aware acces,1,2026-11-03,main,keap language:PHP,ok,1,
+gh:M-erb/custom-form-infusionsoft-iSDK,github,M-erb/custom-form-infusionsoft-iSDK,,0,2018-11-08,master,infusionsoft language:PHP,ok,62,
+gh:Michaelpwoo/Pivotal_Infusionsoft_API,github,Michaelpwoo/Pivotal_Infusionsoft_API,,0,2014-08-06,master,infusionsoft language:PHP,ok,55,
+gh:NikitaObukhov/infusionsoft-legacy,github,NikitaObukhov/infusionsoft-legacy,,0,2016-10-04,master,infusionsoft language:PHP,ok,51,
+gh:Pressed-Solutions/Rejuv-Medical-SW-Infusionsoft,github,Pressed-Solutions/Rejuv-Medical-SW-Infusionsoft,A basic plugin with some Infusionsoft functionality,0,2016-09-26,master,infusionsoft language:PHP,ok,2,
+gh:Ratne/keap-wordpress,github,Ratne/keap-wordpress,Keap Plugin Wordpress Endpoint,0,2026-07-08,main,keap language:PHP,ok,14,
+gh:Rohan-Jalil/playz-infusionsoft-integration,github,Rohan-Jalil/playz-infusionsoft-integration,Laravel 5 package for InfusionSoft Integration,0,2018-01-03,master,infusionsoft language:PHP,ok,212,
+gh:Rustynote/acf-memberium-is-tag-field,github,Rustynote/acf-memberium-is-tag-field,Create a select field for InfusionSoft tag ID powered by Memberium2.,0,2019-06-07,master,infusionsoft language:PHP,ok,3,
+gh:Surbma/surbma-infusionsoft-shortcode,github,Surbma/surbma-infusionsoft-shortcode,Surbma - Infusionsoft Shortcode,1,2026-06-22,master,infusionsoft language:PHP,ok,1,
+gh:ThemeHouse-XF/Infusionsoft,github,ThemeHouse-XF/Infusionsoft,,0,2015-11-23,master,infusionsoft language:PHP,ok,106,
+gh:Tmeister/in-connector,github,Tmeister/in-connector,InfusionSoft Connector used on Steptify,0,2015-10-15,master,infusionsoft language:PHP,ok,53,
+gh:True-Productions/TP-Infusionsoft-Test,github,True-Productions/TP-Infusionsoft-Test,This repo will test your ability to work with the Infusionsoft SDK and create a ,0,2019-07-26,master,infusionsoft language:PHP,ok,52,
+gh:WPPlugins/contact-form-7-infusionsoft-add-on,github,WPPlugins/contact-form-7-infusionsoft-add-on,"An add-on for Contact Form 7 that provides a way to capture leads, tag customers",0,2026-12-01,main,infusionsoft language:PHP,ok,39,
+gh:WPPlugins/formlift,github,WPPlugins/formlift,Import Keap Web Forms into WordPress and easily customize their style. Display w,0,2026-12-01,main,keap language:PHP,ok,373,
+gh:WPPlugins/icontact-infusionsoft-from-popup,github,WPPlugins/icontact-infusionsoft-from-popup,This is a mirror of the svn repo: https://plugins.svn.wordpress.org/icontact-inf,0,2026-12-02,main,infusionsoft language:PHP,ok,13,
+gh:WPPlugins/infusionsoft-for-developers,github,WPPlugins/infusionsoft-for-developers,This is a mirror of the svn repo: https://plugins.svn.wordpress.org/infusionsoft,0,2026-12-02,main,infusionsoft language:PHP,ok,5,
+gh:WPPlugins/infusionsoft-web-form-javascript,github,WPPlugins/infusionsoft-web-form-javascript,Easily add Infusionsoft web forms to your posts and pages. Automatically convert,0,2026-12-02,main,infusionsoft language:PHP,ok,1,
+gh:WPPlugins/infusionsoft-web-tracker,github,WPPlugins/infusionsoft-web-tracker,This is a mirror of the svn repo: https://plugins.svn.wordpress.org/infusionsoft,0,2026-12-02,main,infusionsoft language:PHP,ok,37,
+gh:WPPlugins/infusionsoft-web-tracking-code,github,WPPlugins/infusionsoft-web-tracking-code,This is a mirror of the svn repo: https://plugins.svn.wordpress.org/infusionsoft,0,2026-12-02,main,infusionsoft language:PHP,ok,1,
+gh:WPPlugins/leadsources-for-gravityforms-infusionsoft,github,WPPlugins/leadsources-for-gravityforms-infusionsoft,This is a mirror of the svn repo: https://plugins.svn.wordpress.org/leadsources-,0,2026-12-02,main,infusionsoft language:PHP,ok,2,
+gh:WPPlugins/novak-solutions-javascript-infusionsoft-webform-plugin,github,WPPlugins/novak-solutions-javascript-infusionsoft-webform-plugin,This is a mirror of the svn repo: https://plugins.svn.wordpress.org/novak-soluti,0,2026-12-02,main,infusionsoft language:PHP,ok,1,
+gh:WPPlugins/surbma-infusionsoft-shortcode,github,WPPlugins/surbma-infusionsoft-shortcode,A simple shortcode to include Infusionsoft forms into WordPress.,0,2026-12-02,main,infusionsoft language:PHP,ok,1,
+gh:WPPlugins/wp-infusionsoft,github,WPPlugins/wp-infusionsoft,WP Infusionsoft is a plugin for handling web forms created by the popular email ,0,2026-12-02,main,infusionsoft language:PHP,ok,2,
+gh:WordPressBugBounty/plugins-infusionsoft-official-opt-in-forms,github,WordPressBugBounty/plugins-infusionsoft-official-opt-in-forms,,0,2026-10-23,main,infusionsoft language:PHP,ok,103,
+gh:admiralyeoj/gf-infusionsoft-addon,github,admiralyeoj/gf-infusionsoft-addon,,0,2022-05-01,main,infusionsoft language:PHP,ok,399,
+gh:adrelliott/infusionsoft-web-tracking-code,github,adrelliott/infusionsoft-web-tracking-code,Infusionsoft® Web Tracking Code Plugin for Wordpress,0,2012-04-22,master,infusionsoft language:PHP,ok,1,
+gh:alihasanbd/keap-isdk,github,alihasanbd/keap-isdk,,0,2022-04-17,master,keap language:PHP,ok,37,
+gh:andreychuk/silex-provider-infusionsoft-isdk,github,andreychuk/silex-provider-infusionsoft-isdk,Infusionsoft iSDK service provider for silex micro-framework,0,2016-02-26,master,infusionsoft language:PHP,ok,3,
+gh:astralarkitekt/wordpress-infusionsoft-connector,github,astralarkitekt/wordpress-infusionsoft-connector,,1,2013-01-26,master,infusionsoft language:PHP,ok,41,
+gh:atdrupal/vc_infusionsoft,github,atdrupal/vc_infusionsoft,Add new Drupal user to Infusionsoft.,0,2012-08-24,master,infusionsoft language:PHP,ok,2,
+gh:bmoelk/cerb-infusionsoft,github,bmoelk/cerb-infusionsoft,,0,2016-10-29,master,infusionsoft language:PHP,ok,314,
+gh:brianclogan/Infusionsoft-PHP-SDK,github,brianclogan/Infusionsoft-PHP-SDK,,0,2020-02-12,master,infusionsoft language:PHP,ok,9,
+gh:bright-cloud-studio/keap_integration,github,bright-cloud-studio/keap_integration,Sends user information using the Keap API,0,2022-09-22,main,keap language:PHP,ok,7,
+gh:brycehewett/infusionsoft-sample,github,brycehewett/infusionsoft-sample,,0,2023-04-19,master,infusionsoft language:PHP,ok,2,
+gh:common-repository/analytics-connect-google-analytics-ecommerce-for-infusionsoft,github,common-repository/analytics-connect-google-analytics-ecommerce-for-infusionsoft,Mirror of WordPress.org plugin: analytics-connect-google-analytics-ecommerce-for,0,2024-11-02,main,infusionsoft language:PHP,ok,2,
+gh:common-repository/auto-fill-infusionsoft-forms,github,common-repository/auto-fill-infusionsoft-forms,Mirror of WordPress.org plugin: auto-fill-infusionsoft-forms,0,2024-11-02,main,infusionsoft language:PHP,ok,2,
+gh:common-repository/cf7-infusionsoft,github,common-repository/cf7-infusionsoft,Mirror of WordPress.org plugin: cf7-infusionsoft,0,2024-10-30,main,infusionsoft language:PHP,ok,23,
+gh:common-repository/contact-form-7-infusionsoft-add-on,github,common-repository/contact-form-7-infusionsoft-add-on,Mirror of WordPress.org plugin: contact-form-7-infusionsoft-add-on,0,2024-10-30,main,infusionsoft language:PHP,ok,39,
+gh:common-repository/cts-infusionsoft-form-shortcode,github,common-repository/cts-infusionsoft-form-shortcode,Mirror of WordPress.org plugin: cts-infusionsoft-form-shortcode,0,2024-10-30,main,infusionsoft language:PHP,ok,1,
+gh:common-repository/icontact-infusionsoft-from-popup,github,common-repository/icontact-infusionsoft-from-popup,Mirror of WordPress.org plugin: icontact-infusionsoft-from-popup,0,2024-10-30,main,infusionsoft language:PHP,ok,13,
+gh:common-repository/infusionsoft,github,common-repository/infusionsoft,Mirror of WordPress.org plugin: infusionsoft,0,2024-10-30,main,infusionsoft language:PHP,ok,162,
+gh:common-repository/infusionsoft-exit-optin,github,common-repository/infusionsoft-exit-optin,Mirror of WordPress.org plugin: infusionsoft-exit-optin,0,2024-10-30,main,infusionsoft language:PHP,ok,3,
+gh:common-repository/infusionsoft-for-developers,github,common-repository/infusionsoft-for-developers,Mirror of WordPress.org plugin: infusionsoft-for-developers,0,2024-10-30,main,infusionsoft language:PHP,ok,5,
+gh:common-repository/infusionsoft-google-analytics,github,common-repository/infusionsoft-google-analytics,Mirror of WordPress.org plugin: infusionsoft-google-analytics,0,2024-10-30,main,infusionsoft language:PHP,ok,35,
+gh:common-repository/infusionsoft-landing-pages,github,common-repository/infusionsoft-landing-pages,Mirror of WordPress.org plugin: infusionsoft-landing-pages,0,2024-10-30,main,infusionsoft language:PHP,ok,4,
+gh:common-repository/infusionsoft-official-opt-in-forms,github,common-repository/infusionsoft-official-opt-in-forms,Mirror of WordPress.org plugin: infusionsoft-official-opt-in-forms,0,2024-10-30,main,infusionsoft language:PHP,ok,103,
+gh:common-repository/infusionsoft-one-click-upsell,github,common-repository/infusionsoft-one-click-upsell,Mirror of WordPress.org plugin: infusionsoft-one-click-upsell,0,2024-10-30,main,infusionsoft language:PHP,ok,3,
+gh:common-repository/infusionsoft-sdk,github,common-repository/infusionsoft-sdk,Mirror of WordPress.org plugin: infusionsoft-sdk,0,2024-10-30,main,infusionsoft language:PHP,ok,185,
+gh:common-repository/infusionsoft-web-form-javascript,github,common-repository/infusionsoft-web-form-javascript,Mirror of WordPress.org plugin: infusionsoft-web-form-javascript,0,2024-10-30,main,infusionsoft language:PHP,ok,1,
+gh:common-repository/infusionsoft-web-tracker,github,common-repository/infusionsoft-web-tracker,Mirror of WordPress.org plugin: infusionsoft-web-tracker,0,2024-10-30,main,infusionsoft language:PHP,ok,37,
+gh:common-repository/infusionsoft-web-tracking-code,github,common-repository/infusionsoft-web-tracking-code,Mirror of WordPress.org plugin: infusionsoft-web-tracking-code,0,2024-10-30,main,infusionsoft language:PHP,ok,1,
+gh:common-repository/leadsources-for-gravityforms-infusionsoft,github,common-repository/leadsources-for-gravityforms-infusionsoft,Mirror of WordPress.org plugin: leadsources-for-gravityforms-infusionsoft,0,2024-10-30,main,infusionsoft language:PHP,ok,2,
+gh:common-repository/mwb-cf7-integration-with-keap,github,common-repository/mwb-cf7-integration-with-keap,Mirror of WordPress.org plugin: mwb-cf7-integration-with-keap,0,2024-10-31,main,keap language:PHP,ok,52,
+gh:common-repository/mytiein-infusionsoft-social-login,github,common-repository/mytiein-infusionsoft-social-login,Mirror of WordPress.org plugin: mytiein-infusionsoft-social-login,0,2024-10-31,main,infusionsoft language:PHP,ok,87,
+gh:common-repository/novak-solutions-javascript-infusionsoft-webform-plugin,github,common-repository/novak-solutions-javascript-infusionsoft-webform-plugin,Mirror of WordPress.org plugin: novak-solutions-javascript-infusionsoft-webform-,0,2024-10-31,main,infusionsoft language:PHP,ok,1,
+gh:common-repository/pmpro-infusionsoft,github,common-repository/pmpro-infusionsoft,Mirror of WordPress.org plugin: pmpro-infusionsoft,0,2024-10-31,main,infusionsoft language:PHP,ok,5,
+gh:common-repository/post-to-infusionsoft,github,common-repository/post-to-infusionsoft,Mirror of WordPress.org plugin: post-to-infusionsoft,0,2024-10-31,main,infusionsoft language:PHP,ok,17,
+gh:common-repository/subscription-management-for-infusionsoft,github,common-repository/subscription-management-for-infusionsoft,Mirror of WordPress.org plugin: subscription-management-for-infusionsoft,0,2024-11-01,main,infusionsoft language:PHP,ok,10,
+gh:common-repository/surbma-infusionsoft-shortcode,github,common-repository/surbma-infusionsoft-shortcode,Mirror of WordPress.org plugin: surbma-infusionsoft-shortcode,0,2024-11-01,main,infusionsoft language:PHP,ok,1,
+gh:common-repository/systasis-gf-infusionsoft-feed,github,common-repository/systasis-gf-infusionsoft-feed,Mirror of WordPress.org plugin: systasis-gf-infusionsoft-feed,0,2024-11-01,main,infusionsoft language:PHP,ok,8,
+gh:common-repository/woo-infusionsoft-integration,github,common-repository/woo-infusionsoft-integration,Mirror of WordPress.org plugin: woo-infusionsoft-integration,0,2024-11-01,main,infusionsoft language:PHP,ok,190,
+gh:common-repository/wp-infusionsoft,github,common-repository/wp-infusionsoft,Mirror of WordPress.org plugin: wp-infusionsoft,0,2024-11-01,main,infusionsoft language:PHP,ok,2,
+gh:common-repository/wp-infusionsoft-woocommerce,github,common-repository/wp-infusionsoft-woocommerce,Mirror of WordPress.org plugin: wp-infusionsoft-woocommerce,0,2024-11-01,main,infusionsoft language:PHP,ok,21,
+gh:cpdgit/infusionsoft-PHP-iSDK-9525dc4-3,github,cpdgit/infusionsoft-PHP-iSDK-9525dc4-3,,0,2014-03-12,master,isdk infusionsoft,err:HTTP Error 404: Not Found,0,
+gh:dallinchase/Marketing-Mavens-CodeIgniter-Template,github,dallinchase/Marketing-Mavens-CodeIgniter-Template,Codeigniter & Infusionsoft Template,1,2013-08-08,master,infusionsoft language:PHP,ok,163,
+gh:danielshawellis/gated-content-and-infusionsoft-signup,github,danielshawellis/gated-content-and-infusionsoft-signup,Signup form for drhaase.com that adds new users in Infusionsoft and creates acco,0,2020-02-18,master,infusionsoft language:PHP,ok,4,
+gh:defter1760/InfusionSoftPHP,github,defter1760/InfusionSoftPHP,InfusionSoftPHP,0,2013-08-16,master,infusionsoft language:PHP,ok,206,
+gh:digant-shah/conference,github,digant-shah/conference,inbound conference with plivio calling api and infusionsoft crm,0,2014-09-11,master,infusionsoft language:PHP,ok,596,
+gh:djaxho/laravel-infusionsoft-oauth2,github,djaxho/laravel-infusionsoft-oauth2,Install via Composer - Laravel package to use of the Infusionsoft API using OAUT,2,2021-08-06,master,infusionsoft language:PHP,ok,10,
+gh:dmitrychurkin/keap,github,dmitrychurkin/keap,REST API migration port for Keap (Infusionsoft) CRM,0,2026-01-14,main,infusionsoft language:PHP,ok,39,
+gh:domzkie00/plugins,github,domzkie00/plugins,for gravityforms infusionsoft,0,2018-07-15,master,infusionsoft language:PHP,ok,206,
+gh:ehdesign/ehcronexpiry,github,ehdesign/ehcronexpiry,Plugin created for NHCPS to find expiration and push to InfusionSoft,0,2018-05-18,master,infusionsoft language:PHP,ok,320,
+gh:elliotboney/InfusionsoftPHPSDKGenerator,github,elliotboney/InfusionsoftPHPSDKGenerator,Generates PHP SDK and Mysql Tables LIVE from Infusionsoft API Documentation,1,2021-08-25,master,infusionsoft language:PHP,ok,52,
+gh:evandonovan/uc_infusionsoft,github,evandonovan/uc_infusionsoft,Ubercart/Infusionsoft Integration,0,2014-10-02,master,infusionsoft language:PHP,ok,1,
+gh:gafenn08/infusionsoft,github,gafenn08/infusionsoft,This module was created to integrate infusionsoft to drupal ,1,2011-09-21,master,infusionsoft language:PHP,ok,11,
+gh:gamerkrab/InfusionsoftScripts,github,gamerkrab/InfusionsoftScripts,,0,2016-10-14,master,infusionsoft language:PHP,ok,1,
+gh:geniuswebtools/genius-ksdk,github,geniuswebtools/genius-ksdk,This library is intended to allow use of the Keap REST v2 API with a PAT or SAT ,1,2026-06-09,main,infusionsoft language:PHP,ok,41,
+gh:gravityplus/Gravity-Forms-Infusionsoft,github,gravityplus/Gravity-Forms-Infusionsoft,Integrate the remarkable Gravity Forms plugin with Infusionsoft.,2,2016-08-17,master,infusionsoft language:PHP,ok,162,
+gh:hardik-panchal/infusionsoft-api,github,hardik-panchal/infusionsoft-api,API integration for infusionsoft api and Fastway Couriers,0,2014-03-22,master,infusionsoft language:PHP,ok,250,
+gh:harmolipi/Keap-Custom-Field-Analyzer,github,harmolipi/Keap-Custom-Field-Analyzer,,0,2024-08-31,main,keap language:PHP,ok,2,
+gh:hephhay/keap,github,hephhay/keap,,0,2023-08-04,main,keap language:PHP,ok,1,
+gh:hitarthiCreole/Infusionsoft-api-integration-php,github,hitarthiCreole/Infusionsoft-api-integration-php,,0,2017-11-11,master,infusionsoft language:PHP,ok,2,
+gh:hiveclick/adl,github,hiveclick/adl,Bridge between Infusionsoft and ADLWare,0,2017-02-21,master,infusionsoft language:PHP,ok,162,
+gh:hootsuite/oauth2-infusionsoft,github,hootsuite/oauth2-infusionsoft,[ex-adespresso] Transferred from adespresso/oauth2-infusionsoft (github.com org ,0,2018-05-11,master,infusionsoft language:PHP,ok,3,
+gh:indietech/IS_OneWaySMS,github,indietech/IS_OneWaySMS,Infusionsoft OneWaySMS gateway SMS push code via HTTP Post,0,2013-01-17,master,infusionsoft language:PHP,ok,37,
+gh:infusionsoft/infusionsoft-php,github,infusionsoft/infusionsoft-php,PHP client library for the Infusionsoft API.,129,2026-09-30,master,infusionsoft language:PHP,ok,69,
+gh:infusionsoft/keap-sdk,github,infusionsoft/keap-sdk,SDKs to access the Keap APIs,2,2026-12-14,main,keap language:PHP,ok,1776,
+gh:infusionsoft/keap-sdk-php,github,infusionsoft/keap-sdk-php,SDKs to access the Keap APIs using PHP,4,2026-12-14,main,keap language:PHP,ok,441,
+gh:itsoumya-d/loanflow,github,itsoumya-d/loanflow,"Clean-room regulated lending platform: Laravel 13 / PHP 8.x, OAuth 2.0, Keap CRM",0,2026-12-02,main,keap language:PHP,ok,116,
+gh:jakedewitt87/iSDK,github,jakedewitt87/iSDK,Old Infusionsoft iSDK,2,2021-03-23,master,isdk infusionsoft,ok,51,
+gh:jimitit/infusionsoft-php-isdk,github,jimitit/infusionsoft-php-isdk,Infusionsoft PHP-isdk,3,2016-07-18,master,infusionsoft language:PHP,ok,51,
+gh:joeynovak/infusionsoft-pem-fix,github,joeynovak/infusionsoft-pem-fix,,0,2014-09-12,master,infusionsoft language:PHP,ok,1,
+gh:john-pantoja/old2new,github,john-pantoja/old2new,Infusionsoft iSDK to PHP-SDK conversion tool,0,2015-05-26,master,infusionsoft language:PHP,ok,7,
+gh:johnomahoy/Remove-tags,github,johnomahoy/Remove-tags,"An Infusionsoft script that will remove tags base from the ""Group Category ID"".",0,2019-11-11,master,infusionsoft language:PHP,ok,1,
+gh:joseph-eguna/infusionsoft,github,joseph-eguna/infusionsoft,,0,2016-09-09,master,infusionsoft language:PHP,ok,1,
+gh:keapgeek/laravel-keap,github,keapgeek/laravel-keap,Laravel Package for Keap REST API (v1/2) ,3,2026-02-06,main,keap language:PHP,ok,80,
+gh:kepler-12/InfusionsoftSDK,github,kepler-12/InfusionsoftSDK,InfusionsoftSDK,0,2017-07-28,master,infusionsoft language:PHP,ok,50,
+gh:ksnider/Opportunity-Stage-Move,github,ksnider/Opportunity-Stage-Move,Script to change a stage from the Infusionsoft Campaign Builder using Infusionso,0,2014-06-23,master,infusionsoft language:PHP,ok,2,
+gh:ksnider/files-to-filebox-diy,github,ksnider/files-to-filebox-diy,Required scripts to upload files to a contact's filebox in Infusionsoft,0,2015-06-08,master,infusionsoft language:PHP,ok,2,
+gh:ksnider/iSDK,github,ksnider/iSDK,This is a clean copy of the deprecated Infusionsoft SDK (pre-oAuth),3,2015-05-26,master,infusionsoft language:PHP,ok,5,
+gh:kusmayadi/kohana-infusionsoft,github,kusmayadi/kohana-infusionsoft,Infusionsoft integration module for Kohana,0,2012-11-17,master,infusionsoft language:PHP,ok,3,
+gh:luongtran/infusionsoft,github,luongtran/infusionsoft,,0,2024-08-15,main,infusionsoft language:PHP,ok,56,
+gh:luongtran/infusionsoft-php,github,luongtran/infusionsoft-php,,0,2024-08-22,main,infusionsoft language:PHP,ok,51,
+gh:marcwitteveen/confusionsoft,github,marcwitteveen/confusionsoft,Infusionsoft/Keap API integration,0,2023-10-09,main,infusionsoft language:PHP,ok,7,
+gh:maryglo/quote_automation,github,maryglo/quote_automation,This is a wordpress plugin that uses Infusionsoft API to automate data from a fo,0,2018-12-20,master,infusionsoft language:PHP,ok,97,
+gh:maxistar/Alternative-Infusionsoft-PHP-SDK,github,maxistar/Alternative-Infusionsoft-PHP-SDK,Object Oriented Infusionsoft API,2,2015-04-03,master,infusionsoft language:PHP,ok,75,
+gh:mindsharelabs/ec-infusionsoft,github,mindsharelabs/ec-infusionsoft,Wordpress plugin (for client project) which sends email notifications through In,0,2013-10-22,master,infusionsoft language:PHP,ok,35,
+gh:mubasherkhan22/infusionsoft,github,mubasherkhan22/infusionsoft,infusionsoft-php-sdk,0,2017-12-30,master,infusionsoft language:PHP,ok,2,
+gh:nkulavic/Infusionsoft-Starter,github,nkulavic/Infusionsoft-Starter,A nice getting started package that you can easily install to start running Infu,0,2016-05-17,master,infusionsoft language:PHP,ok,36,
+gh:nkulavic/powernet-unbounce-infusionsoft,github,nkulavic/powernet-unbounce-infusionsoft,Version 1,0,2015-07-15,master,infusionsoft language:PHP,ok,38,
+gh:nova4005/infusionsoft-sdk-installer,github,nova4005/infusionsoft-sdk-installer,Used to install the new Infusionsoft PHP SDK and set up application keys,0,2017-07-03,master,infusionsoft language:PHP,ok,3,
+gh:novaksolutions/infusionsoft-exit-optin,github,novaksolutions/infusionsoft-exit-optin,WordPress plugin to create opt-in popups using Infusionsoft web forms.,0,2014-12-18,master,infusionsoft language:PHP,ok,3,
+gh:novaksolutions/infusionsoft-one-click-upsell,github,novaksolutions/infusionsoft-one-click-upsell,Easily offer one-click upsells to your customers using Infusionsoft and WordPres,1,2014-12-18,master,infusionsoft language:PHP,ok,3,
+gh:novaksolutions/infusionsoft-php-sdk,github,novaksolutions/infusionsoft-php-sdk,An OO Infusionsoft PHP SDK,67,2024-10-24,master,infusionsoft language:PHP,ok,331,
+gh:novaksolutions/infusionsoft-php-sdk-playground,github,novaksolutions/infusionsoft-php-sdk-playground,,0,2015-05-14,master,infusionsoft language:PHP,ok,4,
+gh:novaksolutions/infusionsoft-rest-php-sdk,github,novaksolutions/infusionsoft-rest-php-sdk,An easy to use OO sdk for Infusionsoft's REST api.,1,2023-06-06,master,infusionsoft language:PHP,ok,67,
+gh:novaksolutions/infusionsoft-sdk-for-wordpress,github,novaksolutions/infusionsoft-sdk-for-wordpress,WordPress plugin that gives other plugins access to the Infusionsoft API.,7,2020-12-22,master,infusionsoft language:PHP,ok,174,
+gh:novaksolutions/infusionsoft-web-form-javascript,github,novaksolutions/infusionsoft-web-form-javascript,WordPress plugin that makes it easy to add web forms to your blog.,1,2014-12-18,master,infusionsoft language:PHP,ok,1,
+gh:novaksolutions/infusionsoft-web-form-widget,github,novaksolutions/infusionsoft-web-form-widget,Easily add Infusionsoft web forms widgets to your WordPress blog.,0,2014-02-22,master,infusionsoft language:PHP,ok,1,
+gh:obviobysage/infusionsoft-php,github,obviobysage/infusionsoft-php,,0,2026-11-30,master,infusionsoft language:PHP,ok,67,
+gh:opcodespace/Infusionsoft-connector,github,opcodespace/Infusionsoft-connector,,0,2020-03-29,master,infusionsoft language:PHP,ok,2,
+gh:open-function-computers-llc/infusion-token-getter,github,open-function-computers-llc/infusion-token-getter,This is a tiny PHP program that will do the initial OAuth communication with Inf,0,2019-07-12,master,infusionsoft language:PHP,ok,2,
+gh:paragjagdale/php-isdk,github,paragjagdale/php-isdk,Clone of php-isdk from Infusionsoft. It includes the support for OAUTH,0,2016-10-12,master,infusionsoft language:PHP,ok,21,
+gh:railroadmedia/infusionsoft-xml-isdk,github,railroadmedia/infusionsoft-xml-isdk,"Old infusionsoft xml isdk, updated for php 7.",0,2017-03-17,master,infusionsoft language:PHP,ok,35,
+gh:raphcadiz/gravity2pdf-infusionsoft,github,raphcadiz/gravity2pdf-infusionsoft,,0,2017-08-12,master,infusionsoft language:PHP,ok,4,
+gh:regiustech/laravel-infusionsoft,github,regiustech/laravel-infusionsoft,,1,2022-06-10,main,infusionsoft language:PHP,ok,12,
+gh:rethink-group/infusionsoft-socialite,github,rethink-group/infusionsoft-socialite,Infusionsoft OAuth provider for Laravel Socialite,0,2017-03-15,master,infusionsoft language:PHP,ok,2,
+gh:rnevius/contact-form-7-infusionsoft-add-on,github,rnevius/contact-form-7-infusionsoft-add-on,An open source add-on for WordPress Contact Form 7 that provides a way to captur,0,2015-09-02,master,infusionsoft language:PHP,ok,39,
+gh:rohailparacha/RiseToFreedom-PHP,github,rohailparacha/RiseToFreedom-PHP,This is code written for Streak-INF integration for crowdbotics.com. The code is,0,2018-08-13,master,infusionsoft language:PHP,ok,330,
+gh:rolandobetara/wordpress-infusionsoft-plugin,github,rolandobetara/wordpress-infusionsoft-plugin,This plugin show how to use infusionsoft API in wordpress,0,2013-11-30,master,infusionsoft language:PHP,ok,16,
+gh:royfieldsmcclanahan/form-post-filter,github,royfieldsmcclanahan/form-post-filter,This backend form post data filter allowed me to reduce spam at my organization ,0,2022-08-26,main,infusionsoft language:PHP,ok,1,
+gh:ryandroid226/fusionpress,github,ryandroid226/fusionpress,Wordpress plugin exposing the Infusionsoft SDK utilizing hooks,0,2023-04-19,master,infusionsoft language:PHP,ok,20,
+gh:ryanlholt/infused,github,ryanlholt/infused,Infusionsoft companion for Laravel,0,2021-12-19,master,infusionsoft language:PHP,ok,9,
+gh:sairiz/infusionsoft,github,sairiz/infusionsoft,Infusionsoft Official iSDK Wrapper for Laravel 4,0,2014-06-08,master,infusionsoft language:PHP,ok,7,
+gh:sairiz/larafuse,github,sairiz/larafuse,Infusionsoft Database Syncronizer for Laravel 4,0,2014-06-08,master,infusionsoft language:PHP,ok,147,
+gh:scriptmediala/api-oauth-php-lumen,github,scriptmediala/api-oauth-php-lumen,Example Infusionsoft Implementation in Laravel Lumen,0,2015-06-22,master,infusionsoft language:PHP,ok,14,
+gh:seta0909/Infusionsoft-SDK-Laravel4,github,seta0909/Infusionsoft-SDK-Laravel4,Laravel 4 port of the Infusionsoft PHP SDK,0,2014-10-27,master,infusionsoft language:PHP,ok,39,
+gh:shah-hardik/php-rest-api-integration,github,shah-hardik/php-rest-api-integration,Integration of REST API for infusionsoft and dispatch api,0,2014-05-14,master,infusionsoft language:PHP,ok,246,
+gh:slh1973/https-github.com-infusionsoft-api-oauth-php-lumen,github,slh1973/https-github.com-infusionsoft-api-oauth-php-lumen,,0,2017-06-14,master,infusionsoft language:PHP,ok,14,
+gh:strangerstudios/pmpro-infusionsoft,github,strangerstudios/pmpro-infusionsoft,Integrate Infusionsoft with Paid Memberships Pro. Members are tagged according t,5,2020-06-01,dev,infusionsoft language:PHP,ok,5,
+gh:strangerstudios/pmpro-keap,github,strangerstudios/pmpro-keap,Integrate Keap with Paid Memberships Pro. The plugin creates and tags customers ,0,2026-12-07,dev,keap language:PHP,ok,4,
+gh:teodortalov/Infusionsoft,github,teodortalov/Infusionsoft,,0,2013-10-30,master,infusionsoft language:PHP,ok,5,
+gh:timairey/Infusionsoft-API,github,timairey/Infusionsoft-API,Silverstripe Infusionsoft API and form generator,0,2015-09-04,master,infusionsoft language:PHP,ok,77,
+gh:totallyinfused/InfusionsoftAPI,github,totallyinfused/InfusionsoftAPI,API Scripts we've written using the Infusionsoft API,1,2015-05-29,master,infusionsoft language:PHP,ok,1,
+gh:upwebdesign/infusionsoft-socialite,github,upwebdesign/infusionsoft-socialite,,0,2022-02-05,main,infusionsoft language:PHP,ok,4,
+gh:upwebdesign/laravel-infusionsoft,github,upwebdesign/laravel-infusionsoft,Laravel 5 Port of the Infusionsoft SDK,2,2023-12-03,master,infusionsoft language:PHP,ok,10,
+gh:venveo/craft-oauth-infusionsoft,github,venveo/craft-oauth-infusionsoft,OAuth provider from Venveo OAuth Client,0,2021-03-26,master,infusionsoft language:PHP,ok,2,
+gh:vikramreddych/Infusionsoft,github,vikramreddych/Infusionsoft,,0,2019-04-26,master,infusionsoft language:PHP,ok,54,
+gh:vrundakansara/connects-infusionsoft-gg,github,vrundakansara/connects-infusionsoft-gg,,1,2016-01-04,master,infusionsoft language:PHP,ok,6,
+gh:wesnick/infusionsoft,github,wesnick/infusionsoft,PSR-2 compatible Infusionsoft API client,0,2015-03-18,master,infusionsoft language:PHP,ok,69,
+gh:wildsurfer/infusionsoft-sync,github,wildsurfer/infusionsoft-sync,,4,2014-11-27,master,infusionsoft language:PHP,ok,9,
+gh:wildsurfer/silex-provider-infusionsoft-isdk,github,wildsurfer/silex-provider-infusionsoft-isdk,Infusionsoft iSDK service provider for silex micro-framework,0,2015-05-05,master,infusionsoft language:PHP,ok,3,
+gh:wildsurfer/silex-provider-infusionsoft-sync,github,wildsurfer/silex-provider-infusionsoft-sync,,0,2021-04-16,master,infusionsoft language:PHP,ok,3,
+gh:wordpressintegration/wordpress-to-infusionsoft,github,wordpressintegration/wordpress-to-infusionsoft,Save Lead form information in infusionsoft,0,2020-01-21,master,infusionsoft language:PHP,ok,16,
+gh:wp-plugins/analytics-connect-google-analytics-ecommerce-for-infusionsoft,github,wp-plugins/analytics-connect-google-analytics-ecommerce-for-infusionsoft,WordPress.org Plugin Mirror,0,2015-08-09,master,infusionsoft language:PHP,ok,2,
+gh:wp-plugins/email-open-tracking-for-infusionsoft,github,wp-plugins/email-open-tracking-for-infusionsoft,WordPress.org Plugin Mirror,0,2015-11-30,master,infusionsoft language:PHP,ok,9,
+gh:wp-plugins/gg-infucaptcha-recaptcha-for-infusionsoft,github,wp-plugins/gg-infucaptcha-recaptcha-for-infusionsoft,WordPress.org Plugin Mirror,0,2015-04-29,master,infusionsoft language:PHP,ok,3,
+gh:wp-plugins/icontact-infusionsoft-from-popup,github,wp-plugins/icontact-infusionsoft-from-popup,WordPress.org Plugin Mirror,0,2015-03-28,master,infusionsoft language:PHP,ok,13,
+gh:wp-plugins/infusionsoft-affiliates,github,wp-plugins/infusionsoft-affiliates,WordPress.org Plugin Mirror,0,2015-02-08,master,infusionsoft language:PHP,ok,4,
+gh:wp-plugins/infusionsoft-sdk,github,wp-plugins/infusionsoft-sdk,WordPress.org Plugin Mirror,0,2015-03-26,master,infusionsoft language:PHP,ok,174,
+gh:wp-plugins/infusionsoft-web-tracker,github,wp-plugins/infusionsoft-web-tracker,WordPress.org Plugin Mirror,0,2015-01-26,master,infusionsoft language:PHP,ok,37,
+gh:wp-plugins/novak-solutions-javascript-infusionsoft-webform-plugin,github,wp-plugins/novak-solutions-javascript-infusionsoft-webform-plugin,WordPress.org Plugin Mirror,0,2015-02-08,master,infusionsoft language:PHP,ok,1,
+gh:wp-plugins/pmpro-infusionsoft,github,wp-plugins/pmpro-infusionsoft,WordPress.org Plugin Mirror,0,2015-02-11,master,infusionsoft language:PHP,ok,4,
+gh:wp-plugins/surbma-infusionsoft-shortcode,github,wp-plugins/surbma-infusionsoft-shortcode,WordPress.org Plugin Mirror,0,2015-04-03,master,infusionsoft language:PHP,ok,1,
+gh:wpremiumdev/autoresponder,github,wpremiumdev/autoresponder,"Auto subscribe to campaign monitor, constant contact, getresponse, icontact, inf",0,2016-08-12,master,infusionsoft language:PHP,ok,121,
+pkg:4rn0/statamic-image-optimizer,packagist,4rn0/statamic-image-optimizer,"Optimizes JPEG, PNG, GIF and WebP assets and Glide images with jpegoptim, pngqua",21791,,,search:keap,ok,25,v2.2.0
+pkg:accentinteractive/laravel-logcleaner,packagist,accentinteractive/laravel-logcleaner,Keep your laravel logs small and tidy.,326400,,,search:keap,ok,3,v1.6.0
+pkg:adachsoft/secrets-keeper,packagist,adachsoft/secrets-keeper,"Framework-independent core for secure, audited secret management and credential ",56,,,search:keap,ok,104,v0.2.3
+pkg:adachsoft/secrets-keeper-contracts,packagist,adachsoft/secrets-keeper-contracts,Framework-independent contracts and value types for secure secret-management int,120,,,search:keap,ok,220,v0.3.1
+pkg:adachsoft/secrets-keeper-sdk,packagist,adachsoft/secrets-keeper-sdk,"Typed PHP SDK (PSR-18) for the Secrets Keeper API, generated from its OpenAPI sp",69,,,search:keap,ok,65,v0.2.2
+pkg:adachsoft/secrets-keeper-tool,packagist,adachsoft/secrets-keeper-tool,Expose Secrets Keeper access requests and grant-backed operations as an AI tool.,62,,,search:keap,ok,20,v0.1.0
+pkg:adespresso/oauth2-infusionsoft,packagist,adespresso/oauth2-infusionsoft,Infusionsoft OAuth 2 Client Provider for The PHP League OAuth2-Client package,2050,,,search:infusionsoft,ok,3,v0.1.1
+pkg:adt/log-mover,packagist,adt/log-mover,Moves log tables from the application database into a separate log storage (typi,1322,,,search:keap,ok,18,v1.0.4
+pkg:adzbuck/laravel-utm,packagist,adzbuck/laravel-utm,Keeps track of the UTM parameters,4519,,,search:keap,ok,19,v2.0.11
+pkg:ajohnson6494/infusionsoft-php,packagist,ajohnson6494/infusionsoft-php,PHP SDK for the Infusionsoft,2443,,,search:infusionsoft,err:HTTP Error 404: Not Found,0,
+pkg:amashukov/ton-crypto-php,packagist,amashukov/ton-crypto-php,"Ed25519 keypairs and TON-style mnemonic seed derivation for The Open Network, in",2875,,,search:keap,ok,2,v0.1.0
+pkg:andreychuk/silex-provider-infusionsoft-isdk,packagist,andreychuk/silex-provider-infusionsoft-isdk,,34,,,dependent:infusionsoft/php-sdk,err:no dist,0,
+pkg:anselmokossa/filament-changelog,packagist,anselmokossa/filament-changelog,"Manage, read and generate Keep a Changelog files inside Filament — hybrid databa",7687,,,search:keap,ok,33,v1.2.0
+pkg:appstract/laravel-stock,packagist,appstract/laravel-stock,Keep stock for Eloquent models,77994,,,search:keap,ok,6,1.2.0
+pkg:asignua/filament-infinite-scroll,packagist,asignua/filament-infinite-scroll,"Infinite scroll and a ""Load more"" button for Filament 5 tables with one line: ->",1648,,,search:keap,ok,19,v1.1.0
+pkg:asignua/filament-rich-editor-toolkit,packagist,asignua/filament-rich-editor-toolkit,Ten independent plugins for the Filament 5 RichEditor (TipTap): PasteCleanPlugin,1437,,,search:keap,ok,52,v1.2.0
+pkg:asignua/filament-spreadsheet-grid,packagist,asignua/filament-spreadsheet-grid,"Edit a Filament 5 table the way people edit a spreadsheet: arrow-key navigation,",986,,,search:keap,ok,29,v1.1.0
+pkg:automattic/jetpack-changelogger,packagist,automattic/jetpack-changelogger,Jetpack Changelogger tool. Allows for managing changelogs by dropping change fil,8779462,,,search:keap,ok,22,v7.0.6
+pkg:awcodes/filament-sticky-header,packagist,awcodes/filament-sticky-header,Keep a Filament panel's page header visible while scrolling.,213809,,,search:keap,ok,6,v4.2.2
+pkg:bensondevs/indonesian-ktp,packagist,bensondevs/indonesian-ktp,Validate Indonesian NIK (Nomor Induk Kependudukan) using compiled wilayah data (,414,,,search:keap,ok,38,v0.1.2
+pkg:bhuvidya/laravel-countries,packagist,bhuvidya/laravel-countries,"Laravel Countries is a bundle for Laravel, providing Almost ISO 3166_2, 3166_3, ",32064,,,search:keap,ok,4,v13.0
+pkg:binarytorch/larecipe,packagist,binarytorch/larecipe,Living documentation for Laravel apps. Your coding agents write the docs and kee,3223396,,,search:keap,ok,780,v3.0.2
+pkg:binfotech/laravel-infusionsoft,packagist,binfotech/laravel-infusionsoft,This package provides port of the Infusionsoft SDK utilizing Laravel fascades.,81,,,dependent:infusionsoft/php-sdk,err:no dist,0,
+pkg:boundwize/structarmed,packagist,boundwize/structarmed,"Ultra-fast configurable PHP architecture guards — define your layers and rules, ",1504616,,,search:keap,ok,220,0.24.0
+pkg:bright-cloud-studio/keap-integration,packagist,bright-cloud-studio/keap-integration,Sends user information using the Keap API,51,,,dependent:infusionsoft/php-sdk,err:no dist,0,
+pkg:brunohccz/infusionsoft-php,packagist,brunohccz/infusionsoft-php,PHP SDK for the Infusionsoft,4225,,,search:infusionsoft,err:no dist,0,
+pkg:buildwithyab/laravel-mint,packagist,buildwithyab/laravel-mint,"A collection of traits, macros and other helpers to keep your Laravel app feelin",2054,,,search:keap,ok,32,v1.4
+pkg:christianjbrown/code-quality-scripts,packagist,christianjbrown/code-quality-scripts,An opinionated PHP_CodeSniffer standard and PHP CS Fixer rule sets (risky and sa,2332,,,search:keap,ok,30,v1.2.1
+pkg:churchtools/changelogger,packagist,churchtools/changelogger,CLI Tool for creating consistent and committable changelog entries.,15355,,,search:keap,ok,23,v0.8.2
+pkg:cleaniquecoders/mailhistory,packagist,cleaniquecoders/mailhistory,Keep track all the emails sent in the your Laravel application.,8212,,,search:keap,ok,55,3.1.4
+pkg:coderflexx/laravisit,packagist,coderflexx/laravisit,A package to keep track of your pages & understand your audience,109303,,,search:keap,ok,12,v2.2.0
+pkg:codingms/additional-tca,packagist,codingms/additional-tca,TYPO3 Additional-TCA by coding.ms: The TYPO3 Additional-TCA Extension keeps TCA ,127319,,,search:keap,ok,189,2.6.0
+pkg:components/handlebars.js,packagist,components/handlebars.js,Handlebars.js and Mustache are both logicless templating languages that keep the,201879,,,search:keap,ok,9,v4.7.10
+pkg:contenir-extension/campaign-monitor,packagist,contenir-extension/campaign-monitor,The Campaign Monitor add-on for Contenir CMS: keeps a Campaign Monitor list in s,7960,,,search:keap,ok,51,v0.2.0
+pkg:contenir/contenir-audience,packagist,contenir/contenir-audience,"Keeps people from a CMS in step with a mailing list or CRM: consent, field mappi",8516,,,search:keap,ok,83,v0.1.0
+pkg:contrive/playz-infusionsoft-integration,packagist,contrive/playz-infusionsoft-integration,,19,,,dependent:infusionsoft/php-sdk,ok,212,v1.4
+pkg:coreproc/laravel-wallet-plus,packagist,coreproc/laravel-wallet-plus,Easily add a virtual wallet to your Laravel models. Features multiple wallets an,15681,,,search:keap,ok,7,2.0.0
+pkg:cosmira/soda,packagist,cosmira/soda,Keep your PHP code clean and maintainable by enforcing quality rules based on me,17319,,,search:keap,ok,319,v3.0.146
+pkg:cspray/architectural-decision,packagist,cspray/architectural-decision,A library to keep track of architectural decisions with PHP annotations.,57329,,,search:keap,ok,31,v3.0.0.alpha.3
+pkg:cspray/precision-stopwatch,packagist,cspray/precision-stopwatch,A small library for keeping track of the duration between precise points in time,6676,,,search:keap,ok,17,0.2.0
+pkg:ctidigital/magento2-configurator,packagist,ctidigital/magento2-configurator,Keep magento persistently configured using files,425480,,,search:keap,ok,69,4.0.2
+pkg:cybercog/laravel-eloquent-flag,packagist,cybercog/laravel-eloquent-flag,Laravel Eloquent boolean & timestamp flagged attributes behavior.,21987,,,search:keap,ok,89,6.3.0
+pkg:darkghosthunter/larapoke,packagist,darkghosthunter/larapoke,"Keep your forms alive, avoid TokenMismatchException by gently poking your Larave",136071,,,search:keap,ok,19,v5.1.1
+pkg:darkgoldblade01/infusionsoft,packagist,darkgoldblade01/infusionsoft,Infusionsoft PHP API - an easy to use version of the PHP Infusionsoft API using ,39,,,search:infusionsoft,ok,9,v0.0.3.1
+pkg:darvis/livewire-injection-stopper,packagist,darvis/livewire-injection-stopper,"Blocks spam bots and Livewire payload injection in Laravel apps, keeps the resul",2986,,,search:keap,ok,14,v1.6.0
+pkg:dereuromark/cakephp-i18n-lint,packagist,dereuromark/cakephp-i18n-lint,"Keeps CakePHP translation catalogs honest: POT drift check, PO sync and PO linti",13600,,,search:keap,ok,18,0.1.2
+pkg:dg/composer-cleaner,packagist,dg/composer-cleaner,"🧹 Victor the Cleaner: a Composer plugin that removes tests, docs and everything ",1687251,,,search:keap,ok,2,v2.2.2
+pkg:dgrigg/craft-migration-assistant,packagist,dgrigg/craft-migration-assistant,Create content migrations at the click of a mouse. Keep environments in sync wit,85215,,,search:keap,ok,27,5.0.7
+pkg:dhotson/kelpie,packagist,dhotson/kelpie,A little web server in PHP.,8,,,search:keap,err:no dist,0,
+pkg:djaxho/laravel-infusionsoft-oauth2,packagist,djaxho/laravel-infusionsoft-oauth2,Laravel package to facilitate the use of the Infusionsoft API using OAUTH2,423,,,dependent:infusionsoft/php-sdk,ok,10,1.1.0
+pkg:dmitrychurkin/keap,packagist,dmitrychurkin/keap,Keap REST API Client for Laravel,0,,,dependent:keap/keap-sdk,ok,39,v1.0.3
+pkg:dmk/mklog,packagist,dmk/mklog,Keep track of developer logs. Provides automatic email notification about import,39563,,,search:keap,ok,53,v14.0.0
+pkg:dpt/mcp-phpmd-warm,packagist,dpt/mcp-phpmd-warm,Warm-process MCP server for PHPMD. Keeps PHPMD's classes + parsed rulesets boots,14625,,,search:keap,ok,6,v0.2.0
+pkg:dpt/mcp-phpstan-warm,packagist,dpt/mcp-phpstan-warm,Warm-process MCP server for PHPStan. Keeps a PHPStan worker alive across calls v,17823,,,search:keap,ok,7,v0.7.1
+pkg:dpt/mcp-phpunit-warm,packagist,dpt/mcp-phpunit-warm,Warm-process MCP server for PHPUnit. Keeps the test framework bootstrapped acros,17217,,,search:keap,ok,8,v0.4.1
+pkg:dpt/mcp-rector-warm,packagist,dpt/mcp-rector-warm,Warm-process MCP server for Rector. Keeps the Rector container bootstrapped acro,15196,,,search:keap,ok,134,v0.13.0
+pkg:dusank/knapsack,packagist,dusank/knapsack,Collection library for PHP,1073607,,,search:keap,ok,24,10.0.0
+pkg:dvdoug/boxpacker,packagist,dvdoug/boxpacker,"3D bin packing with weight: cartonize orders into parcels, or fill a single cont",3418434,,,search:keap,ok,64,4.3.0
+pkg:efusionsoft/blog,packagist,efusionsoft/blog,A simple blog package for Laravel 5.x,7,,,search:infusionsoft,err:no dist,0,
+pkg:elasticemail/elasticemail-php,packagist,elasticemail/elasticemail-php,The PHP library for the Elastic Email REST API. This API is based on the REST AP,156128,,,search:keap,ok,503,5.0.0
+pkg:elementareteilchen/housekeeper,packagist,elementareteilchen/housekeeper,CLI commands to keep your TYPO3 instance lean and clean,7879,,,search:keap,ok,17,2.0.0
+pkg:emir/kapi,packagist,emir/kapi,Slim Framework based API skeleton application for rapid development,9,,,search:keap,ok,11,1.0.0
+pkg:eugene-erg/po-formatter-icu-i18n-translator,packagist,eugene-erg/po-formatter-icu-i18n-translator,gettext PO files for eugene-erg/icu-i18n-translator: plural forms by the file's ,387,,,search:keap,ok,13,1.5.1
+pkg:eugene-erg/sync-icu-i18n-translator,packagist,eugene-erg/sync-icu-i18n-translator,Keeps a folder of translation files in step with its source language through eug,392,,,search:keap,ok,13,1.7.0
+pkg:extmag/shipping-box-packer,packagist,extmag/shipping-box-packer,An implementation of the 3D (actually 4D) bin packing/knapsack problem (aka crea,3620,,,search:keap,ok,53,4.1.1
+pkg:famdirksen/revisionable,packagist,famdirksen/revisionable,"Keep a revision history for your models without thinking, created as a package f",11736,,,search:keap,ok,15,1.53.4
+pkg:farmos/farmos,packagist,farmos/farmos,A web-based farm record keeping application.,8979,,,search:keap,ok,808,4.1.1
+pkg:fidum/laravel-translation-linter,packagist,fidum/laravel-translation-linter,Commands to help you keep your laravel translations organized.,109902,,,search:keap,ok,66,3.0.1
+pkg:flarum/audit,packagist,flarum/audit,Keep an audit log of moderation and administration actions.,71575,,,search:keap,ok,67,v2.1.0-beta.5
+pkg:foresi/mail,packagist,foresi/mail,"Inbound mail: the operator mailbox and the webhook, the verdict on who sent a me",752,,,search:keap,ok,91,v0.15.19
+pkg:fostercommerce/meilisearch-connect,packagist,fostercommerce/meilisearch-connect,"Build Meilisearch indexes from any Craft element query, keep them current as con",5866,,,search:keap,ok,30,2.2.2
+pkg:frankperez87/php-isdk,packagist,frankperez87/php-isdk,The Unofficial Infusionsoft API PHP SDK Backup,6,,,search:infusionsoft,err:no dist,0,
+pkg:friendsoftypo3/interest,packagist,friendsoftypo3/interest,"REST and CLI API for adding, updating, and deleting records in TYPO3. Tracks rel",4554,,,search:keap,ok,120,4.1.0
+pkg:furqansiddiqui/bip32-keypair-php,packagist,furqansiddiqui/bip32-keypair-php,BIP32 keypairs lib for PHP,31370,,,search:keap,ok,31,0.4.0
+pkg:gabrielkaputa/bitly,packagist,gabrielkaputa/bitly,PHP library to consume bit.ly API,77256,,,search:keap,ok,3,1.0.2
+pkg:ganlvtech/kcaptcha,packagist,ganlvtech/kcaptcha,KCAPTCHA for composer,7274,,,search:keap,ok,4,1.0.2
+pkg:gared/symfony-lts,packagist,gared/symfony-lts,Package to keep your symfony packages on the latest lts version,34435,,,search:keap,ok,0,7.4.0
+pkg:geekk/multi-captcha,packagist,geekk/multi-captcha,Various captchas that support the mechanism for switching between them in the co,25327,,,search:keap,ok,16,1.4.0
+pkg:geekk/multi-captcha-laravel,packagist,geekk/multi-captcha-laravel,geekk/multi-captcha integration for laravel,25264,,,search:keap,ok,9,1.4.0
+pkg:genealabs/laravel-caffeine,packagist,genealabs/laravel-caffeine,Keeping Your Laravel Forms Awake,2313258,,,search:keap,ok,19,13.0.0
+pkg:getlate-dev/late-php,packagist,getlate-dev/late-php,"Marketing infrastructure for agents: posting, DMs and comments inbox, ads, analy",3182,,,search:keap,ok,14543,0.1.444
+pkg:grazulex/laravel-strongmigrations,packagist,grazulex/laravel-strongmigrations,Detect dangerous migrations before they break production. Catch unsafe operation,6005,,,search:keap,ok,67,v1.6.2
+pkg:guanguans/ai-commit,packagist,guanguans/ai-commit,Automagically generate conventional git commit message with AI. - 使用 AI 自动生成约定式 ,32138,,,search:keap,ok,75,1.15.5
+pkg:hankit/keepassphp,packagist,hankit/keepassphp,Library to parse .kdbx files in PHP,1076,,,search:keap,ok,57,1.0.1
+pkg:heimrichhannot/contao-ajax-bundle,packagist,heimrichhannot/contao-ajax-bundle,Keep contao ajax requests organized and handle responses with ease.,65197,,,search:keap,ok,19,1.5.3
+pkg:herdwatch-oss/monolog-ecs-formatter,packagist,herdwatch-oss/monolog-ecs-formatter,Monolog formatter and Symfony bundle that promotes typed ECS value objects (metr,26662,,,search:keap,ok,28,v0.2.1
+pkg:hokoo/templater,packagist,hokoo/templater,Keep your templates in one place apart from your php code.,1344,,,search:keap,ok,17,v4.2.0
+pkg:hryvinskyi/magento2-rate-limit,packagist,hryvinskyi/magento2-rate-limit,Fixed- and sliding-window rate limits for Magento 2: an allowance per bucket and,471,,,search:keap,ok,40,1.1.0
+pkg:hydrakit/kernel,packagist,hydrakit/kernel,"Hydra's default composition root and HTTP plumbing, kept in one place instead of",1564,,,search:keap,ok,7,v0.34.0
+pkg:hyn/multi-tenant,packagist,hyn/multi-tenant,Run multiple websites using the same laravel installation while keeping tenant s,1302354,,,search:keap,ok,153,5.9.1
+pkg:iazaran/smart-cache,packagist,iazaran/smart-cache,Smart Cache is a caching optimization package designed to enhance the way your L,28314,,,search:keap,ok,86,1.17.2
+pkg:ilexn/keep-a-change-log,packagist,ilexn/keep-a-change-log,Create change log follow keepachangelog.com,8923,,,search:keap,ok,18,2.0.1
+pkg:imanghafoori/laravel-password-history,packagist,imanghafoori/laravel-password-history,A package to keep a history of all password changes of users,266199,,,search:keap,ok,9,v1.0.3
+pkg:infinitypaul/laravel-database-filter,packagist,infinitypaul/laravel-database-filter,"Need to filter database results with a query string? Here's a beautiful, easy to",50271,,,search:keap,ok,6,5.0.1
+pkg:infusionsoft/old-php-isdk,packagist,infusionsoft/old-php-isdk,The unofficial Infusionsoft API PHP SDK,127234,,,search:infusionsoft,err:no dist,0,
+pkg:infusionsoft/php-isdk,packagist,infusionsoft/php-isdk,The Official Infusionsoft API PHP SDK,20346,,,search:infusionsoft,err:HTTP Error 404: Not Found,0,
+pkg:infusionsoft/php-sdk,packagist,infusionsoft/php-sdk,PHP SDK for the Infusionsoft,2327923,,,search:infusionsoft,ok,69,1.6.8
+pkg:internetztube/craft-slug-equals-title,packagist,internetztube/craft-slug-equals-title,"Keeps the slug equal to the title: per section, category group or product type b",10379,,,search:keap,ok,49,4.0.0-alpha.1
+pkg:intragile/laravel-changelog,packagist,intragile/laravel-changelog,"Serves a Laravel app's Keep a Changelog CHANGELOG.md, with per-locale translatio",307,,,search:keap,ok,17,v1.0.1
+pkg:ionut/infusionsoft-isdk,packagist,ionut/infusionsoft-isdk,,41,,,search:infusionsoft,err:no dist,0,
+pkg:ionux/phactor,packagist,ionux/phactor,Phactor is a high-performance PHP implementation of the elliptic curve math func,107750,,,search:keap,ok,14,v1.0.8
+pkg:iqual/domain_stay,packagist,iqual/domain_stay,Keep domain based on domain access.,7650,,,search:keap,ok,2,v3.1.1
+pkg:itx/keep-scroll-position,packagist,itx/keep-scroll-position,Restores the scroll position of the TYPO3 backend module body after a full page ,2979,,,search:keap,ok,4,1.0.0
+pkg:jakedewitt87/infusionsoft,packagist,jakedewitt87/infusionsoft,A port of Infusionsoft's PHP SDK to composer package for Laravel 5,13,,,search:infusionsoft,err:no dist,0,
+pkg:jakedewitt87/php-isdk-php7,packagist,jakedewitt87/php-isdk-php7,The Unofficial Infusionsoft API PHP SDK for PHP 7.,272,,,search:infusionsoft,ok,64,1.0.0
+pkg:jakub-klapka/laravel-sharepoint-upload-client,packagist,jakub-klapka/laravel-sharepoint-upload-client,Simple library for file uploading to Microsoft Sharepoint site,14284,,,search:keap,ok,5,v1.0.2
+pkg:jazzsequence/ai-connector-secure-layer,packagist,jazzsequence/ai-connector-secure-layer,Keeps LLM API keys out of the WordPress database. Fetches keys from Pantheon Sec,17486,,,search:keap,ok,11,1.1.1
+pkg:jbdevlabs/sylius-cli-context-plugin,packagist,jbdevlabs/sylius-cli-context-plugin,Manage easilly Sylius Context on cli command and keep performance,8469,,,search:keap,ok,39,v1.4.0
+pkg:jeeglo/email-service-sdk,packagist,jeeglo/email-service-sdk,Uniform SDK to integrate with popular marketing email services.,3542,,,dependent:infusionsoft/php-sdk,ok,34,2.0.6
+pkg:jeffersongoncalves/laravel-html-sanitizer,packagist,jeffersongoncalves/laravel-html-sanitizer,This Laravel package provides a simple wrapper around the Symfony HTML Sanitizer,2415,,,search:keap,ok,4,v1.3.0
+pkg:jeffersongoncalves/laravel-markdown-for-agents,packagist,jeffersongoncalves/laravel-markdown-for-agents,Markdown for AI agents in Laravel: requests with Accept: text/markdown get the p,536,,,search:keap,ok,4,1.0.0
+pkg:jeffersongoncalves/laravel-npm-readme,packagist,jeffersongoncalves/laravel-npm-readme,A Laravel package that fetches an npm package's README from the registry documen,2284,,,search:keap,ok,3,v1.0.1
+pkg:jeffersongoncalves/laravel-quebec-incidents,packagist,jeffersongoncalves/laravel-quebec-incidents,"Confidentiality incidents under Quebec Law 25: the mandatory incident register, ",357,,,search:keap,ok,9,1.0.0
+pkg:jeffersongoncalves/laravel-scanner-guard-cloudflare,packagist,jeffersongoncalves/laravel-scanner-guard-cloudflare,Cloudflare denylist sink for laravel-scanner-guard: keeps a Custom IP List in sy,480,,,search:keap,ok,3,1.0.0
+pkg:jimitit/infusionsoft-php-isdk,packagist,jimitit/infusionsoft-php-isdk,Infusionsoft PHP-isdk,114,,,search:infusionsoft,err:no dist,0,
+pkg:jobmetric/media,packagist,jobmetric/media,This package is for keeping the files of different Laravel projects.,389,,,search:keap,ok,115,2.3.0
+pkg:kabbouchi/nova-logs-tool,packagist,kabbouchi/nova-logs-tool,A Laravel Nova tool to manage and keep track of each one of your logs files.,374880,,,search:keap,ok,13,v2.2.0
+pkg:kalibora/chunk-generator,packagist,kalibora/chunk-generator,Chunk generator (For keep memory usage low),86521,,,search:keap,ok,7,v0.8.1
+pkg:kapersoft/cron-job-api,packagist,kapersoft/cron-job-api,A PHP client for the Cron-Job.org API,510,,,search:keap,ok,16,0.0.1
+pkg:kapersoft/sharefile-api,packagist,kapersoft/sharefile-api,A minimal implementation of ShareFile Api,32667,,,search:keap,ok,2,1.1.0
+pkg:kapitancho/walex,packagist,kapitancho/walex,,621,,,search:keap,ok,8,0.0.1
+pkg:kapitancho/walnut-lang,packagist,kapitancho/walnut-lang,,176,,,search:keap,ok,468,0.0.8
+pkg:kapitchi/identity,packagist,kapitchi/identity,"Provides authentication, identity and role management.",255,,,search:keap,err:no dist,0,
+pkg:kapolos/pramda,packagist,kapolos/pramda,Toolkit for Practical Functional Programming in PHP,70380,,,search:keap,err:no dist,0,
+pkg:kapxapot/plasticode,packagist,kapxapot/plasticode,PHP framework based on Slim framework,153,,,search:keap,ok,498,v0.8
+pkg:keaixiaou/zphp,packagist,keaixiaou/zphp,Asynchronous non-blocking framework based on ZPHP transformation,259,,,search:keap,ok,145,2.2
+pkg:keap/keap-sdk,packagist,keap/keap-sdk,Keap Public API Documentation,1933,,,search:keap,ok,441,2.0.29
+pkg:keapgeek/laravel-keap,packagist,keapgeek/laravel-keap,Laravel Package for accessing the Keap REST API (v1/v2),9440,,,search:infusionsoft,ok,80,1.4.0
+pkg:keepa/php_api,packagist,keepa/php_api,API Framework for Keepa.com,567399,,,search:keap,ok,77,3.0.3
+pkg:keepassphp/keepassphp,packagist,keepassphp/keepassphp,KeePass password manager in PHP,693,,,search:keap,ok,18,v1.1.0-RC2
+pkg:keepcloud/freshdesk-php-sdk,packagist,keepcloud/freshdesk-php-sdk,PHP SDK for the Freshdesk API (v2),3613,,,search:keap,ok,43,2.0.0
+pkg:keepcloud/pagarme-laravel,packagist,keepcloud/pagarme-laravel,A Laravel package to integrate with Pagar.me API,546,,,search:keap,ok,19,v1.3.1
+pkg:keepsuit/laravel-cookie-solution,packagist,keepsuit/laravel-cookie-solution,Make your site comply with EU cookie law,13353,,,search:keap,ok,91,2.6.0
+pkg:keepsuit/laravel-liquid,packagist,keepsuit/laravel-liquid,Liquid template engine for Laravel,93468,,,search:keap,ok,22,v0.7.2
+pkg:keepsuit/laravel-opentelemetry,packagist,keepsuit/laravel-opentelemetry,OpenTelemetry integration for laravel,1652882,,,search:keap,ok,54,2.4.1
+pkg:keepsuit/laravel-redis-prefix-flush,packagist,keepsuit/laravel-redis-prefix-flush,Redis cache store for Laravel that flushes only the application's keys instead o,628,,,search:keap,ok,2,0.1.0
+pkg:keepsuit/laravel-spyglass,packagist,keepsuit/laravel-spyglass,Lightweight production-safe monitoring dashboard for Laravel,266,,,search:keap,ok,91,v1.0.0
+pkg:keepsuit/laravel-temporal,packagist,keepsuit/laravel-temporal,Laravel temporal.io,279094,,,search:keap,ok,66,2.5.0
+pkg:keepsuit/laravel-threat-blocker,packagist,keepsuit/laravel-threat-blocker,Block threat requests to your Laravel application,4102,,,search:keap,ok,42,1.4.0
+pkg:keepsuit/laravel-zoho-campaigns,packagist,keepsuit/laravel-zoho-campaigns,Manage Zoho Campaigns from Laravel,13523,,,search:keap,ok,19,2.1.0
+pkg:keepsuit/liquid,packagist,keepsuit/liquid,PHP implementation of liquid markup language,344730,,,search:keap,ok,143,v1.0.0-beta.1
+pkg:keevitaja/keeper,packagist,keevitaja/keeper,Keeper - Laravel authentication driver eloquent extension,80,,,search:keap,ok,21,1.0.1
+pkg:kepex/laravel-crud-generator,packagist,kepex/laravel-crud-generator,php artisan command to generate fully working crud with grid paginated server si,17096,,,search:keap,ok,9,v0.1.8
+pkg:kepson/wave-client,packagist,kepson/wave-client,Laravel client that automates the Wave Business web dashboard by replaying its i,353,,,search:keap,ok,30,v1.0.1
+pkg:ketapay/ketapay-php,packagist,ketapay/ketapay-php,Official PHP library for the KetaPay escrow API,1114,,,search:keap,ok,91,v0.1.0-beta.5
+pkg:keypoint-solutions/laravel-vox,packagist,keypoint-solutions/laravel-vox,A Laravel translation manager with AI backing and a friendly management GUI.,128,,,search:keap,ok,191,v1.4.0
+pkg:klapaudius/oauth-server-bundle,packagist,klapaudius/oauth-server-bundle,Symfony(5.x to 8.x) OAuth Server Bundle,1221339,,,search:keap,ok,99,6.0.0
+pkg:klapaudius/oauth2-php,packagist,klapaudius/oauth2-php,OAuth2 library,1311660,,,search:keap,ok,48,2.0.0
+pkg:klapaudius/symfony-mcp-server,packagist,klapaudius/symfony-mcp-server,Build your own LLM tools inside your symfony project by adding to it a Model Con,31517,,,search:keap,ok,134,1.9.0
+pkg:kodeio/keap-isdk,packagist,kodeio/keap-isdk,The unofficial Infusionsoft API PHP old SDK,11,,,search:infusionsoft,ok,37,1.9.1
+pkg:kubawerlos/composer-smaller-lock,packagist,kubawerlos/composer-smaller-lock,Plugin to keep composer.lock smaller and readable,7758,,,search:keap,ok,1,1.1.0
+pkg:kumwe/producer,packagist,kumwe/producer,The PHP producer for Kumwe Studio: receives canonical Studio compositions and ma,6251,,,search:keap,ok,81,v0.9.0
+pkg:laraflock/multi-tenant,packagist,laraflock/multi-tenant,Run multiple websites using the same laravel installation while keeping tenant s,1256,,,search:keap,ok,153,5.9.1
+pkg:laragear/poke,packagist,laragear/poke,"Keep your forms alive, avoid TokenMismatchException by gently poking your Larave",15115,,,search:keap,ok,9,v5.1.0
+pkg:laravel7/infusionsoft-php-sdk,packagist,laravel7/infusionsoft-php-sdk,PHP SDK for the Infusionsoft,5,,,search:infusionsoft,ok,69,1.4.9
+pkg:larecipe/larecipe,packagist,larecipe/larecipe,Living documentation for Laravel apps. Your coding agents write the docs and kee,26371,,,search:keap,ok,780,v3.0.2
+pkg:latte/latte,packagist,latte/latte,☕ Latte: the safest template engine for PHP. Context-sensitive escaping stops XS,17941271,,,search:keap,ok,178,v3.1.11
+pkg:launchdarkly/api-client-php,packagist,launchdarkly/api-client-php,This documentation describes LaunchDarkly's REST API. To access the complete Ope,192313,,,search:keap,ok,1297,20.0.0
+pkg:lauroguedes/laravel-demo-mode,packagist,lauroguedes/laravel-demo-mode,"Turn a Laravel installation into a public playground: seeded data, scheduled res",470,,,search:keap,ok,115,v1.7.0
+pkg:lessmore92/php-ripple-keypairs,packagist,lessmore92/php-ripple-keypairs,Generate and use keypairs and addresses for the XRP Ledger using elliptic (PHP),17820,,,search:keap,ok,3,v1.0.1
+pkg:leuchtfeuer/leuchtfeuer-housekeeping-bundle,packagist,leuchtfeuer/leuchtfeuer-housekeeping-bundle,A Mautic plugin that helps you to keep your database in a good shape,582,,,search:keap,ok,13,7.0.4
+pkg:level-level/clarkson-core,packagist,level-level/clarkson-core,A plugin to write Object-Oriented code in combination with the Twig templating e,136034,,,search:keap,ok,22,1.9.2
+pkg:llagerlof/mylogphp,packagist,llagerlof/mylogphp,MyLogPHP is a single PHP class to easily keep log files in CSV format.,4277,,,search:keap,err:no dist,0,
+pkg:luongtran/infusionsoft,packagist,luongtran/infusionsoft,Beta PHP SDK for the Infusionsoft,6,,,search:infusionsoft,ok,56,1.0.0
+pkg:luongtran/infusionsoft-php,packagist,luongtran/infusionsoft-php,Beta PHP SDK for the Infusionsoft,18,,,search:infusionsoft,ok,51,1.1.2
+pkg:lzanette/infusionsoft-php,packagist,lzanette/infusionsoft-php,PHP SDK for the Infusionsoft,9,,,search:infusionsoft,ok,69,1.4.9
+pkg:magebit/module-magento2-configurator,packagist,magebit/module-magento2-configurator,Keep Magento persistently configured using version-controlled files.,69792,,,search:keap,ok,140,2.1.1
+pkg:mahmoud-mhamed/laravel-backup-station,packagist,mahmoud-mhamed/laravel-backup-station,"Automatic database backup station for Laravel — schedule, retention, monthly kee",5040,,,search:keap,ok,29,v1.5.0
+pkg:majid-shafik/filament-table-sticky-header,packagist,majid-shafik/filament-table-sticky-header,Keep Filament table headers visible while scrolling long tables.,1034,,,search:keap,ok,3,v1.0.1
+pkg:martinvenus/knapsack,packagist,martinvenus/knapsack,Collection library for PHP,26663,,,search:keap,ok,10,10.0.2
+pkg:masmaleki/laravel-mautic-api,packagist,masmaleki/laravel-mautic-api,Free and Open Source Marketing Automation API for laravel 8,637,,,search:keap,ok,10,v1.1.10
+pkg:mathiasgrimm/laravel-log-keeper,packagist,mathiasgrimm/laravel-log-keeper,Laravel Log Keeper helps rotating you logs while storing them anywhere you want ,79362,,,search:keap,ok,15,v1.0.6
+pkg:mfonte/laravel-collective-html,packagist,mfonte/laravel-collective-html,Laravel 11 compatible fork of LaravelCollective/html. Namespaces kept as origina,79078,,,search:keap,ok,8,1.0.0
+pkg:moc/synchronizeurl,packagist,moc/synchronizeurl,Neos CMS package that keep page titles and URLs in sync by updating the URL ever,6729,,,search:keap,ok,1,2.0.4
+pkg:mordilion/doctrine-connection-keeper,packagist,mordilion/doctrine-connection-keeper,A library to keep the Doctrine DBAL connection alive,19416,,,search:keap,ok,6,v1.0.0
+pkg:myopensoft/laravel-version-bumper,packagist,myopensoft/laravel-version-bumper,Bump your app's semantic version from Conventional Commits and generate a Keep-a,1302,,,search:keap,ok,3,2.1.0
+pkg:nekhbet/laravel-collective-html,packagist,nekhbet/laravel-collective-html,Laravel 12 compatible fork of LaravelCollective/html. Namespaces kept as origina,30906,,,search:keap,ok,8,1.0.0
+pkg:nette/application,packagist,nette/application,"🏆 Nette Application: the heart of Nette, a component-based MVC framework. Presen",17465707,,,search:keap,ok,66,v3.3.2-RC1
+pkg:nickdekruijk/laravel-bot-noise,packagist,nickdekruijk/laravel-bot-noise,Keeps bot traffic out of your Laravel error tracking: filters Livewire probe exc,1116,,,search:keap,ok,11,1.0.1
+pkg:nlpcloud/nlpcloud-client,packagist,nlpcloud/nlpcloud-client,"NLP Cloud serves high performance pre-trained or custom models for NER, sentimen",29675,,,search:keap,ok,1,v1.0.41
+pkg:novaksolutions/infusionsoft-php-sdk,packagist,novaksolutions/infusionsoft-php-sdk,A better Infusionsoft SDK for PHP,61050,,,search:infusionsoft,err:no dist,0,
+pkg:novaksolutions/infusionsoft-rest-php-sdk,packagist,novaksolutions/infusionsoft-rest-php-sdk,An easy to use SDK for Infusionsoft's API (REST API),202,,,search:infusionsoft,ok,33,v0.0.1-alpha
+pkg:nullthoughts/laravel-data-sync,packagist,nullthoughts/laravel-data-sync,Laravel utility to keep records synced between environments through source contr,2187,,,search:keap,ok,14,v3.0
+pkg:nunomaduro/patrol,packagist,nunomaduro/patrol,An elegant command-line tool that keeps your PHP Project's dependencies in check,137398,,,search:keap,ok,13,v1.2.0
+pkg:nyrodev/php-template-bundle,packagist,nyrodev/php-template-bundle,Symfony Bundle to keep using PHP templates,1425,,,search:keap,ok,21,v7.0
+pkg:omnisense/contracts,packagist,omnisense/contracts,"The contracts every omnisense provider family builds on, under any PHP host: a p",4127,,,search:keap,ok,57,v1.0.0
+pkg:omnisense/omnidrive,packagist,omnisense/omnidrive,Omnidrive: one contract for reading and writing files wherever they are kept - a,1998,,,search:keap,ok,31,v1.0.0
+pkg:omnisense/omniplay,packagist,omnisense/omniplay,"Omniplay: games under any PHP host, behind contracts by capability. On the store",186,,,search:keap,ok,87,v1.0.0
+pkg:omnisense/omnishow,packagist,omnisense/omnishow,"Omnishow: what is shown, under any PHP host, whoever keeps it - in three familie",184,,,search:keap,ok,75,v1.0.0
+pkg:omnisense/omnitravel,packagist,omnisense/omnitravel,"Omnitravel: going from A to B under any PHP host, whoever keeps the data - a sto",139,,,search:keap,ok,54,v1.0.0
+pkg:oobook/snapshot,packagist,oobook/snapshot,Create a snapshot on the stage of creating record and always keeps the currently,5544,,,search:keap,ok,22,v2.2.0
+pkg:opcodespace/infusionsoft-connector,packagist,opcodespace/infusionsoft-connector,Infusionsoft connector in wordpress,6,,,dependent:infusionsoft/php-sdk,ok,2,v1.0.4
+pkg:opifer/revisions,packagist,opifer/revisions,Keep revisions and drafts of Entity data,10315,,,search:keap,ok,28,0.1
+pkg:opus4/zf1-future,packagist,opus4/zf1-future,Zend Framework 1. The aim is to keep ZF1 working with the latest PHP versions,23008,,,search:keap,err:no dist,0,
+pkg:ortho-code/standards-sync,packagist,ortho-code/standards-sync,Keeps shared config files in sync across repositories,39821,,,search:keap,ok,134,v0.4.0
+pkg:otaqq/admin-divisions,packagist,otaqq/admin-divisions,Administrative divisions from official sources (Japan's prefectures and municipa,182,,,search:keap,ok,5,v0.1.0
+pkg:otaqq/search-in-box,packagist,otaqq/search-in-box,"Full-text search inside your own database, no search server: a small index table",183,,,search:keap,ok,35,v0.1.0
+pkg:p2flux/sdk-php,packagist,p2flux/sdk-php,P2Flux payment execution client. Your application keeps the subscription lifecyc,396,,,search:keap,ok,35,v0.17.0
+pkg:packstub/session-replay,packagist,packstub/session-replay,"Session replay for Laravel: record what a person did in the browser with rrweb, ",10244,,,search:keap,ok,81,v1.4.0
+pkg:padosoft/laravel-iam-contracts,packagist,padosoft/laravel-iam-contracts,"Contratti (interfacce + DTO) condivisi di Laravel IAM: AuthorizationEngine/PDP, ",1343,,,search:keap,ok,39,v1.5.0
+pkg:parkktech/fastmagento,packagist,parkktech/fastmagento,"FastMagento makes OpenSearch the serving layer for Magento 2 — products, categor",57,,,search:keap,ok,191,v2.11.1
+pkg:particle-academy/fancy-expr,packagist,particle-academy/fancy-expr,"A sandboxed expression evaluator: one grammar, three implementations, asserted a",584,,,search:keap,ok,24,v0.2.0
+pkg:passioncorners/up-keep-agent,packagist,passioncorners/up-keep-agent,"Reports a Laravel app's errors, health and server stats to up-keep on one secret",300,,,search:keap,ok,16,v1.0.1
+pkg:paysera/lib-changelog-parser,packagist,paysera/lib-changelog-parser,Parses changelog.md formatted by keepachangelog.com to PHP structure and dumps b,1810,,,search:keap,ok,11,1.1.2
+pkg:phil/accessibility-check,packagist,phil/accessibility-check,Catch what keeps readers out before content is published: missing text alternati,183,,,search:keap,ok,88,0.1.3-alpha
+pkg:phil/accessibility-statement,packagist,phil/accessibility-statement,"Say how accessible a site is, what still keeps readers out and how to reach you,",179,,,search:keap,ok,37,0.1.5-alpha
+pkg:phil/checkin-bundle,packagist,phil/checkin-bundle,"phil/checkin in Symfony: a check-in desk at the door that scans online, keeps wo",81,,,search:keap,ok,54,0.4.0-alpha
+pkg:phil/circuit-breaker,packagist,phil/circuit-breaker,"Stop calling a third party that keeps failing, and resume when it recovers: one ",166,,,search:keap,ok,31,0.2.0-alpha
+pkg:phil/error-tracking,packagist,phil/error-tracking,"Keep your application's errors at home: grouped by fingerprint, scrubbed of pers",177,,,search:keap,ok,42,0.1.3-alpha
+pkg:phil/error-tracking-bundle,packagist,phil/error-tracking-bundle,"Catch your Symfony errors at home: requests, workers, commands and browsers grou",175,,,search:keap,ok,85,0.2.2-alpha
+pkg:phil/idempotency,packagist,phil/idempotency,"Run each operation once, whatever the retries: the result is kept by idempotency",136,,,search:keap,ok,47,0.3.2-alpha
+pkg:phil/indexing-consent,packagist,phil/indexing-consent,"The reach of a public record as the person it is about decides it: listed, kept ",195,,,search:keap,ok,7,0.1.0-alpha
+pkg:phil/ip-anonymizer,packagist,phil/ip-anonymizer,"Anonymize IP addresses before you keep them in logs, counters or rate limiters: ",198,,,search:keap,ok,50,0.1.1-alpha
+pkg:phil/rate-limit,packagist,phil/rate-limit,Make sure your Symfony rate limits really limit in production: the container fai,296,,,search:keap,ok,6,0.1.3-alpha
+pkg:phil/reading-progress,packagist,phil/reading-progress,"Resume a long text where the reader stopped, even after it is edited, and keep t",52,,,search:keap,ok,23,0.1.0-alpha
+pkg:phil/spam-protection-bundle,packagist,phil/spam-protection-bundle,"phil/spam-protection in Symfony: keep spam out of your forms without a captcha, ",211,,,search:keap,ok,41,0.4.2-alpha
+pkg:philipannis/laravel-http-paginate,packagist,philipannis/laravel-http-paginate,Add paginate() to Laravel's HTTP client. Consume paginated APIs through a native,97,,,search:keap,ok,3,v1.0.0
+pkg:phly/keep-a-changelog,packagist,phly/keep-a-changelog,Tag and release packages on GitHub using Keep A Changelog; add new version entri,125085,,,search:keap,ok,175,2.13.2
+pkg:php-extended/php-scorekeeper-interface,packagist,php-extended/php-scorekeeper-interface,A generic library to handle and retrieve score values,13009,,,search:keap,ok,3,9.0.17
+pkg:phpauth/phpauth,packagist,phpauth/phpauth,"A secure user authentication class for PHP websites, using a powerful password h",217348,,,search:keap,ok,47,1.6.1
+pkg:phpsyntax/phpsyntax,packagist,phpsyntax/phpsyntax,"🌳 PhpSyntax: a lossless concrete syntax tree (CST) for PHP. Every token, space a",14966,,,search:keap,ok,158,v1.0.1
+pkg:phptars/tars-report,packagist,phptars/tars-report,tars进行keep-alive上报的模块,11328,,,search:keap,ok,4,0.1.3
+pkg:pixelant/interest,packagist,pixelant/interest,"REST and CLI API for adding, updating, and deleting records in TYPO3. Tracks rel",12863,,,search:keap,ok,120,4.1.0
+pkg:plastonick/knapsack-solver,packagist,plastonick/knapsack-solver,An OOP wrapper for a knapsack solver,41114,,,search:keap,ok,11,1.2.2
+pkg:playerarm123/laravel-workflow-kit,packagist,playerarm123/laravel-workflow-kit,"The rules, generators and checks that keep every Laravel project built the same ",279,,,search:keap,ok,330,v0.3.1
+pkg:pollora/wp-rocket,packagist,pollora/wp-rocket,"WP Rocket for Pollora, the Laravel framework for WordPress: keeps WP Rocket from",85,,,search:keap,ok,3,v0.2.0
+pkg:prestashopheaven/runtime-cron,packagist,prestashopheaven/runtime-cron,The background work of a PrestaHaven module: a JSON cron URL per shop that check,2196,,,search:keap,ok,4,v1.3.0
+pkg:programster/mysql-session-handler,packagist,programster/mysql-session-handler,"A PHP session handler that keeps sessions in a MySQL or MariaDB table, locking e",8280,,,search:keap,ok,4,2.0.0
+pkg:purplespider/mypswd-tweaks,packagist,purplespider/mypswd-tweaks,Custom SilverStripe tweaks to keep things tidy.,1602,,,search:keap,ok,22,6.11.1
+pkg:putyourlightson/craft-sherlock,packagist,putyourlightson/craft-sherlock,Security scanner and monitor to keep your site and CMS secure.,64659,,,search:keap,ok,31,5.4.0
+pkg:r2h/pest-arch-preset,packagist,r2h/pest-arch-preset,Our solution to keep our Laravel platforms maintainable.,4310,,,search:keap,ok,1,v1.1.1
+pkg:raccoondepot/error-log,packagist,raccoondepot/error-log,"This TYPO3 extension manages errors and exceptions, even before TYPO3 fully load",605,,,search:keap,ok,59,12.4.8
+pkg:railroad-infusionsoft/infusionsoft-xml-isdk,packagist,railroad-infusionsoft/infusionsoft-xml-isdk,An updated infusionsoft xml iSDK for php 7.,51678,,,search:infusionsoft,ok,35,1.0.0
+pkg:rapttor/yii2-metadata,packagist,rapttor/yii2-metadata,"Yii2 component for per-record metadata kept as JSON in one shared table (key, re",175,,,search:keap,ok,3,v1.0.0
+pkg:reyesoft/ci,packagist,reyesoft/ci,Library to fix common errors in php and keep a clean code,53610,,,search:keap,ok,7,2.1.2
+pkg:rezzza/vaultage,packagist,rezzza/vaultage,Keep secrets secret,4378,,,search:keap,ok,36,1.0.2
+pkg:rias/craft-scout,packagist,rias/craft-scout,Craft Scout provides a simple solution for adding full-text search to your entri,109181,,,search:keap,ok,23,6.0.0
+pkg:rieznyk/laravel-infusionsoft,packagist,rieznyk/laravel-infusionsoft,This package provides port of the Infusionsoft SDK utilizing Laravel fascades.,6,,,dependent:infusionsoft/php-sdk,ok,7,4.0.0
+pkg:robclancy/presenter,packagist,robclancy/presenter,Decorate your objects using presenters. Primarily to keep presentation logic out,1180382,,,search:keap,ok,6,3.0.0
+pkg:robertboes/laravel-interlock,packagist,robertboes/laravel-interlock,Keep the state of an Eloquent model consistent with a declared transition graph.,1267,,,search:keap,ok,101,v0.1.0
+pkg:robinncode/db_craft,packagist,robinncode/db_craft,"DB Craft is a CodeIgniter4 Seeder, Migration Generator.     Automatic Migration ",6350,,,search:keap,ok,12,2.0.1
+pkg:romanzipp/laravel-env-normalizer,packagist,romanzipp/laravel-env-normalizer,Format .env files according to your .env.example structure to keep track of used,8326,,,search:keap,ok,13,1.4.0
+pkg:rondeto/jscontact,packagist,rondeto/jscontact,"JSContact (RFC 9553) for PHP: a typed contact model with JSON reading, writing a",435,,,search:keap,ok,96,v0.2.5
+pkg:rtm-ctrlz/keepalive,packagist,rtm-ctrlz/keepalive,TCP-Keepalive fine-tuning utility,5091,,,search:keap,ok,1,0.3.2
+pkg:runopencode/query-resources-loader-bundle,packagist,runopencode/query-resources-loader-bundle,Provides you with possibility to keep long queries in separate files in 'query' ,8007,,,search:keap,ok,87,8.2.3
+pkg:ryanlholt/infused,packagist,ryanlholt/infused,Infusionsoft companion for Laravel,1,,,dependent:infusionsoft/php-sdk,ok,9,v0.2.0-beta
+pkg:s1mple/infusionsoft-php-sdk,packagist,s1mple/infusionsoft-php-sdk,A s1mpler Infusionsoft SDK for PHP with Laravel 4.2 support.,30,,,search:infusionsoft,ok,324,v1.3
+pkg:saasykit/filament-oops,packagist,saasykit/filament-oops,Never accidentally edit your Filament production panel again! Filament Oops disp,8490,,,search:keap,ok,11,2.1.0
+pkg:sairiz/infusionsoft,packagist,sairiz/infusionsoft,Infusionsoft Official iSDK Wrapper for Laravel 4,94,,,search:infusionsoft,ok,7,1.0.1
+pkg:sairiz/larafuse,packagist,sairiz/larafuse,Infusionsoft Database Syncronizer for Laravel 4,32,,,search:infusionsoft,err:no dist,0,
+pkg:sanchescom/php-wifi,packagist,sanchescom/php-wifi,"Cross-platform PHP library for Wi-Fi: scan, join, known networks, and on Linux a",705,,,search:keap,ok,70,3.3.0
+pkg:sandermuller/solana-php-sdk,packagist,sandermuller/solana-php-sdk,"PHP SDK for Solana — keypairs, transactions, RPC client, and program bindings (S",222,,,search:keap,ok,156,0.2.3
+pkg:saviogodinho2002/driftguard,packagist,saviogodinho2002/driftguard,Keeps a curated PHP config catalog of your Eloquent models in sync with the real,257,,,search:keap,ok,24,v0.8.2
+pkg:schema-keeper/schema-keeper,packagist,schema-keeper/schema-keeper,Track PostgreSQL schema as one-file-per-object dumps. Detect drift in CI. Read-o,6119,,,search:keap,ok,76,v4.0.1
+pkg:se7enxweb/exp_sso,packagist,se7enxweb/exp_sso,Exponential Single Sign-On: sign in once on a login site and be signed in on eve,76,,,search:keap,ok,39,v1.0.3
+pkg:se7enxweb/ezownerchange,packagist,se7enxweb/ezownerchange,ezownerchange changes the owner of content objects in Exponential: one object or,51462,,,search:keap,ok,38,v1.4.8
+pkg:se7enxweb/ezprestapiprovider,packagist,se7enxweb/ezprestapiprovider,Deprecated compatibility shim: REST API v1 and v2 are served by se7enxweb/ezpres,12398,,,search:keap,ok,4,v6.0.7
+pkg:se7enxweb/sqliimport,packagist,se7enxweb/sqliimport,7x SQLI Import for Exponential: imports content from more than 60 sources (files,46501,,,search:keap,ok,335,v2.0.8
+pkg:sendpost/sendpost-php-sdk,packagist,sendpost/sendpost-php-sdk,# Introduction  > ### 📌 API versioning & the v1 response contract > > This refer,1896,,,search:keap,ok,129,v2.0.0
+pkg:shardj/zendframework1-php7.2,packagist,shardj/zendframework1-php7.2,Zend Framework 1. The aim is to keep ZF1 working with the latest PHP versions,56838,,,search:keap,ok,2236,1.28.0
+pkg:shardj/zf1-future,packagist,shardj/zf1-future,Zend Framework 1. The aim is to keep ZF1 working with the latest PHP versions,5283007,,,search:keap,ok,2236,1.28.0
+pkg:shipmonk/composer-normalizer,packagist,shipmonk/composer-normalizer,"Zero-dependency normalizer of composer.json: sorts keys in a stable order, remov",13229,,,search:keap,ok,4,0.1.0
+pkg:siensis/kpapy,packagist,siensis/kpapy,Generador automàtic d'API REST per a CodeIgniter 4 · Automatic REST API generato,3081,,,search:keap,ok,76,v1.2.0
+pkg:sikhlana/laravel-modular,packagist,sikhlana/laravel-modular,A simple package to neatly keep models into sub-directories without breaking the,2557,,,search:keap,ok,6,v1.0.3
+pkg:sneakyx/laravel-collective-html,packagist,sneakyx/laravel-collective-html,Laravel 13 compatible fork of LaravelCollective/html. Namespaces kept as origina,2365,,,search:keap,ok,8,2.0.0
+pkg:snicco/better-wp-mail,packagist,snicco/better-wp-mail,Keep your sanity when working with mails in WordPress,16706,,,search:keap,ok,21,v2.0.0-beta.9
+pkg:snicco/better-wpdb,packagist,snicco/better-wpdb,Keeps you safe and sane when working with custom tables in WordPress.,24573,,,search:keap,ok,10,v2.0.0-beta.9
+pkg:sorge-it/safe-unzip,packagist,sorge-it/safe-unzip,Extracts ZIP files in PHP and checks them against a strict allow list before it ,7307,,,search:keap,ok,61,v1.0.3
+pkg:sourcebroker/singleview,packagist,sourcebroker/singleview,Allows to display single view on different page than list view and still keep ur,13212,,,search:keap,ok,7,5.0.0
+pkg:spatie/guzzle-redirect-history-middleware,packagist,spatie/guzzle-redirect-history-middleware,A Guzzle middleware to keep track of redirects,19180,,,search:keap,ok,3,1.0.1
+pkg:spatie/laravel-referer,packagist,spatie/laravel-referer,Keep a visitor's original referer in session,1012863,,,search:keap,ok,10,1.9.3
+pkg:spinen/laravel-version,packagist,spinen/laravel-version,Helpers to keep track of the version of your Laravel application.,25326,,,search:keap,ok,11,1.9.0
+pkg:spiral/app-keeper,packagist,spiral/app-keeper,Spiral Skeleton Application - Keeper,1053,,,search:keap,ok,109,v0.8.1
+pkg:spiral/keeper,packagist,spiral/keeper,Keeper - Admin panel and UI toolkit,31863,,,search:keap,ok,88,v0.11.0
+pkg:splashfrog/leap_file_manager,packagist,splashfrog/leap_file_manager,Replace a media file in Drupal and keep its URL. Replacements stay private until,78,,,search:keap,ok,18,2.0.0
+pkg:spoolphiz/infusionsoft,packagist,spoolphiz/infusionsoft,A port of Infusionsoft's PHP SDK to composer package for Laravel 4,4924,,,search:infusionsoft,err:no dist,0,
+pkg:stepandalecky/xml-element,packagist,stepandalecky/xml-element,A better XML element that is easy to iterate on and keeps XML structure under co,42148,,,search:keap,ok,2,v0.2.2
+pkg:stepanenko3/nova-logs-tool,packagist,stepanenko3/nova-logs-tool,A Laravel Nova tool to manage and keep track of each one of your logs files.,143752,,,search:keap,ok,11,v3.0.0
+pkg:studioespresso/craft-scout,packagist,studioespresso/craft-scout,Craft Scout provides a simple solution for adding full-text search to your entri,156160,,,search:keap,ok,23,6.0.0
+pkg:studiometa/foehn-base,packagist,studiometa/foehn-base,"The base layer of a Foehn project: the Foehn packages, WP-CLI and the generic pr",80,,,search:keap,ok,1,0.15.4
+pkg:studiometa/foehn-base-dev,packagist,studiometa/foehn-base-dev,"The development layer of a Foehn project: Pest, Mago, the WordPress stubs and th",79,,,search:keap,ok,3,0.15.4
+pkg:studiometa/foehn-scaffold,packagist,studiometa/foehn-scaffold,Composer plugin that keeps the project files that packages ship up to date: mana,96,,,search:keap,ok,30,0.15.4
+pkg:studiomitte/urlguard2,packagist,studiomitte/urlguard2,Stop cache poisoning via addQueryString and just keep those parameters which are,33843,,,search:keap,ok,7,1.3.0
+pkg:sunnysideup/ai-llm-connector,packagist,sunnysideup/ai-llm-connector,"Sets up a unified way to connect to google, anthropic, and the not so nice chatg",64,,,search:keap,ok,8,1.0.0
+pkg:survos/names-bundle,packagist,survos/names-bundle,"Deterministic lookups of common English given names and surnames, from a DuckDB ",32,,,search:keap,ok,9,2.46.5
+pkg:sympress/orm,packagist,sympress/orm,Doctrine-inspired ORM primitives for WordPress projects that keep wpdb as the da,1966,,,search:keap,ok,93,v1.0.2
+pkg:systopia/de.systopia.identitytracker,packagist,systopia/de.systopia.identitytracker,The sole purpose of this extension is to keep a history of contact ID and extern,5415,,,search:keap,ok,26,1.6.0
+pkg:tcgunel/omnipay-ipara,packagist,tcgunel/omnipay-ipara,Omnipay extension for iPara,896,,,search:keap,ok,88,v1.0.8
+pkg:tcgunel/omnipay-iyzico,packagist,tcgunel/omnipay-iyzico,Omnipay extension for Iyzico,1626,,,search:keap,ok,81,v4.3.0
+pkg:tearoom1/kirby-content-watch,packagist,tearoom1/kirby-content-watch,Kirby plugin that allows you to keep track of what has been changed and by whom.,1570,,,search:keap,ok,39,4.1.1
+pkg:tedivm/stash,packagist,tedivm/stash,The place to keep your cache.,5209143,,,search:keap,ok,68,v1.2.2
+pkg:teppokoivula/process-login-history,packagist,teppokoivula/process-login-history,ProcessWire module for keeping track of login attempts.,1830,,,search:keap,ok,5,1.11.3
+pkg:theapiguys/api-helpers,packagist,theapiguys/api-helpers,"Helpers for Harvest, Asana and Infusionsoft APIs, standardizing some common task",49,,,search:infusionsoft,ok,4,v0.1.1
+pkg:theapiguys/infusionsoft-rate-limiter,packagist,theapiguys/infusionsoft-rate-limiter,This package extends Infusionsoft PHP client to handle rate limiting headers and,53,,,dependent:infusionsoft/php-sdk,ok,9,1.0.5
+pkg:theapiguys/infusionsoft-token-storage,packagist,theapiguys/infusionsoft-token-storage,This package extends Infusionsoft PHP client to handle token storage and refresh,4,,,dependent:infusionsoft/php-sdk,err:no dist,0,
+pkg:therealworld/tools-module,packagist,therealworld/tools-module,"Lean toolkit for OXID 7: gives templates direct access to config and request, se",1959,,,search:keap,ok,27,v4.0.16
+pkg:thesis/hot-reload,packagist,thesis/hot-reload,"Restarts a command when files change, keeping its terminal attached.",163,,,search:keap,ok,7,0.4.0
+pkg:thestart/startle,packagist,thestart/startle,A sleek WordPress error and downtime notifier that keeps you in the loop via Sla,4967,,,search:keap,ok,5,v1.0.0
+pkg:thrieu/yii2-grid-view-state,packagist,thrieu/yii2-grid-view-state,"Save filters from GridView to session, keep the filter state between pages.",14440,,,search:keap,ok,4,v1.0
+pkg:tightenco/nova-releases,packagist,tightenco/nova-releases,Keep on top of Nova Releases,44060,,,search:keap,ok,13,v1.0.0
+pkg:tiime/monolog-masker,packagist,tiime/monolog-masker,"A lightweight, zero-dependency Monolog processor to keep sensitive data and secr",15217,,,search:keap,ok,17,1.0.0-beta.3
+pkg:tksystems/laravel-infusion-facade,packagist,tksystems/laravel-infusion-facade,Laravel 5 Facade wrapper for novaksolutions InfusionSoft API,7,,,search:infusionsoft,err:no dist,0,
+pkg:tmonier/sylius-order-hold-plugin,packagist,tmonier/sylius-order-hold-plugin,Shared order-hold kernel for Sylius 2: keeps held orders out of the unpaid-order,5941,,,search:keap,ok,34,v1.0.1
+pkg:toddstoker/keap-sdk,packagist,toddstoker/keap-sdk,Keap SDK for accessing Keap's Rest v1 and v2 API endpoints,1611,,,search:keap,err:no dist,0,
+pkg:treblle/api-responses,packagist,treblle/api-responses,A package to help you keep your API Responses standardized.,431,,,search:keap,err:HTTP Error 404: Not Found,0,
+pkg:trendwerk/multisite-labels,packagist,trendwerk/multisite-labels,Assign labels to WP Multisite websites. Useful for keeping them apart in multili,4214,,,search:keap,ok,1,1.0.2
+pkg:upwebdesign/infusionsoft-socialite,packagist,upwebdesign/infusionsoft-socialite,Infusionsoft OAuth2 Provider for Laravel Socialite,4,,,search:infusionsoft,ok,4,v1.0.1
+pkg:upwebdesign/laravel-infusionsoft,packagist,upwebdesign/laravel-infusionsoft,This package provides port of the Infusionsoft SDK utilizing Laravel fascades.,52228,,,dependent:infusionsoft/php-sdk,ok,10,v4.2.0
+pkg:vdhicts/keepachangelog-parser,packagist,vdhicts/keepachangelog-parser,Parser for the Keep A Changelog standard,14051,,,search:keap,ok,7,v2.4.0
+pkg:venturecraft/revisionable,packagist,venturecraft/revisionable,"Keep a revision history for your models without thinking, created as a package f",8046840,,,search:keap,ok,11,1.43.0
+pkg:venveo/oauth-infusionsoft,packagist,venveo/oauth-infusionsoft,Infusionsoft provider for Venveo OAuth Client,347,,,search:infusionsoft,ok,2,1.0.1
+pkg:viget/viget-post-type-taxonomy-sync,packagist,viget/viget-post-type-taxonomy-sync,"Keeps selected post types and taxonomies in sync, storing related IDs in post an",1525,,,search:keap,ok,14,v2.2.0
+pkg:vnn/keyper,packagist,vnn/keyper,Do things based on the presence of a key,83528,,,search:keap,ok,3,1.3.1
+pkg:voidgraphics/laravel-pageview-counter,packagist,voidgraphics/laravel-pageview-counter,A stupid simple analytics tool to keep track of page views,149,,,search:keap,ok,4,v0.2.0
+pkg:voku/agent-loop,packagist,voku/agent-loop,Keep coding-agent work moving: a local PHP 8.3+ CLI that holds each task to an a,29509,,,search:keap,ok,427,0.21.66
+pkg:volkmann-design-code/kirby-upload-images,packagist,volkmann-design-code/kirby-upload-images,"Uploaded images made web-ready: HEIC converted, big photos shrunk without runnin",1172,,,search:keap,ok,4,0.1.2
+pkg:vuthaihoc/laravel-db-portable,packagist,vuthaihoc/laravel-db-portable,"Portable Laravel query builder and schema helpers for PostgreSQL/CockroachDB, My",522,,,search:keap,ok,66,v0.7.6
+pkg:waffle-commons/contracts,packagist,waffle-commons/contracts,The central contract package for Waffle Commons. Every other waffle-commons/* co,10234,,,search:keap,ok,229,0.1.0-beta7
+pkg:weakbit/fallback-cache,packagist,weakbit/fallback-cache,Keeps TYPO3 sites responsive by switching cache operations to configured fallbac,562,,,search:keap,ok,15,2.1.0
+pkg:webbuilders-group/silverstripe-login-files,packagist,webbuilders-group/silverstripe-login-files,Changes how assets in Silverstripe that require a logged in user are handled by ,803,,,search:keap,ok,2,1.3.0
+pkg:webparking/laravel-queue-garbage-collection,packagist,webparking/laravel-queue-garbage-collection,Collect PHP reference cycles after every queue job to keep long-running workers ,2932,,,search:keap,ok,2,v1.0.0
+pkg:webx-ui/module-auth,packagist,webx-ui/module-auth,"Administrators, roles and sign-in for a WebX UI admin panel — kept separate from",2832,,,search:keap,ok,218,v0.103.0
+pkg:webx-ui/module-banners,packagist,webx-ui/module-banners,"Banners for the WebX UI admin panel: a picture (and one for phones), a video (an",268,,,search:keap,ok,94,v0.103.0
+pkg:webx-ui/templates,packagist,webx-ui/templates,"Safe Mustache for templates kept in a database: rendering, checks, escaping by f",137,,,search:keap,ok,19,v0.103.0
+pkg:wexample/symfony-preference,packagist,wexample/symfony-preference,"Preferences kept per owner — a user, or everybody — in a cookie, the session or ",1351,,,search:keap,ok,18,3.0.1
+pkg:wickedreports/old-php-isdk,packagist,wickedreports/old-php-isdk,The unofficial Infusionsoft API PHP SDK,15338,,,search:infusionsoft,ok,51,1.9.3
+pkg:wildsurfer/infusionsoft-sync,packagist,wildsurfer/infusionsoft-sync,,25,,,search:infusionsoft,ok,9,v0.2.1
+pkg:wildsurfer/silex-provider-infusionsoft-isdk,packagist,wildsurfer/silex-provider-infusionsoft-isdk,,2665,,,search:infusionsoft,ok,3,0.1.2
+pkg:wildsurfer/silex-provider-infusionsoft-sync,packagist,wildsurfer/silex-provider-infusionsoft-sync,,18,,,search:infusionsoft,ok,3,v0.1.2
+pkg:wnx/changelog-updater,packagist,wnx/changelog-updater,"PHP CLI to update a CHANGELOG following the ""Keep a Changelog"" format with the l",879,,,search:keap,ok,41,v1.13.1
+pkg:wnx/laravel-sends,packagist,wnx/laravel-sends,Keep track of outgoing emails in your Laravel application.,796658,,,search:keap,ok,11,v2.9.0
+pkg:woodynadobhar/infusionsoft,packagist,woodynadobhar/infusionsoft,A port of Infusionsoft's PHP SDK to composer package for Laravel 4,90,,,search:infusionsoft,ok,41,v1.0
+pkg:worksome/envy,packagist,worksome/envy,Automatically keep your .env files in sync.,2209409,,,search:keap,ok,40,v1.5.0
+pkg:xclydes/x-keepass-php,packagist,xclydes/x-keepass-php,A library for reading KeePass 2.x databases,3235,,,search:keap,ok,34,1.0.0
+pkg:xddesigners/silverstripe-grouped-cms-menu,packagist,xddesigners/silverstripe-grouped-cms-menu,"Collapsible, grouped CMS menu for Silverstripe CMS 6 with configurable Font Awes",109,,,search:keap,ok,2,1.0.0
+pkg:xima/xima-typo3-dashboard-news,packagist,xima/xima-typo3-dashboard-news,Display important messages and announcements in the TYPO3 dashboard to keep edit,8399,,,search:keap,ok,15,2.1.1
+pkg:xp-forge/keepass,packagist,xp-forge/keepass,KeePass databases,11547,,,search:keap,ok,26,v2.1.0
+pkg:yaarpool/nativephp-install-referrer,packagist,yaarpool/nativephp-install-referrer,"Where an Android install came from, for NativePHP Mobile: the Google Play Instal",44,,,search:keap,ok,4,v0.1.0
+pkg:yabhq/laravel-mint,packagist,yabhq/laravel-mint,"A collection of traits, macros and other helpers to keep your Laravel app feelin",37872,,,search:keap,ok,32,v1.4
+pkg:yiier/yii2-return-url,packagist,yiier/yii2-return-url,Keeps current URL in session for login actions so we can return to it if needed.,9302,,,search:keap,ok,1,v1.1.0
+pkg:zenstruck/redirect-bundle,packagist,zenstruck/redirect-bundle,Store redirects for your site and keeps statistics on redirects and 404 errors,73241,,,search:keap,ok,17,v3.11.0
+pkg:zernio-dev/zernio-php,packagist,zernio-dev/zernio-php,"Marketing infrastructure for agents: posting, DMs and comments inbox, ads, analy",13194,,,search:keap,ok,14582,0.1.466
+pkg:zerosdev/nik-reader,packagist,zerosdev/nik-reader,Identity data reader based on NIK (Nomor Induk Kependudukan),1536,,,search:keap,ok,8,v1.0.0
+wp:40nuggets,wordpress.org,40nuggets,Conversion Optimization by 40Nuggets,10,2017-03-27,https://downloads.wordpress.org/plugin/40nuggets.0.6.8.zip,infusionsoft,ok,11,
+wp:advanced-form-integration,wordpress.org,advanced-form-integration,Advanced Form Integration — Connect Forms to 300+ Apps,9000,2026-12-18,https://downloads.wordpress.org/plugin/advanced-form-integration.2.13.3.zip,keap,ok,1165,
+wp:affiliates-manager,wordpress.org,affiliates-manager,Affiliates Manager,7000,2026-11-03,https://downloads.wordpress.org/plugin/affiliates-manager.2.9.57.zip,infusionsoft,ok,167,
+wp:apm-child,wordpress.org,apm-child,APM Child,40,2026-10-08,https://downloads.wordpress.org/plugin/apm-child.zip,infusionsoft,ok,57,
+wp:apricot-rocket-crm,wordpress.org,apricot-rocket-crm,Apricotrocket CRM Plugin,10,2016-12-19,https://downloads.wordpress.org/plugin/apricot-rocket-crm.2.0.zip,infusionsoft,ok,1,
+wp:attributer-utm-lead-source-tracking,wordpress.org,attributer-utm-lead-source-tracking,"Attributer: UTM &amp; Lead Source Tracking for WPForms, Gravity Forms, Contact F",20,2026-06-24,https://downloads.wordpress.org/plugin/attributer-utm-lead-source-tracking.1.4.1.zip,keap,ok,24,
+wp:auto-fill-form-fields,wordpress.org,auto-fill-form-fields,Auto Fill Form Fields,70,2017-05-09,https://downloads.wordpress.org/plugin/auto-fill-form-fields.zip,infusionsoft,ok,2,
+wp:auto-fill-infusionsoft-forms,wordpress.org,auto-fill-infusionsoft-forms,Auto-Fill Infusionsoft Forms,30,2024-07-03,https://downloads.wordpress.org/plugin/auto-fill-infusionsoft-forms.zip,infusionsoft,ok,2,
+wp:availo,wordpress.org,availo,Availo,0,2026-08-29,https://downloads.wordpress.org/plugin/availo.1.2.0.zip,keap,ok,43,
+wp:cf7-infusionsoft,wordpress.org,cf7-infusionsoft,"Integration for Keap/infusionsoft and Contact Form 7, WPForms, Elementor, Formid",200,2026-12-15,https://downloads.wordpress.org/plugin/cf7-infusionsoft.1.2.4.zip,infusionsoft,ok,23,
+wp:chatmetrics,wordpress.org,chatmetrics,Chat Metrics &#8211; Managed live chat plugin for wordpress,10,2019-06-25,https://downloads.wordpress.org/plugin/chatmetrics.zip,infusionsoft,ok,2,
+wp:collectchat,wordpress.org,collectchat,Chatbot and Lead Generation by Collectchat ⚡️,5000,2026-12-07,https://downloads.wordpress.org/plugin/collectchat.2.6.0.zip,infusionsoft,ok,6,
+wp:contact-form-7-infusionsoft-add-on,wordpress.org,contact-form-7-infusionsoft-add-on,Contact Form 7 &#8211; InfusionSoft Add-on,200,2015-09-02,https://downloads.wordpress.org/plugin/contact-form-7-infusionsoft-add-on.zip,infusionsoft,ok,39,
+wp:converly,wordpress.org,converly,"Converly: Conversion Tracking for Gravity Forms, WPForms, Contact Form 7 &amp; M",0,2026-06-16,https://downloads.wordpress.org/plugin/converly.1.0.0.zip,keap,ok,29,
+wp:convertux-connector,wordpress.org,convertux-connector,Convertux Connector,10,2021-07-08,https://downloads.wordpress.org/plugin/convertux-connector.1.0.1.zip,infusionsoft,ok,9,
+wp:crm-perks-forms,wordpress.org,crm-perks-forms,CRM Perks Forms &#8211; WordPress Form Builder,1000,2026-11-11,https://downloads.wordpress.org/plugin/crm-perks-forms.1.1.9.zip,infusionsoft,ok,31,
+wp:cts-infusionsoft-form-shortcode,wordpress.org,cts-infusionsoft-form-shortcode,CTS InfusionSoft Form Shortcode,10,2013-12-12,https://downloads.wordpress.org/plugin/cts-infusionsoft-form-shortcode.1.1.zip,infusionsoft,ok,1,
+wp:dash-dolphin,wordpress.org,dash-dolphin,Dash Dolphin SMS Alerts for Forms,0,2026-06-22,https://downloads.wordpress.org/plugin/dash-dolphin.1.0.3.zip,keap,ok,34,
+wp:easylink-automations,wordpress.org,easylink-automations,"Send Data from any wp form to Google Sheets, Mailchimp, Notion, Slack &amp; More",10,2026-09-22,https://downloads.wordpress.org/plugin/easylink-automations.1.2.2.zip,keap,ok,267,
+wp:engagebay-forms,wordpress.org,engagebay-forms,EngageBay Forms &#8211; Simple and Powerful Forms to Capture and Nurture Leads,100,2026-06-18,https://downloads.wordpress.org/plugin/engagebay-forms.3.3.zip,infusionsoft,ok,16,
+wp:engagebay-landing-page-builder,wordpress.org,engagebay-landing-page-builder,EngageBay Landing Pages &#8211; Responsive landing pages for lead generation and,60,2025-07-10,https://downloads.wordpress.org/plugin/engagebay-landing-page-builder.2.1.zip,infusionsoft,ok,14,
+wp:exit-intent-popups-by-optimonk,wordpress.org,exit-intent-popups-by-optimonk,AI Popup Builder &amp; Popup Maker by OptiMonk,3000,2026-10-08,https://downloads.wordpress.org/plugin/exit-intent-popups-by-optimonk.2.1.7.zip,infusionsoft,ok,11,
+wp:export-comment-author-emails,wordpress.org,export-comment-author-emails,Export Comment Author Emails &#8211; Build email list,10,2019-02-15,https://downloads.wordpress.org/plugin/export-comment-author-emails.1.0.0.zip,infusionsoft,ok,1,
+wp:featured-images-for-rss-feeds,wordpress.org,featured-images-for-rss-feeds,Featured Images in RSS for Mailchimp &amp; More,20000,2026-11-09,https://downloads.wordpress.org/plugin/featured-images-for-rss-feeds.1.7.5.zip,infusionsoft,ok,152,
+wp:formidable,wordpress.org,formidable,"Formidable Forms – Contact Form, Survey, Quiz, Payment, Calculator Form &amp; Cu",300000,2026-12-10,https://downloads.wordpress.org/plugin/formidable.7.2.zip,infusionsoft,ok,632,
+wp:formilla-chat-and-marketing,wordpress.org,formilla-chat-and-marketing,"Customer Support Software, Live Chat, &amp; Marketing Automation",20,2026-12-02,https://downloads.wordpress.org/plugin/formilla-chat-and-marketing.1.3.zip,infusionsoft,ok,1,
+wp:formilla-live-chat,wordpress.org,formilla-live-chat,Live Chat by Formilla &#8211; Real-time Chat &amp; Chatbots Plugin,2000,2026-12-02,https://downloads.wordpress.org/plugin/formilla-live-chat.1.4.zip,infusionsoft,ok,1,
+wp:formlift,wordpress.org,formlift,FormLift for Keap (Legacy) Web Forms,300,2026-05-20,https://downloads.wordpress.org/plugin/formlift.7.6.zip,infusionsoft,ok,53,
+wp:fusedesk,wordpress.org,fusedesk,FuseDesk,40,2026-03-26,https://downloads.wordpress.org/plugin/fusedesk.6.8.1.zip,infusionsoft,ok,12,
+wp:fusewp,wordpress.org,fusewp,FuseWP &#8211; WordPress User Sync to Email List &amp; Marketing Automation (Mai,2000,2026-11-30,https://downloads.wordpress.org/plugin/fusewp.1.1.27.2.zip,infusionsoft,ok,297,
+wp:getsitecontrol,wordpress.org,getsitecontrol,"Getsitecontrol — Email Marketing Plugin | Popup Maker, Automations &amp; Newslet",1000,2025-12-19,https://downloads.wordpress.org/plugin/getsitecontrol.zip,keap,ok,8,
+wp:gf-infusionsoft,wordpress.org,gf-infusionsoft,WP Gravity Forms Keap/Infusionsoft,300,2026-12-16,https://downloads.wordpress.org/plugin/gf-infusionsoft.1.2.9.zip,infusionsoft,ok,22,
+wp:gg-infucaptcha-recaptcha-for-infusionsoft,wordpress.org,gg-infucaptcha-recaptcha-for-infusionsoft,GG Infucaptcha reCaptcha for Infusionsoft,40,2017-01-09,https://downloads.wordpress.org/plugin/gg-infucaptcha-recaptcha-for-infusionsoft.zip,infusionsoft,ok,3,
+wp:grooveally,wordpress.org,grooveally,GrooveAlly for Infusionsoft,0,2016-09-20,https://downloads.wordpress.org/plugin/grooveally.1.0.0.zip,infusionsoft,ok,11,
+wp:groundhogg,wordpress.org,groundhogg,"Groundhogg — AI CRM, Newsletters, and Marketing Automation",1000,2026-12-17,https://downloads.wordpress.org/plugin/groundhogg.4.14.3.zip,keap,ok,877,
+wp:icegram,wordpress.org,icegram,"Icegram Engage – Popups, Welcome Bars, Optins, Slide-Ins &amp; Lead Generation f",10000,2026-12-17,https://downloads.wordpress.org/plugin/icegram.3.1.53.zip,infusionsoft,ok,66,
+wp:infusionsoft-affiliates,wordpress.org,infusionsoft-affiliates,Infusionsoft Affiliates,10,2014-07-07,https://downloads.wordpress.org/plugin/infusionsoft-affiliates.2.4.zip,infusionsoft,ok,4,
+wp:infusionsoft-exit-optin,wordpress.org,infusionsoft-exit-optin,Infusionsoft Exit Optin,10,2014-12-18,https://downloads.wordpress.org/plugin/infusionsoft-exit-optin.1.0.4.zip,infusionsoft,ok,3,
+wp:infusionsoft-official-opt-in-forms,wordpress.org,infusionsoft-official-opt-in-forms,Keap Official Opt-in Forms,1000,2025-03-31,https://downloads.wordpress.org/plugin/infusionsoft-official-opt-in-forms.zip,infusionsoft,ok,103,
+wp:infusionsoft-one-click-upsell,wordpress.org,infusionsoft-one-click-upsell,Infusionsoft One-click Upsell,10,2014-12-18,https://downloads.wordpress.org/plugin/infusionsoft-one-click-upsell.2.2.4.zip,infusionsoft,ok,3,
+wp:infusionsoft-sdk,wordpress.org,infusionsoft-sdk,Infusionsoft SDK,100,2019-06-07,https://downloads.wordpress.org/plugin/infusionsoft-sdk.1.0.13.zip,infusionsoft,ok,185,
+wp:infusionsoft-web-form-javascript,wordpress.org,infusionsoft-web-form-javascript,Infusionsoft Web Form JavaScript,40,2014-12-18,https://downloads.wordpress.org/plugin/infusionsoft-web-form-javascript.1.1.1.zip,infusionsoft,ok,1,
+wp:infusionsoft-web-form-widget,wordpress.org,infusionsoft-web-form-widget,Infusionsoft Web Form Widget,10,2010-03-31,https://downloads.wordpress.org/plugin/infusionsoft-web-form-widget.1.0.2.zip,infusionsoft,ok,7,
+wp:ipg-intelligent-page-generator,wordpress.org,ipg-intelligent-page-generator,IPG — Intelligent Page Generator,0,2026-11-28,https://downloads.wordpress.org/plugin/ipg-intelligent-page-generator.2.6.6.zip,keap,ok,2,
+wp:jine-optins-popups-bars,wordpress.org,jine-optins-popups-bars,Jine Optins Popups &amp; Bars,0,2017-07-13,https://downloads.wordpress.org/plugin/jine-optins-popups-bars.zip,infusionsoft,ok,66,
+wp:mailmunch,wordpress.org,mailmunch,MailMunch &#8211; Grow your Email List,5000,2026-12-08,https://downloads.wordpress.org/plugin/mailmunch.3.4.4.zip,infusionsoft,ok,27,
+wp:mailoptin,wordpress.org,mailoptin,"MailOptin &#8211; Popup, Optin Forms &amp; Email Newsletters for Mailchimp, HubS",10000,2026-11-14,https://downloads.wordpress.org/plugin/mailoptin.1.2.78.8.zip,infusionsoft,ok,887,
+wp:miniorange-login-with-eve-online-google-facebook,wordpress.org,miniorange-login-with-eve-online-google-facebook,OAuth Single Sign On &#8211; SSO (OAuth Client),6000,2026-12-14,https://downloads.wordpress.org/plugin/miniorange-login-with-eve-online-google-facebook.7.1.6.zip,infusionsoft,ok,71,
+wp:myvitalassistant,wordpress.org,myvitalassistant,MyVitalAssistant,0,2026-12-16,https://downloads.wordpress.org/plugin/myvitalassistant.1.6.64.zip,keap,ok,16,
+wp:newsletter-optin-box,wordpress.org,newsletter-optin-box,"Noptin – Newsletter, New Post Notifications &amp; Email Automation",10000,2026-12-04,https://downloads.wordpress.org/plugin/newsletter-optin-box.4.5.1.zip,infusionsoft,ok,307,
+wp:oauth-proxy-service,wordpress.org,oauth-proxy-service,Infusionsoft Proxy Service,10,2020-08-07,https://downloads.wordpress.org/plugin/oauth-proxy-service.zip,infusionsoft,ok,3,
+wp:optinmonster,wordpress.org,optinmonster,Popup Builder &amp; Popup Maker for WordPress – OptinMonster Email Marketing and,1000000,2026-11-20,https://downloads.wordpress.org/plugin/optinmonster.2.18.0.zip,infusionsoft,ok,142,
+wp:popup-maker,wordpress.org,popup-maker,"Popup Maker &#8211; Boost Sales, Conversions, Optins, Subscribers with the Ultim",600000,2026-09-11,https://downloads.wordpress.org/plugin/popup-maker.1.25.0.zip,infusionsoft,ok,396,
+wp:popupally,wordpress.org,popupally,PopupAlly,2000,2026-05-28,https://downloads.wordpress.org/plugin/popupally.2.1.7.zip,infusionsoft,ok,43,
+wp:post-to-infusionsoft,wordpress.org,post-to-infusionsoft,Post to infusionsoft,10,2020-01-13,https://downloads.wordpress.org/plugin/post-to-infusionsoft.zip,infusionsoft,ok,17,
+wp:proprofs-picreel,wordpress.org,proprofs-picreel,ProProfs Picreel &#8211; Popup Builder for Lead Capture &amp; Conversion,0,2025-12-03,https://downloads.wordpress.org/plugin/proprofs-picreel.zip,keap,ok,5,
+wp:quillforms,wordpress.org,quillforms,"Quill Forms | Conversational Multi Step Forms, Surveys &amp; quizzes",3000,2026-12-14,https://downloads.wordpress.org/plugin/quillforms.5.7.8.zip,keap,ok,351,
+wp:rss-with-images,wordpress.org,rss-with-images,RSS with Images,300,2020-07-24,https://downloads.wordpress.org/plugin/rss-with-images.1.4.0.zip,infusionsoft,ok,3,
+wp:segmetrics,wordpress.org,segmetrics,SegMetrics Marketing Analytics,100,2025-03-14,https://downloads.wordpress.org/plugin/segmetrics.1.1.4.zip,infusionsoft,ok,17,
+wp:sumome,wordpress.org,sumome,Website Pop-up Builder by BDOW! (formerly Sumo): Pop-ups + forms for email opt-i,10000,2026-10-19,https://downloads.wordpress.org/plugin/sumome.1.45.zip,infusionsoft,ok,11,
+wp:surbma-infusionsoft-shortcode,wordpress.org,surbma-infusionsoft-shortcode,Surbma | Infusionsoft Shortcode,10,2026-06-22,https://downloads.wordpress.org/plugin/surbma-infusionsoft-shortcode.2.0.2.zip,infusionsoft,ok,1,
+wp:sureforms,wordpress.org,sureforms,"SureForms &#8211; Contact Form Builder, AI Forms, Payment Form, Survey &amp; Qui",500000,2026-12-16,https://downloads.wordpress.org/plugin/sureforms.2.14.6.zip,keap,ok,371,
+wp:systasis-gf-infusionsoft-feed,wordpress.org,systasis-gf-infusionsoft-feed,Gravity Forms Keap Feed,100,2026-08-03,https://downloads.wordpress.org/plugin/systasis-gf-infusionsoft-feed.3.1.zip,infusionsoft,ok,13,
+wp:take-the-lead,wordpress.org,take-the-lead,Take the Lead,20,2026-05-21,https://downloads.wordpress.org/plugin/take-the-lead.zip,infusionsoft,ok,7,
+wp:thrive-automator,wordpress.org,thrive-automator,Thrive Automator,10000,2026-10-22,https://downloads.wordpress.org/plugin/thrive-automator.11.2.zip,infusionsoft,ok,189,
+wp:ticket-tailor,wordpress.org,ticket-tailor,Ticket Tailor — Event Ticketing &amp; Registration,4000,2026-10-20,https://downloads.wordpress.org/plugin/ticket-tailor.1.14.zip,infusionsoft,ok,1,
+wp:toky-click-to-call,wordpress.org,toky-click-to-call,Toky Click To Call,10,2018-12-27,https://downloads.wordpress.org/plugin/toky-click-to-call.zip,infusionsoft,ok,1,
+wp:tracktoact,wordpress.org,tracktoact,TrackToAct,0,2013-06-26,https://downloads.wordpress.org/plugin/tracktoact.zip,infusionsoft,ok,1,
+wp:uncanny-automator,wordpress.org,uncanny-automator,"Uncanny Automator – MCP Server + Automation &#8211; Connect Claude, ChatGPT &amp",40000,2026-12-17,https://downloads.wordpress.org/plugin/uncanny-automator.8.3.0.zip,keap,ok,5149,
+wp:url-params,wordpress.org,url-params,URL Params,7000,2026-06-29,https://downloads.wordpress.org/plugin/url-params.2.5.zip,infusionsoft,ok,2,
+wp:webform-integration,wordpress.org,webform-integration,Web Form Integration,10,2017-02-26,https://downloads.wordpress.org/plugin/webform-integration.1.zip,infusionsoft,ok,4,
+wp:webinar-ignition,wordpress.org,webinar-ignition,"WebinarIgnition – AI &amp; MCP Webinar Builder on Your WordPress: Live, Automate",50,2026-12-12,https://downloads.wordpress.org/plugin/webinar-ignition.4.30.2.zip,infusionsoft,ok,716,
+wp:wordpress-popup,wordpress.org,wordpress-popup,"Hustle &#8211; Email Marketing, Lead Generation, Optins, Popups",80000,2026-12-09,https://downloads.wordpress.org/plugin/wordpress-popup.7.8.14.7.zip,infusionsoft,ok,694,
+wp:wp-fusion-lite,wordpress.org,wp-fusion-lite,WP Fusion Lite &#8211; Marketing Automation and CRM Integration for WordPress,4000,2026-11-20,https://downloads.wordpress.org/plugin/wp-fusion-lite.3.48.3.zip,infusionsoft,ok,264,
+wp:wp-infusionsoft,wordpress.org,wp-infusionsoft,WP InfusionSoft,10,2010-07-23,https://downloads.wordpress.org/plugin/wp-infusionsoft.1.0.0.zip,infusionsoft,ok,2,
+wp:wp-infusionsoft-woocommerce,wordpress.org,wp-infusionsoft-woocommerce,WP Keap/Infusionsoft WooCommerce Plugin,30,2026-12-15,https://downloads.wordpress.org/plugin/wp-infusionsoft-woocommerce.1.2.1.zip,infusionsoft,ok,21,
+wp:wp-marketing-automations,wordpress.org,wp-marketing-automations,FunnelKit Automations &#8211; Email Marketing Automation and CRM for WordPress &,20000,2026-12-16,https://downloads.wordpress.org/plugin/wp-marketing-automations.3.10.0.1.zip,infusionsoft,ok,995,
+wp:wp-popups-lite,wordpress.org,wp-popups-lite,WP Popups &#8211; WordPress Popup builder,30000,2026-10-26,https://downloads.wordpress.org/plugin/wp-popups-lite.2.2.0.9.zip,infusionsoft,ok,92,
+wp:wp-simple-chat,wordpress.org,wp-simple-chat,Live Chat for WordPress &#8211; WP Simple Chat — by Groundhogg,10,2024-04-10,https://downloads.wordpress.org/plugin/wp-simple-chat.1.1.9.zip,infusionsoft,ok,79,
+wp:wpforms-lite,wordpress.org,wpforms-lite,"WPForms &#8211; AI Form Builder for WordPress &#8211; Contact Forms, Payment For",5000000,2026-12-17,https://downloads.wordpress.org/plugin/wpforms-lite.2.0.6.zip,infusionsoft,ok,4230,
+wp:xl-popup,wordpress.org,xl-popup,XL PopUp,0,2018-03-10,https://downloads.wordpress.org/plugin/xl-popup.zip,infusionsoft,ok,7,
+wp:yeloni-free-exit-popup,wordpress.org,yeloni-free-exit-popup,Yeloni Exit Popup | (Free) GDPR Compliance,600,2025-01-17,https://downloads.wordpress.org/plugin/yeloni-free-exit-popup.zip,infusionsoft,ok,11,

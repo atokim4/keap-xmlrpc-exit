@@ -1,0 +1,1025 @@
+[
+    {
+        "operationId": "getAffiliateCommissions",
+        "path": "/rest/v2/affiliates/{affiliate_id}:commissions",
+        "items_key": "affiliate_commissions",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "invoice_id",
+            "time_earned",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "getReferralsByAffiliateId",
+        "path": "/rest/v2/affiliates/{affiliate_id}/referrals",
+        "items_key": "referrals",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "id",
+            "referral_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listAffiliate",
+        "path": "/rest/v2/affiliates",
+        "items_key": "affiliates",
+        "strategy": "id_keyset",
+        "keyset_field": "id",
+        "order_by": [
+            "id",
+            "date_created",
+            "name",
+            "status",
+            "code",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listAffiliateCommissionPrograms",
+        "path": "/rest/v2/affiliates/commissionPrograms",
+        "items_key": "commission_programs",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "name",
+            "date_created",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listAffiliateLinks",
+        "path": "/rest/v2/affiliates/redirects",
+        "items_key": "affiliate_links",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "name",
+            "date_created",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listAffiliatePayments",
+        "path": "/rest/v2/affiliates/{affiliate_id}/payments",
+        "items_key": "affiliate_payments",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "create_time",
+            "pay_date",
+            "pay_amount",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listAllAutomationIds",
+        "path": "/rest/v2/automations/ids",
+        "items_key": "automation_ids",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "name",
+            "category",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 25
+    },
+    {
+        "operationId": "listAllNotes",
+        "path": "/rest/v2/notes",
+        "items_key": "notes",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "id",
+            "create_time",
+            "update_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listAppointments",
+        "path": "/rest/v2/taskAppointments",
+        "items_key": "taskAppointments",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "start_time",
+            "end_time",
+            "create_time",
+            "update_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "start_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listAssignedProducts",
+        "path": "/rest/v2/productCategories/assignedProducts",
+        "items_key": "assigned_product_categories",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "product_category_id",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listAutomations",
+        "path": "/rest/v2/automations",
+        "items_key": "automations",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "name",
+            "category",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 25
+    },
+    {
+        "operationId": "listCampaigns",
+        "path": "/rest/v2/campaigns",
+        "items_key": "campaigns",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "name",
+            "publisheddate",
+            "id",
+            "datecreated",
+            "lastupdated",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listCategoryDiscounts",
+        "path": "/rest/v2/discounts/productCategories",
+        "items_key": "discounts",
+        "strategy": "id_keyset",
+        "keyset_field": "id",
+        "order_by": [
+            "id",
+            "name",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listCompanies",
+        "path": "/rest/v2/companies",
+        "items_key": "companies",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "id",
+            "create_time",
+            "name",
+            "email",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listCompaniesForTagId",
+        "path": "/rest/v2/tags/{tag_id}/companies",
+        "items_key": "tagged_companies",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "company_name",
+            "email",
+            "applied_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_applied_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listContactLinkTypes",
+        "path": "/rest/v2/contacts/links/types",
+        "items_key": "contact_link_types",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "name",
+            "max_links",
+            "create_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listContacts",
+        "path": "/rest/v2/contacts",
+        "items_key": "contacts",
+        "strategy": "id_keyset",
+        "keyset_field": "contact_id",
+        "order_by": [
+            "id",
+            "create_time",
+            "email",
+            "update_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "start_update_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listContactsAcrossTags",
+        "path": "/rest/v2/tags/-/contacts",
+        "items_key": "contacts",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "applied_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_applied_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listContactsWithTagId",
+        "path": "/rest/v2/tags/{tag_id}/contacts",
+        "items_key": "contacts",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "given_name",
+            "family_name",
+            "email",
+            "applied_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_applied_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listEmailAddressStatuses",
+        "path": "/rest/v2/emailAddresses",
+        "items_key": "email_addresses",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "email",
+            "status",
+            "create_time",
+            "last_click_time",
+            "last_open_time",
+            "last_sent_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listEmailTemplates",
+        "path": "/rest/v2/emails/templates",
+        "items_key": "email_templates",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "id",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listEmails",
+        "path": "/rest/v2/emails",
+        "items_key": "emails",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "created_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listExpensesIncurredFromLeadSourceRecurringExpense",
+        "path": "/rest/v2/leadSources/{lead_source_id}/recurringExpenses/{lead_source_recurring_expense_id}/expenses",
+        "items_key": "lead_source_expenses",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "title",
+            "amount",
+            "incurred_time",
+            "create_time",
+            "update_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listFiles",
+        "path": "/rest/v2/files",
+        "items_key": "files",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "file_name",
+            "updated_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listFreeTrialDiscounts",
+        "path": "/rest/v2/discounts/freeTrials",
+        "items_key": "discounts",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "free_trial_days",
+            "hide_price",
+            "id",
+            "name",
+            "subscription_plan_id",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listLeadSourceCategories",
+        "path": "/rest/v2/leadSourceCategories",
+        "items_key": "lead_source_categories",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "name",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listLeadSourceExpenses",
+        "path": "/rest/v2/leadSources/{lead_source_id}/expenses",
+        "items_key": "lead_source_expenses",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "title",
+            "amount",
+            "incurred_time",
+            "create_time",
+            "update_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listLeadSourceRecurringExpenses",
+        "path": "/rest/v2/leadSources/{lead_source_id}/recurringExpenses",
+        "items_key": "lead_source_recurring_expenses",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "title",
+            "amount",
+            "start_time",
+            "end_time",
+            "next_expense_time",
+            "create_time",
+            "update_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "start_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listLeadSources",
+        "path": "/rest/v2/leadSources",
+        "items_key": "lead_sources",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "name",
+            "status",
+            "vendor",
+            "medium",
+            "start_time",
+            "end_time",
+            "create_time",
+            "update_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "start_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listMerchants",
+        "path": "/rest/v2/merchants",
+        "items_key": "merchant_accounts",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "id",
+            "name",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listNoteTemplates",
+        "path": "/rest/v2/notes/templates",
+        "items_key": "note_templates",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listNotes",
+        "path": "/rest/v2/contacts/{contact_id}/notes",
+        "items_key": "notes",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "id",
+            "create_time",
+            "update_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listOpportunities",
+        "path": "/rest/v2/opportunities",
+        "items_key": "opportunities",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "next_action_time",
+            "contact_name",
+            "opportunity_title",
+            "created_time",
+            "update_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listOpportunityStageMoves",
+        "path": "/rest/v2/opportunities/stageMoves",
+        "items_key": "stage_moves",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listOpportunityStages",
+        "path": "/rest/v2/opportunities/stages",
+        "items_key": "stages",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "stage_order",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listOrderPayments",
+        "path": "/rest/v2/orders/{order_id}/payments",
+        "items_key": "invoice_order_payments",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "invoice_id",
+            "payment_id",
+            "amount",
+            "pay_time",
+            "pay_status",
+            "skip_commission",
+            "last_updated_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listOrderTotalDiscounts",
+        "path": "/rest/v2/discounts/orderTotals",
+        "items_key": "discounts",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "apply_to_commissions",
+            "discount_strategy",
+            "discount_type",
+            "discount_value",
+            "id",
+            "name",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listOrders",
+        "path": "/rest/v2/orders",
+        "items_key": "orders",
+        "strategy": "id_keyset",
+        "keyset_field": "id",
+        "order_by": [
+            "id",
+            "order_time",
+            "modification_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "created_since_time",
+            "modified_since_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listPaginatedUsers",
+        "path": "/rest/v2/users",
+        "items_key": "users",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "create_time",
+            "email",
+            "name",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 100
+    },
+    {
+        "operationId": "listPaymentMethods",
+        "path": "/rest/v2/paymentMethods",
+        "items_key": "payment_methods",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "payment_method_id",
+            "created_time",
+            "contact_id",
+            "merchant_account_id",
+            "desc",
+            "asc"
+        ],
+        "time_filters": [
+            "since_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listPaymentMethods_1",
+        "path": "/rest/v2/contacts/{contact_id}/paymentMethods",
+        "items_key": "records",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "created_time",
+            "desc",
+            "asc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listPayments",
+        "path": "/rest/v2/sales/payments",
+        "items_key": "payments",
+        "strategy": "id_keyset",
+        "keyset_field": "id",
+        "order_by": [
+            "id",
+            "amount",
+            "payment_time",
+            "contact_id",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listProductCategories",
+        "path": "/rest/v2/productCategories",
+        "items_key": "product_categories",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "id",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listProductDiscounts",
+        "path": "/rest/v2/discounts/products",
+        "items_key": "discounts",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "apply_to_commissions",
+            "discount_type",
+            "discount_value",
+            "id",
+            "name",
+            "product_id",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listProductInterestBundles",
+        "path": "/rest/v2/productInterestBundles",
+        "items_key": "product_interest_bundles",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "name",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listProducts",
+        "path": "/rest/v2/products",
+        "items_key": "products",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "name",
+            "sku",
+            "last_updated_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listReferrals",
+        "path": "/rest/v2/referrals",
+        "items_key": "referrals",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "id",
+            "referral_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listReports",
+        "path": "/rest/v2/reporting/reports",
+        "items_key": "reports",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "name",
+            "created_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_created_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listShippingDiscounts",
+        "path": "/rest/v2/discounts/shipping",
+        "items_key": "discounts",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "discount_type",
+            "discount_value",
+            "id",
+            "name",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listSubscriptionPlans",
+        "path": "/rest/v2/products/{product_id}/subscriptions",
+        "items_key": "subscriptions",
+        "strategy": "none",
+        "keyset_field": null,
+        "order_by": [
+            "id",
+            "product_id",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listSubscriptions",
+        "path": "/rest/v2/subscriptions",
+        "items_key": "subscriptions",
+        "strategy": "id_keyset",
+        "keyset_field": "id",
+        "order_by": [
+            "id",
+            "contact_id",
+            "subscription_plan_id",
+            "modification_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listSummaries",
+        "path": "/rest/v2/affiliates/summaries",
+        "items_key": "affiliate_summaries",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "affiliate_id",
+            "amount_earned",
+            "balance",
+            "clawbacks",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listTagCategories",
+        "path": "/rest/v2/tags/categories",
+        "items_key": "tag_categories",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "name",
+            "create_time",
+            "update_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_create_time",
+            "since_update_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listTags",
+        "path": "/rest/v2/tags",
+        "items_key": "tags",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "name",
+            "create_time",
+            "update_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_create_time",
+            "since_update_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listTagsAcrossContacts",
+        "path": "/rest/v2/contacts/-/tags",
+        "items_key": "tags",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "applied_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_applied_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listTagsForCompany",
+        "path": "/rest/v2/companies/{company_id}/tags",
+        "items_key": "tags",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "name",
+            "create_time",
+            "update_time",
+            "applied_time",
+            "category_id",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_applied_time",
+            "since_create_time",
+            "since_update_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listTagsForContact",
+        "path": "/rest/v2/contacts/{contact_id}/tags",
+        "items_key": "tags",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "name",
+            "create_time",
+            "update_time",
+            "applied_time",
+            "category_id",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_applied_time",
+            "since_create_time",
+            "since_update_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listTasks",
+        "path": "/rest/v2/tasks",
+        "items_key": "tasks",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "id",
+            "create_time",
+            "due_time",
+            "update_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listTransactions",
+        "path": "/rest/v2/sales/transactions",
+        "items_key": "transactions",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "amount",
+            "transaction_time",
+            "contact_id",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_time"
+        ],
+        "max_page_size": 1000
+    },
+    {
+        "operationId": "listWebforms",
+        "path": "/rest/v2/webforms",
+        "items_key": "webforms",
+        "strategy": "time_window",
+        "keyset_field": null,
+        "order_by": [
+            "name",
+            "webform_type",
+            "create_time",
+            "update_time",
+            "asc",
+            "desc"
+        ],
+        "time_filters": [
+            "since_create_time",
+            "since_update_time"
+        ],
+        "max_page_size": 1000
+    }
+]

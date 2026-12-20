@@ -1,0 +1,4987 @@
+{
+    "spec": "infusionsoft/keap-sdk sdks/v2/swagger.yml (v2)",
+    "sha256": "900bb2446a727bef8a526c2e26390d0440933b00c9c24a78475726db97113991",
+    "operations": [
+        {
+            "operationId": "achieveGoal",
+            "method": "POST",
+            "path": "/rest/v2/automations/goals/achieve",
+            "tag": "Automation",
+            "summary": "Achieve an Automation Goal",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 11329
+        },
+        {
+            "operationId": "achieveIntegrationsWordPressOptInGoal",
+            "method": "POST",
+            "path": "/rest/v2/integrations/wordpress/options/{option_key}:achieve",
+            "tag": "Integrations",
+            "summary": "Achieve a WordPress Opt-In Goal",
+            "parameters": [
+                "option_key:path"
+            ],
+            "deprecated": false,
+            "spec_line": 6854
+        },
+        {
+            "operationId": "addAffiliate",
+            "method": "POST",
+            "path": "/rest/v2/affiliates",
+            "tag": "Affiliate",
+            "summary": "Create an Affiliate",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 11865
+        },
+        {
+            "operationId": "addAffiliateToProgram",
+            "method": "POST",
+            "path": "/rest/v2/affiliates/{id}:assignToProgram",
+            "tag": "Affiliate",
+            "summary": "Assign Affiliate to Commission program",
+            "parameters": [
+                "id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 12003
+        },
+        {
+            "operationId": "addCommissionProgram",
+            "method": "POST",
+            "path": "/rest/v2/affiliates/commissionPrograms",
+            "tag": "Affiliate",
+            "summary": "Create an Affiliate Commission Program",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 12680
+        },
+        {
+            "operationId": "addCommissionProgramResource",
+            "method": "POST",
+            "path": "/rest/v2/affiliates/commissionPrograms/resources",
+            "tag": "Affiliate",
+            "summary": "Create Commission Program Resource",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 13052
+        },
+        {
+            "operationId": "addContactsToAutomationSequence",
+            "method": "POST",
+            "path": "/rest/v2/automations/{automation_id}/sequences/{sequence_id}:addContacts",
+            "tag": "Automation",
+            "summary": "Add Contacts to an Automation Sequence",
+            "parameters": [
+                "automation_id:path",
+                "sequence_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 11250
+        },
+        {
+            "operationId": "addContactsToCampaignSequence",
+            "method": "POST",
+            "path": "/rest/v2/campaigns/{campaign_id}/sequences/{sequence_id}:addContacts",
+            "tag": "Campaign",
+            "summary": "Add Contacts to Campaign Sequence",
+            "parameters": [
+                "campaign_id:path",
+                "sequence_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 11169
+        },
+        {
+            "operationId": "addIntegrationsWordPressOptIn",
+            "method": "POST",
+            "path": "/rest/v2/integrations/wordpress/options",
+            "tag": "Integrations",
+            "summary": "Add a WordPress Opt-In Option",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 6786
+        },
+        {
+            "operationId": "addProductInterest",
+            "method": "POST",
+            "path": "/rest/v2/productInterestBundles/{id}/interests",
+            "tag": "Product Interest Bundles",
+            "summary": "Create a Product Interest in an existing Bundle",
+            "parameters": [
+                "id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 3193
+        },
+        {
+            "operationId": "addProductOptionListOptionValue",
+            "method": "POST",
+            "path": "/rest/v2/products/{product_id}/options/{product_option_id}/listItems",
+            "tag": "Products",
+            "summary": "Add a Product Option List Option Value",
+            "parameters": [
+                "product_id:path",
+                "product_option_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 2793
+        },
+        {
+            "operationId": "addTagToCompany",
+            "method": "POST",
+            "path": "/rest/v2/companies/{company_id}/tags/{tag_id}",
+            "tag": "Company",
+            "summary": "Add Tag to Company",
+            "parameters": [
+                "company_id:path",
+                "tag_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 10613
+        },
+        {
+            "operationId": "adjustInventory",
+            "method": "POST",
+            "path": "/rest/v2/products/{product_id}:adjustInventory",
+            "tag": "Products",
+            "summary": "Adjust Inventory of a Product",
+            "parameters": [
+                "product_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 2387
+        },
+        {
+            "operationId": "applyCommissionOnOrderItems",
+            "method": "POST",
+            "path": "/rest/v2/orders/{order_id}/items/{order_item_id}:applyCommission",
+            "tag": "Orders",
+            "summary": "Apply Commission to an Order Item",
+            "parameters": [
+                "order_id:path",
+                "order_item_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 4439
+        },
+        {
+            "operationId": "applyTags",
+            "method": "POST",
+            "path": "/rest/v2/tags/{tag_id}/contacts:applyTags",
+            "tag": "Tags",
+            "summary": "Apply Tag",
+            "parameters": [
+                "tag_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 923
+        },
+        {
+            "operationId": "applyTax",
+            "method": "POST",
+            "path": "/rest/v2/orders/{order_id}:applyTax",
+            "tag": "Orders",
+            "summary": "Apply Taxes on an Order",
+            "parameters": [
+                "order_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 4101
+        },
+        {
+            "operationId": "assignProductCommissionProgram",
+            "method": "POST",
+            "path": "/rest/v2/affiliates/commissionPrograms/productCommissionPrograms/{commission_program_id}",
+            "tag": "Affiliate",
+            "summary": "Assign a Product Commission Program",
+            "parameters": [
+                "commission_program_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 13120
+        },
+        {
+            "operationId": "assignProductsToCategory",
+            "method": "POST",
+            "path": "/rest/v2/productCategories/{category_id}:assignProducts",
+            "tag": "Product Categories",
+            "summary": "Assign Products to a Product Category",
+            "parameters": [
+                "category_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 3454
+        },
+        {
+            "operationId": "assignSubscriptionCommissionProgram",
+            "method": "POST",
+            "path": "/rest/v2/affiliates/commissionPrograms/subscriptionCommissionPrograms/{commission_program_id}",
+            "tag": "Affiliate",
+            "summary": "Assign a Subscription Commission Program",
+            "parameters": [
+                "commission_program_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 12888
+        },
+        {
+            "operationId": "attachFileToOrder",
+            "method": "POST",
+            "path": "/rest/v2/orders/{order_id}:attachFile",
+            "tag": "Orders",
+            "summary": "Attach a File to an Order Invoice",
+            "parameters": [
+                "order_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 4027
+        },
+        {
+            "operationId": "bulkAssignmentAutomationsCategories",
+            "method": "POST",
+            "path": "/rest/v2/automations/categories/batchAssign",
+            "tag": "Automation",
+            "summary": "Bulk update for Automations Categories",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 11397
+        },
+        {
+            "operationId": "bulkUnpublishAutomations",
+            "method": "POST",
+            "path": "/rest/v2/automations/batch-unpublish",
+            "tag": "Automation",
+            "summary": "Bulk unpublish Automations",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 11461
+        },
+        {
+            "operationId": "cancelSubscription",
+            "method": "POST",
+            "path": "/rest/v2/subscriptions/{subscription_id}:deactivate",
+            "tag": "Subscriptions",
+            "summary": "Cancel Subscription",
+            "parameters": [
+                "subscription_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 1458
+        },
+        {
+            "operationId": "countContactsForTag",
+            "method": "GET",
+            "path": "/rest/v2/tags/{tag_id}/contacts/count",
+            "tag": "Tags",
+            "summary": "Tag Contact Count",
+            "parameters": [
+                "tag_id:path",
+                "filter:query"
+            ],
+            "deprecated": false,
+            "spec_line": 26613
+        },
+        {
+            "operationId": "createAffiliateCustomField",
+            "method": "POST",
+            "path": "/rest/v2/affiliates/model/customFields",
+            "tag": "Affiliate",
+            "summary": "Create an Affiliate Custom Field",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 12242
+        },
+        {
+            "operationId": "createAffiliateCustomFieldGroup",
+            "method": "POST",
+            "path": "/rest/v2/affiliates/model/customFields/groups",
+            "tag": "Affiliate",
+            "summary": "Create an Affiliate Custom Field Group",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 12511
+        },
+        {
+            "operationId": "createAffiliateCustomFieldTab",
+            "method": "POST",
+            "path": "/rest/v2/affiliates/model/customFields/tabs",
+            "tag": "Affiliate",
+            "summary": "Create an Affiliate Custom Field Tab",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 12372
+        },
+        {
+            "operationId": "createCategory",
+            "method": "POST",
+            "path": "/rest/v2/automationCategory",
+            "tag": "AutomationCategory",
+            "summary": "Create automation category",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 11586
+        },
+        {
+            "operationId": "createCategoryDiscount",
+            "method": "POST",
+            "path": "/rest/v2/discounts/productCategories",
+            "tag": "Category Discounts",
+            "summary": "Create a Category Discount",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 8423
+        },
+        {
+            "operationId": "createCategoryDiscountCriteria",
+            "method": "POST",
+            "path": "/rest/v2/discounts/productCategories/{discount_id}/criteria",
+            "tag": "Category Discounts",
+            "summary": "Create a Category Discount Criteria",
+            "parameters": [
+                "discount_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 8491
+        },
+        {
+            "operationId": "createCompany",
+            "method": "POST",
+            "path": "/rest/v2/companies",
+            "tag": "Company",
+            "summary": "Create a Company",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 10545
+        },
+        {
+            "operationId": "createCompanyCustomField",
+            "method": "POST",
+            "path": "/rest/v2/companies/model/customFields",
+            "tag": "Company",
+            "summary": "Create a Company Custom Field",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 10751
+        },
+        {
+            "operationId": "createCompanyCustomFieldGroup",
+            "method": "POST",
+            "path": "/rest/v2/companies/model/customFields/groups",
+            "tag": "Company",
+            "summary": "Create a Company Custom Field Group",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 11018
+        },
+        {
+            "operationId": "createCompanyCustomFieldTab",
+            "method": "POST",
+            "path": "/rest/v2/companies/model/customFields/tabs",
+            "tag": "Company",
+            "summary": "Create a Company Custom Field Tab",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 10880
+        },
+        {
+            "operationId": "createContact",
+            "method": "POST",
+            "path": "/rest/v2/contacts",
+            "tag": "Contact",
+            "summary": "Create a Contact",
+            "parameters": [
+                "fields:query",
+                "duplicate_option:query"
+            ],
+            "deprecated": false,
+            "spec_line": 9260
+        },
+        {
+            "operationId": "createContactCustomField",
+            "method": "POST",
+            "path": "/rest/v2/contacts/model/customFields",
+            "tag": "Contact",
+            "summary": "Create a Contact Custom Field",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 9884
+        },
+        {
+            "operationId": "createContactCustomFieldGroup",
+            "method": "POST",
+            "path": "/rest/v2/contacts/model/customFields/groups",
+            "tag": "Contact",
+            "summary": "Create a Contact Custom Field Group",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 10151
+        },
+        {
+            "operationId": "createContactCustomFieldTab",
+            "method": "POST",
+            "path": "/rest/v2/contacts/model/customFields/tabs",
+            "tag": "Contact",
+            "summary": "Create a Contact Custom Field Tab",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 10013
+        },
+        {
+            "operationId": "createContactLinkType",
+            "method": "POST",
+            "path": "/rest/v2/contacts/links/types",
+            "tag": "Contact",
+            "summary": "Create a Contact Link type",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 10324
+        },
+        {
+            "operationId": "createDefaultCommissionProgram",
+            "method": "POST",
+            "path": "/rest/v2/affiliates/commissionPrograms/defaultCommissionPrograms/{commission_program_id}",
+            "tag": "Affiliate",
+            "summary": "Create a Default Commission Program",
+            "parameters": [
+                "commission_program_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 13284
+        },
+        {
+            "operationId": "createEmail",
+            "method": "POST",
+            "path": "/rest/v2/emails",
+            "tag": "Email",
+            "summary": "Create an Email Record",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 7467
+        },
+        {
+            "operationId": "createEmails",
+            "method": "POST",
+            "path": "/rest/v2/emails:batchAdd",
+            "tag": "Email",
+            "summary": "Create a set of Email Records",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 7668
+        },
+        {
+            "operationId": "createFile",
+            "method": "POST",
+            "path": "/rest/v2/files",
+            "tag": "Files",
+            "summary": "Create a file",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 7048
+        },
+        {
+            "operationId": "createFreeTrialDiscount",
+            "method": "POST",
+            "path": "/rest/v2/discounts/freeTrials",
+            "tag": "Free Trial Discounts",
+            "summary": "Create a Subscription Free Trial Discount",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 8934
+        },
+        {
+            "operationId": "createFreeTrialDiscountCriteria",
+            "method": "POST",
+            "path": "/rest/v2/discounts/freeTrials/{discount_id}/criteria",
+            "tag": "Free Trial Discounts",
+            "summary": "Create a Subscription Free Trial Discount Criteria",
+            "parameters": [
+                "discount_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 9002
+        },
+        {
+            "operationId": "createImageFile",
+            "method": "POST",
+            "path": "/rest/v2/productCategories/{category_id}/images",
+            "tag": "Product Categories",
+            "summary": "Create the product category image file",
+            "parameters": [
+                "category_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 3525
+        },
+        {
+            "operationId": "createLeadSource",
+            "method": "POST",
+            "path": "/rest/v2/leadSources",
+            "tag": "Lead Sources",
+            "summary": "Create a Lead Source",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 6074
+        },
+        {
+            "operationId": "createLeadSourceCategory",
+            "method": "POST",
+            "path": "/rest/v2/leadSourceCategories",
+            "tag": "Lead Source Categories",
+            "summary": "Create a Lead Source Category",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 6657
+        },
+        {
+            "operationId": "createLeadSourceExpense",
+            "method": "POST",
+            "path": "/rest/v2/leadSources/{lead_source_id}/expenses",
+            "tag": "Lead Source Expenses",
+            "summary": "Create a Lead Source Expense",
+            "parameters": [
+                "lead_source_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 6466
+        },
+        {
+            "operationId": "createLeadSourceRecurringExpense",
+            "method": "POST",
+            "path": "/rest/v2/leadSources/{lead_source_id}/recurringExpenses",
+            "tag": "Lead Source Recurring Expenses",
+            "summary": "Create a Lead Source Recurring Expense",
+            "parameters": [
+                "lead_source_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 6269
+        },
+        {
+            "operationId": "createNote",
+            "method": "POST",
+            "path": "/rest/v2/contacts/{contact_id}/notes",
+            "tag": "Note",
+            "summary": "Create a Note",
+            "parameters": [
+                "contact_id:path",
+                "fields:query"
+            ],
+            "deprecated": false,
+            "spec_line": 9799
+        },
+        {
+            "operationId": "createNoteCustomField",
+            "method": "POST",
+            "path": "/rest/v2/notes/model/customFields",
+            "tag": "Note",
+            "summary": "Create a Custom Field",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 5602
+        },
+        {
+            "operationId": "createNoteCustomFieldGroup",
+            "method": "POST",
+            "path": "/rest/v2/notes/model/customFields/groups",
+            "tag": "Note",
+            "summary": "Create a Note Custom Field Group",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 5873
+        },
+        {
+            "operationId": "createNoteCustomFieldTab",
+            "method": "POST",
+            "path": "/rest/v2/notes/model/customFields/tabs",
+            "tag": "Note",
+            "summary": "Create a Note Custom Field Tab",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 5733
+        },
+        {
+            "operationId": "createOpportunity",
+            "method": "POST",
+            "path": "/rest/v2/opportunities",
+            "tag": "Opportunity",
+            "summary": "Create an Opportunity",
+            "parameters": [
+                "fields:query"
+            ],
+            "deprecated": false,
+            "spec_line": 5002
+        },
+        {
+            "operationId": "createOpportunityCustomFieldGroup",
+            "method": "POST",
+            "path": "/rest/v2/opportunities/model/customFields/groups",
+            "tag": "Opportunity",
+            "summary": "Create an Opportunity Custom Field Group",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 5532
+        },
+        {
+            "operationId": "createOpportunityCustomFieldTab",
+            "method": "POST",
+            "path": "/rest/v2/opportunities/model/customFields/tabs",
+            "tag": "Opportunity",
+            "summary": "Create an Opportunity Custom Field Tab",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 5393
+        },
+        {
+            "operationId": "createOpportunityCustomFields",
+            "method": "POST",
+            "path": "/rest/v2/opportunities/model/customFields",
+            "tag": "Opportunity",
+            "summary": "Create an Opportunity Custom Field",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 5263
+        },
+        {
+            "operationId": "createOpportunityStage",
+            "method": "POST",
+            "path": "/rest/v2/opportunities/stages",
+            "tag": "Opportunity",
+            "summary": "Create an Opportunity Stage",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 5194
+        },
+        {
+            "operationId": "createOrder",
+            "method": "POST",
+            "path": "/rest/v2/orders",
+            "tag": "Orders",
+            "summary": "Create an Order",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 3885
+        },
+        {
+            "operationId": "createOrderCustomField",
+            "method": "POST",
+            "path": "/rest/v2/orders/model/customFields",
+            "tag": "Orders",
+            "summary": "Create an Order Custom Field",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 4519
+        },
+        {
+            "operationId": "createOrderCustomFieldGroup",
+            "method": "POST",
+            "path": "/rest/v2/orders/model/customFields/groups",
+            "tag": "Orders",
+            "summary": "Create an Order Custom Field Group",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 4786
+        },
+        {
+            "operationId": "createOrderCustomFieldTab",
+            "method": "POST",
+            "path": "/rest/v2/orders/model/customFields/tabs",
+            "tag": "Orders",
+            "summary": "Create an Order Custom Field Tab",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 4648
+        },
+        {
+            "operationId": "createOrderItem",
+            "method": "POST",
+            "path": "/rest/v2/orders/{order_id}/items",
+            "tag": "Orders",
+            "summary": "Create an Order Item",
+            "parameters": [
+                "order_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 4365
+        },
+        {
+            "operationId": "createOrderTotalDiscount",
+            "method": "POST",
+            "path": "/rest/v2/discounts/orderTotals",
+            "tag": "Order Total Discounts",
+            "summary": "Create an Order Total Discount",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 8680
+        },
+        {
+            "operationId": "createOrderTotalDiscountCriteria",
+            "method": "POST",
+            "path": "/rest/v2/discounts/orderTotals/{discount_id}/criteria",
+            "tag": "Order Total Discounts",
+            "summary": "Create an Order Total Discount Criteria",
+            "parameters": [
+                "discount_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 8748
+        },
+        {
+            "operationId": "createPaymentForAnOrder",
+            "method": "POST",
+            "path": "/rest/v2/orders/{order_id}/payments",
+            "tag": "Orders",
+            "summary": "Create a Payment",
+            "parameters": [
+                "order_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 4291
+        },
+        {
+            "operationId": "createPaymentMethodConfig",
+            "method": "POST",
+            "path": "/rest/v2/paymentMethodConfigs",
+            "tag": "Payment Method Configs",
+            "summary": "Create Payment Method Configuration",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 3664
+        },
+        {
+            "operationId": "createProduct",
+            "method": "POST",
+            "path": "/rest/v2/products",
+            "tag": "Products",
+            "summary": "Create a Product",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 2319
+        },
+        {
+            "operationId": "createProductCategory",
+            "method": "POST",
+            "path": "/rest/v2/productCategories",
+            "tag": "Product Categories",
+            "summary": "Create a Product Category",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 3384
+        },
+        {
+            "operationId": "createProductDiscount",
+            "method": "POST",
+            "path": "/rest/v2/discounts/products",
+            "tag": "Product Discounts",
+            "summary": "Create a Product Discount",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 8166
+        },
+        {
+            "operationId": "createProductDiscountCriteria",
+            "method": "POST",
+            "path": "/rest/v2/discounts/products/{discount_id}/criteria",
+            "tag": "Product Discounts",
+            "summary": "Create a Product Discount Criteria",
+            "parameters": [
+                "discount_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 8234
+        },
+        {
+            "operationId": "createProductImage",
+            "method": "POST",
+            "path": "/rest/v2/products/{product_id}/images",
+            "tag": "Products",
+            "summary": "Create the Product Image",
+            "parameters": [
+                "product_id:path",
+                "legacy:query"
+            ],
+            "deprecated": false,
+            "spec_line": 2877
+        },
+        {
+            "operationId": "createProductInterestBundle",
+            "method": "POST",
+            "path": "/rest/v2/productInterestBundles",
+            "tag": "Product Interest Bundles",
+            "summary": "Create a Product Interest Bundle",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 3125
+        },
+        {
+            "operationId": "createProductOption",
+            "method": "POST",
+            "path": "/rest/v2/products/{product_id}/options",
+            "tag": "Products",
+            "summary": "Create a Product Option",
+            "parameters": [
+                "product_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 2718
+        },
+        {
+            "operationId": "createRedirectLink",
+            "method": "POST",
+            "path": "/rest/v2/affiliates/redirects",
+            "tag": "Affiliate",
+            "summary": "Create an Affiliate Link",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 12174
+        },
+        {
+            "operationId": "createReferral",
+            "method": "POST",
+            "path": "/rest/v2/referrals",
+            "tag": "Referral",
+            "summary": "Create a Referral",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 2127
+        },
+        {
+            "operationId": "createShippingDiscount",
+            "method": "POST",
+            "path": "/rest/v2/discounts/shipping",
+            "tag": "Shipping Discounts",
+            "summary": "Create a Shipping Discount",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 7909
+        },
+        {
+            "operationId": "createShippingDiscountCriteria",
+            "method": "POST",
+            "path": "/rest/v2/discounts/shipping/{discount_id}/criteria",
+            "tag": "Shipping Discounts",
+            "summary": "Create a Shipping Discount Criteria",
+            "parameters": [
+                "discount_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 7977
+        },
+        {
+            "operationId": "createSubscription",
+            "method": "POST",
+            "path": "/rest/v2/subscriptions",
+            "tag": "Subscriptions",
+            "summary": "Create Subscription",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 1321
+        },
+        {
+            "operationId": "createSubscriptionCustomField",
+            "method": "POST",
+            "path": "/rest/v2/subscriptions/model/customFields",
+            "tag": "Subscriptions",
+            "summary": "Create a Subscription Custom Field",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 1529
+        },
+        {
+            "operationId": "createSubscriptionCustomFieldGroup",
+            "method": "POST",
+            "path": "/rest/v2/subscriptions/model/customFields/groups",
+            "tag": "Subscriptions",
+            "summary": "Create a Subscription Custom Field Group",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 1798
+        },
+        {
+            "operationId": "createSubscriptionCustomFieldTab",
+            "method": "POST",
+            "path": "/rest/v2/subscriptions/model/customFields/tabs",
+            "tag": "Subscriptions",
+            "summary": "Create a Subscription Custom Field Tab",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 1659
+        },
+        {
+            "operationId": "createSubscriptionPlans",
+            "method": "POST",
+            "path": "/rest/v2/products/{product_id}/subscriptions",
+            "tag": "Subscription Plans",
+            "summary": "Create Subscription Plan",
+            "parameters": [
+                "product_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 2576
+        },
+        {
+            "operationId": "createTag",
+            "method": "POST",
+            "path": "/rest/v2/tags",
+            "tag": "Tags",
+            "summary": "Create Tag",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 785
+        },
+        {
+            "operationId": "createTagCategory",
+            "method": "POST",
+            "path": "/rest/v2/tags/categories",
+            "tag": "Tags",
+            "summary": "Create Tag Category",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 1112
+        },
+        {
+            "operationId": "createTask",
+            "method": "POST",
+            "path": "/rest/v2/tasks",
+            "tag": "Task",
+            "summary": "Create a Task",
+            "parameters": [
+                "fields:query"
+            ],
+            "deprecated": false,
+            "spec_line": 243
+        },
+        {
+            "operationId": "createTaskCustomField",
+            "method": "POST",
+            "path": "/rest/v2/tasks/model/customFields",
+            "tag": "Task",
+            "summary": "Create a Custom Field",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 324
+        },
+        {
+            "operationId": "createTaskCustomFieldGroup",
+            "method": "POST",
+            "path": "/rest/v2/tasks/model/customFields/groups",
+            "tag": "Task",
+            "summary": "Create a Task Custom Field Group",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 595
+        },
+        {
+            "operationId": "createTaskCustomFieldTab",
+            "method": "POST",
+            "path": "/rest/v2/tasks/model/customFields/tabs",
+            "tag": "Task",
+            "summary": "Create a Task Custom Field Tab",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 455
+        },
+        {
+            "operationId": "deactivatePaymentMethod",
+            "method": "POST",
+            "path": "/rest/v2/contacts/{contact_id}/paymentMethods/{payment_method_id}:deactivate",
+            "tag": "Payment Methods",
+            "summary": "Deactivate a Contact Payment Method",
+            "parameters": [
+                "contact_id:path",
+                "payment_method_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 9576
+        },
+        {
+            "operationId": "deleteAffiliate",
+            "method": "DELETE",
+            "path": "/rest/v2/affiliates/{id}",
+            "tag": "Affiliate",
+            "summary": "Delete Affiliate",
+            "parameters": [
+                "id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 24481
+        },
+        {
+            "operationId": "deleteAffiliateCommissionProgram",
+            "method": "DELETE",
+            "path": "/rest/v2/affiliates/commissionPrograms/{commission_program_id}",
+            "tag": "Affiliate",
+            "summary": "Delete a Commission Program",
+            "parameters": [
+                "commission_program_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 25501
+        },
+        {
+            "operationId": "deleteAffiliateCustomField",
+            "method": "DELETE",
+            "path": "/rest/v2/affiliates/model/customFields/{custom_field_id}",
+            "tag": "Affiliate",
+            "summary": "Delete a Custom Field",
+            "parameters": [
+                "custom_field_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 24843
+        },
+        {
+            "operationId": "deleteAffiliateCustomFieldGroup",
+            "method": "DELETE",
+            "path": "/rest/v2/affiliates/model/customFields/groups/{group_id}",
+            "tag": "Affiliate",
+            "summary": "Delete an Affiliate Custom Field Group",
+            "parameters": [
+                "group_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 25283
+        },
+        {
+            "operationId": "deleteAffiliateCustomFieldTab",
+            "method": "DELETE",
+            "path": "/rest/v2/affiliates/model/customFields/tabs/{tab_id}",
+            "tag": "Affiliate",
+            "summary": "Delete an Affiliate Custom Field Tab",
+            "parameters": [
+                "tab_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 25064
+        },
+        {
+            "operationId": "deleteAutomation",
+            "method": "DELETE",
+            "path": "/rest/v2/automations",
+            "tag": "Automation",
+            "summary": "Delete an Automation",
+            "parameters": [
+                "automation_ids:query"
+            ],
+            "deprecated": false,
+            "spec_line": 30870
+        },
+        {
+            "operationId": "deleteCategories",
+            "method": "DELETE",
+            "path": "/rest/v2/automationCategory",
+            "tag": "AutomationCategory",
+            "summary": "Delete automation category",
+            "parameters": [
+                "ids:query"
+            ],
+            "deprecated": false,
+            "spec_line": 11654
+        },
+        {
+            "operationId": "deleteCategoryDiscount",
+            "method": "DELETE",
+            "path": "/rest/v2/discounts/productCategories/{discount_id}",
+            "tag": "Category Discounts",
+            "summary": "Delete a Category Discount",
+            "parameters": [
+                "discount_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 21613
+        },
+        {
+            "operationId": "deleteCategoryDiscountCriteria",
+            "method": "DELETE",
+            "path": "/rest/v2/discounts/productCategories/{discount_id}/criteria/{criteria_id}",
+            "tag": "Category Discounts",
+            "summary": "Delete a Category Discount Criteria",
+            "parameters": [
+                "discount_id:path",
+                "criteria_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 31983
+        },
+        {
+            "operationId": "deleteCommissionProgramResource",
+            "method": "DELETE",
+            "path": "/rest/v2/affiliates/commissionPrograms/resources/{resource_id}",
+            "tag": "Affiliate",
+            "summary": "Remove Commission Program Resource",
+            "parameters": [
+                "resource_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 25652
+        },
+        {
+            "operationId": "deleteCompany",
+            "method": "DELETE",
+            "path": "/rest/v2/companies/{company_id}",
+            "tag": "Company",
+            "summary": "Delete a Company",
+            "parameters": [
+                "company_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 23420
+        },
+        {
+            "operationId": "deleteCompanyCustomField",
+            "method": "DELETE",
+            "path": "/rest/v2/companies/model/customFields/{custom_field_id}",
+            "tag": "Company",
+            "summary": "Delete a Company Custom Field",
+            "parameters": [
+                "custom_field_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 23599
+        },
+        {
+            "operationId": "deleteCompanyCustomFieldGroup",
+            "method": "DELETE",
+            "path": "/rest/v2/companies/model/customFields/groups/{group_id}",
+            "tag": "Company",
+            "summary": "Delete a Company Custom Field Group",
+            "parameters": [
+                "group_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 24039
+        },
+        {
+            "operationId": "deleteCompanyCustomFieldTab",
+            "method": "DELETE",
+            "path": "/rest/v2/companies/model/customFields/tabs/{tab_id}",
+            "tag": "Company",
+            "summary": "Delete a Company Custom Field Tab",
+            "parameters": [
+                "tab_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 23820
+        },
+        {
+            "operationId": "deleteContact",
+            "method": "DELETE",
+            "path": "/rest/v2/contacts/{contact_id}",
+            "tag": "Contact",
+            "summary": "Delete a Contact",
+            "parameters": [
+                "contact_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 22291
+        },
+        {
+            "operationId": "deleteContactCustomField",
+            "method": "DELETE",
+            "path": "/rest/v2/contacts/model/customFields/{custom_field_id}",
+            "tag": "Contact",
+            "summary": "Delete a Contact Custom Field",
+            "parameters": [
+                "custom_field_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 32261
+        },
+        {
+            "operationId": "deleteContactCustomFieldGroup",
+            "method": "DELETE",
+            "path": "/rest/v2/contacts/model/customFields/groups/{group_id}",
+            "tag": "Contact",
+            "summary": "Delete a Contact Custom Field Group",
+            "parameters": [
+                "group_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 23038
+        },
+        {
+            "operationId": "deleteContactCustomFieldTab",
+            "method": "DELETE",
+            "path": "/rest/v2/contacts/model/customFields/tabs/{tab_id}",
+            "tag": "Contact",
+            "summary": "Delete a Contact Custom Field Tab",
+            "parameters": [
+                "tab_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 22819
+        },
+        {
+            "operationId": "deleteContactLinkType",
+            "method": "DELETE",
+            "path": "/rest/v2/contacts/links/types/{link_type_id}",
+            "tag": "Contact",
+            "summary": "Delete a Contact Link type",
+            "parameters": [
+                "link_type_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 23190
+        },
+        {
+            "operationId": "deleteEmail",
+            "method": "DELETE",
+            "path": "/rest/v2/emails/{id}",
+            "tag": "Email",
+            "summary": "Delete an Email Record",
+            "parameters": [
+                "id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 29352
+        },
+        {
+            "operationId": "deleteEmails",
+            "method": "POST",
+            "path": "/rest/v2/emails:batchRemove",
+            "tag": "Email",
+            "summary": "Remove a set of Email Records",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 7599
+        },
+        {
+            "operationId": "deleteFile",
+            "method": "DELETE",
+            "path": "/rest/v2/files/{file_id}",
+            "tag": "Files",
+            "summary": "Delete a file",
+            "parameters": [
+                "file_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 7301
+        },
+        {
+            "operationId": "deleteFreeTrialDiscount",
+            "method": "DELETE",
+            "path": "/rest/v2/discounts/freeTrials/{discount_id}",
+            "tag": "Free Trial Discounts",
+            "summary": "Delete a Subscription Free Trial Discount",
+            "parameters": [
+                "discount_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 22056
+        },
+        {
+            "operationId": "deleteFreeTrialDiscountCriteria",
+            "method": "DELETE",
+            "path": "/rest/v2/discounts/freeTrials/{discount_id}/criteria/{criteria_id}",
+            "tag": "Free Trial Discounts",
+            "summary": "Delete a Subscription Free Trial Discount Criteria",
+            "parameters": [
+                "discount_id:path",
+                "criteria_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 32121
+        },
+        {
+            "operationId": "deleteImageFile",
+            "method": "DELETE",
+            "path": "/rest/v2/productCategories/{category_id}/images",
+            "tag": "Product Categories",
+            "summary": "Delete the image from a product category",
+            "parameters": [
+                "category_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 3600
+        },
+        {
+            "operationId": "deleteIntegrationsWordPressOptIn",
+            "method": "DELETE",
+            "path": "/rest/v2/integrations/wordpress/options/{option_key}",
+            "tag": "Integrations",
+            "summary": "Delete a WordPress Opt-In Option",
+            "parameters": [
+                "option_key:path"
+            ],
+            "deprecated": false,
+            "spec_line": 31781
+        },
+        {
+            "operationId": "deleteLeadSource",
+            "method": "DELETE",
+            "path": "/rest/v2/leadSources/{lead_source_id}",
+            "tag": "Lead Sources",
+            "summary": "Delete a Lead Source",
+            "parameters": [
+                "lead_source_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 20083
+        },
+        {
+            "operationId": "deleteLeadSourceCategory",
+            "method": "DELETE",
+            "path": "/rest/v2/leadSourceCategories/{lead_source_category_id}",
+            "tag": "Lead Source Categories",
+            "summary": "Delete a Lead Source Category",
+            "parameters": [
+                "lead_source_category_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 20793
+        },
+        {
+            "operationId": "deleteLeadSourceExpense",
+            "method": "DELETE",
+            "path": "/rest/v2/leadSources/{lead_source_id}/expenses/{lead_source_expense_id}",
+            "tag": "Lead Source Expenses",
+            "summary": "Delete a lead source expense",
+            "parameters": [
+                "lead_source_expense_id:path",
+                "lead_source_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 20559
+        },
+        {
+            "operationId": "deleteLeadSourceRecurringExpense",
+            "method": "DELETE",
+            "path": "/rest/v2/leadSources/{lead_source_id}/recurringExpenses/{lead_source_recurring_expense_id}",
+            "tag": "Lead Source Recurring Expenses",
+            "summary": "Delete a Lead Source Recurring Expense",
+            "parameters": [
+                "lead_source_id:path",
+                "lead_source_recurring_expense_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 20318
+        },
+        {
+            "operationId": "deleteNote",
+            "method": "DELETE",
+            "path": "/rest/v2/contacts/{contact_id}/notes/{note_id}",
+            "tag": "Note",
+            "summary": "Delete a Note",
+            "parameters": [
+                "contact_id:path",
+                "note_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 22575
+        },
+        {
+            "operationId": "deleteNoteCustomFieldGroup",
+            "method": "DELETE",
+            "path": "/rest/v2/notes/model/customFields/groups/{group_id}",
+            "tag": "Note",
+            "summary": "Delete a Note Custom Field Group",
+            "parameters": [
+                "group_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 19863
+        },
+        {
+            "operationId": "deleteNoteCustomFieldTab",
+            "method": "DELETE",
+            "path": "/rest/v2/notes/model/customFields/tabs/{tab_id}",
+            "tag": "Note",
+            "summary": "Delete a Note Custom Field Tab",
+            "parameters": [
+                "tab_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 19641
+        },
+        {
+            "operationId": "deleteNotesCustomField",
+            "method": "DELETE",
+            "path": "/rest/v2/notes/model/customFields/{custom_field_id}",
+            "tag": "Note",
+            "summary": "Delete a Note Custom Field",
+            "parameters": [
+                "custom_field_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 19417
+        },
+        {
+            "operationId": "deleteOpportunitiesCustomField",
+            "method": "DELETE",
+            "path": "/rest/v2/opportunities/model/customFields/{custom_field_id}",
+            "tag": "Opportunity",
+            "summary": "Delete an Opportunity Custom Field",
+            "parameters": [
+                "custom_field_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 18825
+        },
+        {
+            "operationId": "deleteOpportunity",
+            "method": "DELETE",
+            "path": "/rest/v2/opportunities/{opportunity_id}",
+            "tag": "Opportunity",
+            "summary": "Delete an Opportunity",
+            "parameters": [
+                "opportunity_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 18421
+        },
+        {
+            "operationId": "deleteOpportunityCustomFieldGroup",
+            "method": "DELETE",
+            "path": "/rest/v2/opportunities/model/customFields/groups/{group_id}",
+            "tag": "Opportunity",
+            "summary": "Delete an Opportunity Custom Field Group",
+            "parameters": [
+                "group_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 19265
+        },
+        {
+            "operationId": "deleteOpportunityCustomFieldTab",
+            "method": "DELETE",
+            "path": "/rest/v2/opportunities/model/customFields/tabs/{tab_id}",
+            "tag": "Opportunity",
+            "summary": "Delete an Opportunity Custom Field Tab",
+            "parameters": [
+                "tab_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 19046
+        },
+        {
+            "operationId": "deleteOpportunityStage",
+            "method": "DELETE",
+            "path": "/rest/v2/opportunities/stages/{stage_id}",
+            "tag": "Opportunity",
+            "summary": "Delete an Opportunity Stage",
+            "parameters": [
+                "stage_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 18672
+        },
+        {
+            "operationId": "deleteOrder",
+            "method": "DELETE",
+            "path": "/rest/v2/orders/{order_id}",
+            "tag": "Orders",
+            "summary": "Delete an Order",
+            "parameters": [
+                "order_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 17231
+        },
+        {
+            "operationId": "deleteOrderCustomField",
+            "method": "DELETE",
+            "path": "/rest/v2/orders/model/customFields/{custom_field_id}",
+            "tag": "Orders",
+            "summary": "Delete an Order Custom Field",
+            "parameters": [
+                "custom_field_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 17740
+        },
+        {
+            "operationId": "deleteOrderCustomFieldGroup",
+            "method": "DELETE",
+            "path": "/rest/v2/orders/model/customFields/groups/{group_id}",
+            "tag": "Orders",
+            "summary": "Delete an Order Custom Field Group",
+            "parameters": [
+                "group_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 18180
+        },
+        {
+            "operationId": "deleteOrderCustomFieldTab",
+            "method": "DELETE",
+            "path": "/rest/v2/orders/model/customFields/tabs/{tab_id}",
+            "tag": "Orders",
+            "summary": "Delete an Order Custom Field Tab",
+            "parameters": [
+                "tab_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 17961
+        },
+        {
+            "operationId": "deleteOrderItem",
+            "method": "DELETE",
+            "path": "/rest/v2/orders/{order_id}/items/{order_item_id}",
+            "tag": "Orders",
+            "summary": "Delete an Order Item",
+            "parameters": [
+                "order_id:path",
+                "order_item_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 17570
+        },
+        {
+            "operationId": "deleteOrderTotalDiscount",
+            "method": "DELETE",
+            "path": "/rest/v2/discounts/orderTotals/{discount_id}",
+            "tag": "Order Total Discounts",
+            "summary": "Delete an Order Total Discount",
+            "parameters": [
+                "discount_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 21834
+        },
+        {
+            "operationId": "deleteOrderTotalDiscountCriteria",
+            "method": "DELETE",
+            "path": "/rest/v2/discounts/orderTotals/{discount_id}/criteria/{criteria_id}",
+            "tag": "Order Total Discounts",
+            "summary": "Delete an Order Total Discount Criteria",
+            "parameters": [
+                "discount_id:path",
+                "criteria_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 32052
+        },
+        {
+            "operationId": "deletePaymentMethod",
+            "method": "DELETE",
+            "path": "/rest/v2/contacts/{contact_id}/paymentMethods/{payment_method_id}",
+            "tag": "Payment Methods",
+            "summary": "Delete a Contact Payment Method",
+            "parameters": [
+                "contact_id:path",
+                "payment_method_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 32190
+        },
+        {
+            "operationId": "deleteProduct",
+            "method": "DELETE",
+            "path": "/rest/v2/products/{product_id}",
+            "tag": "Products",
+            "summary": "Delete a Product",
+            "parameters": [
+                "product_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 15726
+        },
+        {
+            "operationId": "deleteProductCategory",
+            "method": "DELETE",
+            "path": "/rest/v2/productCategories/{category_id}",
+            "tag": "Product Categories",
+            "summary": "Delete a Product Category",
+            "parameters": [
+                "category_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 17011
+        },
+        {
+            "operationId": "deleteProductDiscount",
+            "method": "DELETE",
+            "path": "/rest/v2/discounts/products/{discount_id}",
+            "tag": "Product Discounts",
+            "summary": "Delete a Product Discount",
+            "parameters": [
+                "discount_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 21391
+        },
+        {
+            "operationId": "deleteProductDiscountCriteria",
+            "method": "DELETE",
+            "path": "/rest/v2/discounts/products/{discount_id}/criteria/{criteria_id}",
+            "tag": "Product Discounts",
+            "summary": "Delete a Product Discount Criteria",
+            "parameters": [
+                "discount_id:path",
+                "criteria_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 31914
+        },
+        {
+            "operationId": "deleteProductImage",
+            "method": "DELETE",
+            "path": "/rest/v2/products/{product_id}/images",
+            "tag": "Products",
+            "summary": "Delete the Product Image",
+            "parameters": [
+                "product_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 2961
+        },
+        {
+            "operationId": "deleteProductInterestBundle",
+            "method": "DELETE",
+            "path": "/rest/v2/productInterestBundles/{id}",
+            "tag": "Product Interest Bundles",
+            "summary": "Delete a Product Interest Bundle",
+            "parameters": [
+                "id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 16632
+        },
+        {
+            "operationId": "deleteProductOption",
+            "method": "DELETE",
+            "path": "/rest/v2/products/{product_id}/options/{product_option_id}",
+            "tag": "Products",
+            "summary": "Delete a Product Option",
+            "parameters": [
+                "product_id:path",
+                "product_option_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 16215
+        },
+        {
+            "operationId": "deleteProductOptionListOptionValue",
+            "method": "DELETE",
+            "path": "/rest/v2/products/{product_id}/options/{product_option_id}/listItems/{item_id}",
+            "tag": "Products",
+            "summary": "Delete a Product Option List Item",
+            "parameters": [
+                "product_id:path",
+                "product_option_id:path",
+                "item_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 16387
+        },
+        {
+            "operationId": "deleteRedirectLink",
+            "method": "DELETE",
+            "path": "/rest/v2/affiliates/redirects/{redirect_id}",
+            "tag": "Affiliate",
+            "summary": "Delete an Affiliate Link",
+            "parameters": [
+                "redirect_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 24706
+        },
+        {
+            "operationId": "deleteShippingDiscount",
+            "method": "DELETE",
+            "path": "/rest/v2/discounts/shipping/{discount_id}",
+            "tag": "Shipping Discounts",
+            "summary": "Delete a Shipping Discount",
+            "parameters": [
+                "discount_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 21171
+        },
+        {
+            "operationId": "deleteShippingDiscountCriteria",
+            "method": "DELETE",
+            "path": "/rest/v2/discounts/shipping/{discount_id}/criteria/{criteria_id}",
+            "tag": "Shipping Discounts",
+            "summary": "Delete a Shipping Discount Criteria",
+            "parameters": [
+                "discount_id:path",
+                "criteria_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 31845
+        },
+        {
+            "operationId": "deleteSubscriptionCustomField",
+            "method": "DELETE",
+            "path": "/rest/v2/subscriptions/model/customFields/{custom_field_id}",
+            "tag": "Subscriptions",
+            "summary": "Delete a Subscription Custom Field",
+            "parameters": [
+                "custom_field_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 15067
+        },
+        {
+            "operationId": "deleteSubscriptionCustomFieldGroup",
+            "method": "DELETE",
+            "path": "/rest/v2/subscriptions/model/customFields/groups/{group_id}",
+            "tag": "Subscriptions",
+            "summary": "Delete a Subscription Custom Field Group",
+            "parameters": [
+                "group_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 15507
+        },
+        {
+            "operationId": "deleteSubscriptionCustomFieldTab",
+            "method": "DELETE",
+            "path": "/rest/v2/subscriptions/model/customFields/tabs/{tab_id}",
+            "tag": "Subscriptions",
+            "summary": "Delete a Subscription Custom Field Tab",
+            "parameters": [
+                "tab_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 15288
+        },
+        {
+            "operationId": "deleteSubscriptionPlan",
+            "method": "DELETE",
+            "path": "/rest/v2/products/{product_id}/subscriptions/{subscription_plan_id}",
+            "tag": "Subscription Plans",
+            "summary": "Delete Subscription Plan",
+            "parameters": [
+                "product_id:path",
+                "subscription_plan_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 15972
+        },
+        {
+            "operationId": "deleteTag",
+            "method": "DELETE",
+            "path": "/rest/v2/tags/{tag_id}",
+            "tag": "Tags",
+            "summary": "Delete Tag",
+            "parameters": [
+                "tag_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 14526
+        },
+        {
+            "operationId": "deleteTagCategory",
+            "method": "DELETE",
+            "path": "/rest/v2/tags/categories/{tag_category_id}",
+            "tag": "Tags",
+            "summary": "Delete Tag Category",
+            "parameters": [
+                "tag_category_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 14744
+        },
+        {
+            "operationId": "deleteTask",
+            "method": "DELETE",
+            "path": "/rest/v2/tasks/{task_id}",
+            "tag": "Task",
+            "summary": "Delete a Task",
+            "parameters": [
+                "task_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 13687
+        },
+        {
+            "operationId": "deleteTaskCustomField",
+            "method": "DELETE",
+            "path": "/rest/v2/tasks/model/customFields/{custom_field_id}",
+            "tag": "Task",
+            "summary": "Delete a Custom Field",
+            "parameters": [
+                "custom_field_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 13861
+        },
+        {
+            "operationId": "deleteTaskCustomFieldGroup",
+            "method": "DELETE",
+            "path": "/rest/v2/tasks/model/customFields/groups/{group_id}",
+            "tag": "Task",
+            "summary": "Delete a Task Custom Field Group",
+            "parameters": [
+                "group_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 14307
+        },
+        {
+            "operationId": "deleteTaskCustomFieldTab",
+            "method": "DELETE",
+            "path": "/rest/v2/tasks/model/customFields/tabs/{tab_id}",
+            "tag": "Task",
+            "summary": "Delete a Task Custom Field Tab",
+            "parameters": [
+                "tab_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 14085
+        },
+        {
+            "operationId": "detachFileFromOrder",
+            "method": "POST",
+            "path": "/rest/v2/orders/{order_id}:detachFile",
+            "tag": "Orders",
+            "summary": "Detach a File from an Order Invoice",
+            "parameters": [
+                "order_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 3953
+        },
+        {
+            "operationId": "fetchSubscriptionPlan",
+            "method": "GET",
+            "path": "/rest/v2/products/{product_id}/subscriptions/{subscription_plan_id}",
+            "tag": "Subscription Plans",
+            "summary": "Get Subscription Plan",
+            "parameters": [
+                "product_id:path",
+                "subscription_plan_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 15898
+        },
+        {
+            "operationId": "getAffiliate",
+            "method": "GET",
+            "path": "/rest/v2/affiliates/{id}",
+            "tag": "Affiliate",
+            "summary": "Retrieve an Affiliate",
+            "parameters": [
+                "id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 24414
+        },
+        {
+            "operationId": "getAffiliateCommissionTotal",
+            "method": "GET",
+            "path": "/rest/v2/affiliates/{affiliate_id}/commissionTotal",
+            "tag": "Affiliate",
+            "summary": "Retrieve Affiliate Commission Earned and View LedgerURl for portal",
+            "parameters": [
+                "affiliate_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 31471
+        },
+        {
+            "operationId": "getAffiliateCommissions",
+            "method": "GET",
+            "path": "/rest/v2/affiliates/{affiliate_id}:commissions",
+            "tag": "Affiliate",
+            "summary": "Retrieve Affiliate Commissions",
+            "parameters": [
+                "affiliate_id:path",
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 31129
+        },
+        {
+            "operationId": "getAffiliateCustomFieldGroup",
+            "method": "GET",
+            "path": "/rest/v2/affiliates/model/customFields/groups/{group_id}",
+            "tag": "Affiliate",
+            "summary": "Retrieve an Affiliate Custom Field Group",
+            "parameters": [
+                "group_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 25215
+        },
+        {
+            "operationId": "getAffiliateCustomFieldTab",
+            "method": "GET",
+            "path": "/rest/v2/affiliates/model/customFields/tabs/{tab_id}",
+            "tag": "Affiliate",
+            "summary": "Retrieve an Affiliate Custom Field Tab",
+            "parameters": [
+                "tab_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 24996
+        },
+        {
+            "operationId": "getAffiliateCustomFields",
+            "method": "GET",
+            "path": "/rest/v2/affiliates/model",
+            "tag": "Affiliate",
+            "summary": "Retrieve Affiliate Model",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 31651
+        },
+        {
+            "operationId": "getApplicationConfigurations",
+            "method": "GET",
+            "path": "/rest/v2/settings/applications:getConfiguration",
+            "tag": "Settings",
+            "summary": "Get Application Configuration",
+            "parameters": [
+                "fields:query"
+            ],
+            "deprecated": false,
+            "spec_line": 27185
+        },
+        {
+            "operationId": "getAutomation",
+            "method": "GET",
+            "path": "/rest/v2/automations/{automation_id}",
+            "tag": "Automation",
+            "summary": "Retrieve an Automation",
+            "parameters": [
+                "automation_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 30937
+        },
+        {
+            "operationId": "getBusinessProfile",
+            "method": "GET",
+            "path": "/rest/v2/businessProfile",
+            "tag": "Business Profile",
+            "summary": "Retrieve Business Profile",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 24190
+        },
+        {
+            "operationId": "getCampaign",
+            "method": "GET",
+            "path": "/rest/v2/campaigns/{campaign_id}",
+            "tag": "Campaign",
+            "summary": "Retrieve a Campaign",
+            "parameters": [
+                "campaign_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 30543
+        },
+        {
+            "operationId": "getCampaignGoals",
+            "method": "GET",
+            "path": "/rest/v2/campaigns/{campaign_id}/goals",
+            "tag": "Campaign",
+            "summary": "Retrieve a list of Goals for a Campaign",
+            "parameters": [
+                "campaign_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 30679
+        },
+        {
+            "operationId": "getCampaignSequences",
+            "method": "GET",
+            "path": "/rest/v2/campaigns/{campaign_id}/sequences",
+            "tag": "Campaign",
+            "summary": "Retrieve a list of Sequences for a Campaign",
+            "parameters": [
+                "campaign_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 30611
+        },
+        {
+            "operationId": "getCategory",
+            "method": "GET",
+            "path": "/rest/v2/tags/categories/{tag_category_id}",
+            "tag": "Tags",
+            "summary": "Retrieve a Tag Category",
+            "parameters": [
+                "tag_category_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 14677
+        },
+        {
+            "operationId": "getCategoryDiscount",
+            "method": "GET",
+            "path": "/rest/v2/discounts/productCategories/{discount_id}",
+            "tag": "Category Discounts",
+            "summary": "Retrieve a Category Discount",
+            "parameters": [
+                "discount_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 21546
+        },
+        {
+            "operationId": "getCommissionProgram",
+            "method": "GET",
+            "path": "/rest/v2/affiliates/commissionPrograms/{commission_program_id}",
+            "tag": "Affiliate",
+            "summary": "Retrieve a Commission Program",
+            "parameters": [
+                "commission_program_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 25434
+        },
+        {
+            "operationId": "getCompany",
+            "method": "GET",
+            "path": "/rest/v2/companies/{company_id}",
+            "tag": "Company",
+            "summary": "Retrieve a Company",
+            "parameters": [
+                "company_id:path",
+                "fields:query"
+            ],
+            "deprecated": false,
+            "spec_line": 23343
+        },
+        {
+            "operationId": "getCompanyCustomFieldGroup",
+            "method": "GET",
+            "path": "/rest/v2/companies/model/customFields/groups/{group_id}",
+            "tag": "Company",
+            "summary": "Retrieve a Company Custom Field Group",
+            "parameters": [
+                "group_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 23971
+        },
+        {
+            "operationId": "getCompanyCustomFieldTab",
+            "method": "GET",
+            "path": "/rest/v2/companies/model/customFields/tabs/{tab_id}",
+            "tag": "Company",
+            "summary": "Retrieve a Company Custom Field Tab",
+            "parameters": [
+                "tab_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 23752
+        },
+        {
+            "operationId": "getContact",
+            "method": "GET",
+            "path": "/rest/v2/contacts/{contact_id}",
+            "tag": "Contact",
+            "summary": "Retrieve a Contact",
+            "parameters": [
+                "contact_id:path",
+                "fields:query"
+            ],
+            "deprecated": false,
+            "spec_line": 22210
+        },
+        {
+            "operationId": "getContactCustomFieldGroup",
+            "method": "GET",
+            "path": "/rest/v2/contacts/model/customFields/groups/{group_id}",
+            "tag": "Contact",
+            "summary": "Retrieve a Contact Custom Field Group",
+            "parameters": [
+                "group_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 22970
+        },
+        {
+            "operationId": "getContactCustomFieldTab",
+            "method": "GET",
+            "path": "/rest/v2/contacts/model/customFields/tabs/{tab_id}",
+            "tag": "Contact",
+            "summary": "Retrieve a Contact Custom Field Tab",
+            "parameters": [
+                "tab_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 22751
+        },
+        {
+            "operationId": "getContactOptionTypes",
+            "method": "GET",
+            "path": "/rest/v2/settings/contactOptionTypes",
+            "tag": "Settings",
+            "summary": "Get Contact Option types",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 27061
+        },
+        {
+            "operationId": "getCountryByCode",
+            "method": "GET",
+            "path": "/rest/v2/locales/countries/{country_code}",
+            "tag": "Locale",
+            "summary": "Get Country",
+            "parameters": [
+                "country_code:path"
+            ],
+            "deprecated": false,
+            "spec_line": 28874
+        },
+        {
+            "operationId": "getEmail",
+            "method": "GET",
+            "path": "/rest/v2/emails/{id}",
+            "tag": "Email",
+            "summary": "Retrieve an Email",
+            "parameters": [
+                "id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 29285
+        },
+        {
+            "operationId": "getEmailAddressStatus",
+            "method": "GET",
+            "path": "/rest/v2/emailAddresses/{email}/status",
+            "tag": "Email Address",
+            "summary": "Retrieve an Email Address status",
+            "parameters": [
+                "email:path"
+            ],
+            "deprecated": false,
+            "spec_line": 20945
+        },
+        {
+            "operationId": "getEmailTemplate",
+            "method": "GET",
+            "path": "/rest/v2/emails/templates/{email_template_id}",
+            "tag": "Email",
+            "summary": "Retrieve an email template",
+            "parameters": [
+                "email_template_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 29513
+        },
+        {
+            "operationId": "getFile",
+            "method": "GET",
+            "path": "/rest/v2/files/{file_id}",
+            "tag": "Files",
+            "summary": "Retrieve a file",
+            "parameters": [
+                "file_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 7136
+        },
+        {
+            "operationId": "getFileData",
+            "method": "GET",
+            "path": "/rest/v2/products/{product_id}/images/legacyImageData",
+            "tag": "Products",
+            "summary": "Retrieve Product Legacy Image Data",
+            "parameters": [
+                "product_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 27761
+        },
+        {
+            "operationId": "getFileData_1",
+            "method": "GET",
+            "path": "/rest/v2/files/{file_id}:data",
+            "tag": "Files",
+            "summary": "Retrieve a file's data",
+            "parameters": [
+                "file_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 29216
+        },
+        {
+            "operationId": "getFreeTrialDiscount",
+            "method": "GET",
+            "path": "/rest/v2/discounts/freeTrials/{discount_id}",
+            "tag": "Free Trial Discounts",
+            "summary": "Retrieve a Subscription Free Trial Discount",
+            "parameters": [
+                "discount_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 21989
+        },
+        {
+            "operationId": "getHtml",
+            "method": "GET",
+            "path": "/rest/v2/webforms/{webform_id}:data",
+            "tag": "Webforms",
+            "summary": "Get Webform HTML",
+            "parameters": [
+                "webform_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 25921
+        },
+        {
+            "operationId": "getLeadScoreDetails",
+            "method": "GET",
+            "path": "/rest/v2/contacts/{contact_id}/leadScore",
+            "tag": "LeadScore",
+            "summary": "Retrieve Lead Score of a Contact",
+            "parameters": [
+                "contact_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 30000
+        },
+        {
+            "operationId": "getLeadSource",
+            "method": "GET",
+            "path": "/rest/v2/leadSources/{lead_source_id}",
+            "tag": "Lead Sources",
+            "summary": "Retrieve a Lead Source",
+            "parameters": [
+                "lead_source_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 20015
+        },
+        {
+            "operationId": "getLeadSourceCategory",
+            "method": "GET",
+            "path": "/rest/v2/leadSourceCategories/{lead_source_category_id}",
+            "tag": "Lead Source Categories",
+            "summary": "Retrieve a Lead Source Category",
+            "parameters": [
+                "lead_source_category_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 20725
+        },
+        {
+            "operationId": "getLeadSourceExpense",
+            "method": "GET",
+            "path": "/rest/v2/leadSources/{lead_source_id}/expenses/{lead_source_expense_id}",
+            "tag": "Lead Source Expenses",
+            "summary": "Retrieve a Lead Source Expense",
+            "parameters": [
+                "lead_source_expense_id:path",
+                "lead_source_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 20485
+        },
+        {
+            "operationId": "getLeadSourceRecurringExpense",
+            "method": "GET",
+            "path": "/rest/v2/leadSources/{lead_source_id}/recurringExpenses/{lead_source_recurring_expense_id}",
+            "tag": "Lead Source Recurring Expenses",
+            "summary": "Retrieve a Lead Source Recurring Expense",
+            "parameters": [
+                "lead_source_id:path",
+                "lead_source_recurring_expense_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 20243
+        },
+        {
+            "operationId": "getNote",
+            "method": "GET",
+            "path": "/rest/v2/contacts/{contact_id}/notes/{note_id}",
+            "tag": "Note",
+            "summary": "Retrieve a Note",
+            "parameters": [
+                "contact_id:path",
+                "note_id:path",
+                "fields:query"
+            ],
+            "deprecated": false,
+            "spec_line": 22493
+        },
+        {
+            "operationId": "getNoteCustomFieldGroup",
+            "method": "GET",
+            "path": "/rest/v2/notes/model/customFields/groups/{group_id}",
+            "tag": "Note",
+            "summary": "Retrieve a Note Custom Field Group",
+            "parameters": [
+                "group_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 19794
+        },
+        {
+            "operationId": "getNoteCustomFieldTab",
+            "method": "GET",
+            "path": "/rest/v2/notes/model/customFields/tabs/{tab_id}",
+            "tag": "Note",
+            "summary": "Retrieve a Note Custom Field Tab",
+            "parameters": [
+                "tab_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 19572
+        },
+        {
+            "operationId": "getOpportunity",
+            "method": "GET",
+            "path": "/rest/v2/opportunities/{opportunity_id}",
+            "tag": "Opportunity",
+            "summary": "Retrieve a Opportunity",
+            "parameters": [
+                "opportunity_id:path",
+                "fields:query"
+            ],
+            "deprecated": false,
+            "spec_line": 18331
+        },
+        {
+            "operationId": "getOpportunityCustomFieldGroup",
+            "method": "GET",
+            "path": "/rest/v2/opportunities/model/customFields/groups/{group_id}",
+            "tag": "Opportunity",
+            "summary": "Retrieve an Opportunity Custom Field Group",
+            "parameters": [
+                "group_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 19197
+        },
+        {
+            "operationId": "getOpportunityCustomFieldTab",
+            "method": "GET",
+            "path": "/rest/v2/opportunities/model/customFields/tabs/{tab_id}",
+            "tag": "Opportunity",
+            "summary": "Retrieve an Opportunity Custom Field Tab",
+            "parameters": [
+                "tab_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 18978
+        },
+        {
+            "operationId": "getOpportunityStage",
+            "method": "GET",
+            "path": "/rest/v2/opportunities/stages/{stage_id}",
+            "tag": "Opportunity",
+            "summary": "Retrieve an Opportunity Stage",
+            "parameters": [
+                "stage_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 18605
+        },
+        {
+            "operationId": "getOpportunityStageMove",
+            "method": "GET",
+            "path": "/rest/v2/opportunities/stageMoves/{stage_move_id}",
+            "tag": "Opportunity",
+            "summary": "Retrieve an Opportunity Stage Move",
+            "parameters": [
+                "stage_move_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 28208
+        },
+        {
+            "operationId": "getOrder",
+            "method": "GET",
+            "path": "/rest/v2/orders/{order_id}",
+            "tag": "Orders",
+            "summary": "Retrieve an Order",
+            "parameters": [
+                "order_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 17162
+        },
+        {
+            "operationId": "getOrderCustomFieldGroup",
+            "method": "GET",
+            "path": "/rest/v2/orders/model/customFields/groups/{group_id}",
+            "tag": "Orders",
+            "summary": "Retrieve an Order Custom Field Group",
+            "parameters": [
+                "group_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 18112
+        },
+        {
+            "operationId": "getOrderCustomFieldTab",
+            "method": "GET",
+            "path": "/rest/v2/orders/model/customFields/tabs/{tab_id}",
+            "tag": "Orders",
+            "summary": "Retrieve an Order Custom Field Tab",
+            "parameters": [
+                "tab_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 17893
+        },
+        {
+            "operationId": "getOrderItem",
+            "method": "GET",
+            "path": "/rest/v2/orders/{order_id}/items/{order_item_id}",
+            "tag": "Orders",
+            "summary": "Retrieve an Order Item",
+            "parameters": [
+                "order_id:path",
+                "order_item_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 17498
+        },
+        {
+            "operationId": "getOrderTotalDiscount",
+            "method": "GET",
+            "path": "/rest/v2/discounts/orderTotals/{discount_id}",
+            "tag": "Order Total Discounts",
+            "summary": "Retrieve an Order Total Discount",
+            "parameters": [
+                "discount_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 21767
+        },
+        {
+            "operationId": "getProduct",
+            "method": "GET",
+            "path": "/rest/v2/products/{product_id}",
+            "tag": "Products",
+            "summary": "Get a Product",
+            "parameters": [
+                "product_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 15658
+        },
+        {
+            "operationId": "getProductCategory",
+            "method": "GET",
+            "path": "/rest/v2/productCategories/{category_id}",
+            "tag": "Product Categories",
+            "summary": "Get a Product Category",
+            "parameters": [
+                "category_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 16943
+        },
+        {
+            "operationId": "getProductDiscount",
+            "method": "GET",
+            "path": "/rest/v2/discounts/products/{discount_id}",
+            "tag": "Product Discounts",
+            "summary": "Retrieve a Product Discount",
+            "parameters": [
+                "discount_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 21324
+        },
+        {
+            "operationId": "getProductInterestBundle",
+            "method": "GET",
+            "path": "/rest/v2/productInterestBundles/{id}",
+            "tag": "Product Interest Bundles",
+            "summary": "Get a Product Interest Bundle",
+            "parameters": [
+                "id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 16565
+        },
+        {
+            "operationId": "getProductOption",
+            "method": "GET",
+            "path": "/rest/v2/products/{product_id}/options/{product_option_id}",
+            "tag": "Products",
+            "summary": "Get Product Option",
+            "parameters": [
+                "product_id:path",
+                "product_option_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 16141
+        },
+        {
+            "operationId": "getProvinceByCode",
+            "method": "GET",
+            "path": "/rest/v2/locales/countries/{country_code}/provinces/{province_code}",
+            "tag": "Locale",
+            "summary": "Get Province",
+            "parameters": [
+                "country_code:path",
+                "province_code:path"
+            ],
+            "deprecated": false,
+            "spec_line": 29012
+        },
+        {
+            "operationId": "getRedirectLink",
+            "method": "GET",
+            "path": "/rest/v2/affiliates/redirects/{redirect_id}",
+            "tag": "Affiliate",
+            "summary": "Retrieve an Affiliate Link",
+            "parameters": [
+                "redirect_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 24639
+        },
+        {
+            "operationId": "getReferralsByAffiliateId",
+            "method": "GET",
+            "path": "/rest/v2/affiliates/{affiliate_id}/referrals",
+            "tag": "Affiliate",
+            "summary": "Retrieve Affiliate Referrals",
+            "parameters": [
+                "affiliate_id:path",
+                "filter:query",
+                "page_token:query",
+                "order_by:query",
+                "page_size:query"
+            ],
+            "deprecated": false,
+            "spec_line": 31241
+        },
+        {
+            "operationId": "getShippingDiscount",
+            "method": "GET",
+            "path": "/rest/v2/discounts/shipping/{discount_id}",
+            "tag": "Shipping Discounts",
+            "summary": "Retrieve a Shipping Discount",
+            "parameters": [
+                "discount_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 21104
+        },
+        {
+            "operationId": "getSubscription",
+            "method": "GET",
+            "path": "/rest/v2/subscriptions/{subscription_id}",
+            "tag": "Subscriptions",
+            "summary": "Retrieve a Subscription",
+            "parameters": [
+                "subscription_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 14894
+        },
+        {
+            "operationId": "getSubscriptionCustomFieldGroup",
+            "method": "GET",
+            "path": "/rest/v2/subscriptions/model/customFields/groups/{group_id}",
+            "tag": "Subscriptions",
+            "summary": "Retrieve a Subscription Custom Field Group",
+            "parameters": [
+                "group_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 15439
+        },
+        {
+            "operationId": "getSubscriptionCustomFieldTab",
+            "method": "GET",
+            "path": "/rest/v2/subscriptions/model/customFields/tabs/{tab_id}",
+            "tag": "Subscriptions",
+            "summary": "Retrieve a Subscription Custom Field Tab",
+            "parameters": [
+                "tab_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 15220
+        },
+        {
+            "operationId": "getTag",
+            "method": "GET",
+            "path": "/rest/v2/tags/{tag_id}",
+            "tag": "Tags",
+            "summary": "Retrieve a Tag",
+            "parameters": [
+                "tag_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 14459
+        },
+        {
+            "operationId": "getTask",
+            "method": "GET",
+            "path": "/rest/v2/tasks/{task_id}",
+            "tag": "Task",
+            "summary": "Retrieve a Task",
+            "parameters": [
+                "task_id:path",
+                "fields:query"
+            ],
+            "deprecated": false,
+            "spec_line": 13610
+        },
+        {
+            "operationId": "getTaskCustomFieldGroup",
+            "method": "GET",
+            "path": "/rest/v2/tasks/model/customFields/groups/{group_id}",
+            "tag": "Task",
+            "summary": "Retrieve a Task Custom Field Group",
+            "parameters": [
+                "group_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 14238
+        },
+        {
+            "operationId": "getTaskCustomFieldTab",
+            "method": "GET",
+            "path": "/rest/v2/tasks/model/customFields/tabs/{tab_id}",
+            "tag": "Task",
+            "summary": "Retrieve a Task Custom Field Tab",
+            "parameters": [
+                "tab_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 14016
+        },
+        {
+            "operationId": "getUserById",
+            "method": "GET",
+            "path": "/rest/v2/users/{user_id}",
+            "tag": "Users",
+            "summary": "Get User",
+            "parameters": [
+                "user_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 13448
+        },
+        {
+            "operationId": "getUserGroup",
+            "method": "GET",
+            "path": "/rest/v2/userGroups/{user_group_id}",
+            "tag": "User Groups",
+            "summary": "Retrieve a User Group",
+            "parameters": [
+                "user_group_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 26232
+        },
+        {
+            "operationId": "getUserInfo",
+            "method": "GET",
+            "path": "/rest/v2/oauth/connect/userinfo",
+            "tag": "Users",
+            "summary": "Retrieve User Info",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 28339
+        },
+        {
+            "operationId": "getUserSignature",
+            "method": "GET",
+            "path": "/rest/v2/users/{user_id}/signature",
+            "tag": "Users",
+            "summary": "Get User email signature",
+            "parameters": [
+                "user_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 26102
+        },
+        {
+            "operationId": "invoiceSubscription",
+            "method": "POST",
+            "path": "/rest/v2/subscriptions/{subscription_id}:invoice",
+            "tag": "Subscriptions",
+            "summary": "Invoice a Subscription",
+            "parameters": [
+                "subscription_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 1390
+        },
+        {
+            "operationId": "isApplicationEnabled",
+            "method": "GET",
+            "path": "/rest/v2/settings/applications:isEnabled",
+            "tag": "Settings",
+            "summary": "Get Application Status",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 27123
+        },
+        {
+            "operationId": "linkContacts",
+            "method": "POST",
+            "path": "/rest/v2/contacts:link",
+            "tag": "Contact",
+            "summary": "Link Contacts",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 9508
+        },
+        {
+            "operationId": "listAffiliate",
+            "method": "GET",
+            "path": "/rest/v2/affiliates",
+            "tag": "Affiliate",
+            "summary": "List Affiliates",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 11721
+        },
+        {
+            "operationId": "listAffiliateCommissionPrograms",
+            "method": "GET",
+            "path": "/rest/v2/affiliates/commissionPrograms",
+            "tag": "Affiliate",
+            "summary": "List Affiliate Commission Programs",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 12579
+        },
+        {
+            "operationId": "listAffiliateCustomFieldGroups",
+            "method": "GET",
+            "path": "/rest/v2/affiliates/model/customFields/groups",
+            "tag": "Affiliate",
+            "summary": "List Affiliate Custom Field Groups",
+            "parameters": [
+                "tab_id:query"
+            ],
+            "deprecated": false,
+            "spec_line": 12441
+        },
+        {
+            "operationId": "listAffiliateCustomFieldTabs",
+            "method": "GET",
+            "path": "/rest/v2/affiliates/model/customFields/tabs",
+            "tag": "Affiliate",
+            "summary": "List Affiliate Custom Field Tabs",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 12311
+        },
+        {
+            "operationId": "listAffiliateLinks",
+            "method": "GET",
+            "path": "/rest/v2/affiliates/redirects",
+            "tag": "Affiliate",
+            "summary": "List Affiliate Links",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 12073
+        },
+        {
+            "operationId": "listAffiliatePayments",
+            "method": "GET",
+            "path": "/rest/v2/affiliates/{affiliate_id}/payments",
+            "tag": "Affiliate",
+            "summary": "List Affiliate Payments",
+            "parameters": [
+                "affiliate_id:path",
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 31358
+        },
+        {
+            "operationId": "listAllAutomationIds",
+            "method": "GET",
+            "path": "/rest/v2/automations/ids",
+            "tag": "Automation",
+            "summary": "List Automations Ids",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 31005
+        },
+        {
+            "operationId": "listAllNotes",
+            "method": "GET",
+            "path": "/rest/v2/notes",
+            "tag": "Note",
+            "summary": "List All Notes",
+            "parameters": [
+                "filter:query",
+                "page_token:query",
+                "order_by:query",
+                "page_size:query",
+                "fields:query"
+            ],
+            "deprecated": false,
+            "spec_line": 28401
+        },
+        {
+            "operationId": "listAppointments",
+            "method": "GET",
+            "path": "/rest/v2/taskAppointments",
+            "tag": "Task Appointments",
+            "summary": "List Task Appointments",
+            "parameters": [
+                "filter:query",
+                "page_token:query",
+                "order_by:query",
+                "page_size:query"
+            ],
+            "deprecated": false,
+            "spec_line": 26363
+        },
+        {
+            "operationId": "listAssignedProducts",
+            "method": "GET",
+            "path": "/rest/v2/productCategories/assignedProducts",
+            "tag": "Product Categories",
+            "summary": "List Assigned Products to Categories",
+            "parameters": [
+                "filter:query",
+                "page_token:query",
+                "order_by:query",
+                "page_size:query"
+            ],
+            "deprecated": false,
+            "spec_line": 27831
+        },
+        {
+            "operationId": "listAutomations",
+            "method": "GET",
+            "path": "/rest/v2/automations",
+            "tag": "Automation",
+            "summary": "List Automations",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 30747
+        },
+        {
+            "operationId": "listCampaigns",
+            "method": "GET",
+            "path": "/rest/v2/campaigns",
+            "tag": "Campaign",
+            "summary": "List Campaigns",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 30431
+        },
+        {
+            "operationId": "listCategories",
+            "method": "GET",
+            "path": "/rest/v2/automationCategory",
+            "tag": "AutomationCategory",
+            "summary": "List automation categories",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 11525
+        },
+        {
+            "operationId": "listCategoryDiscounts",
+            "method": "GET",
+            "path": "/rest/v2/discounts/productCategories",
+            "tag": "Category Discounts",
+            "summary": "List Category Discounts",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 8308
+        },
+        {
+            "operationId": "listCommissionProgramResources",
+            "method": "GET",
+            "path": "/rest/v2/affiliates/commissionPrograms/{commission_program_id}/resources",
+            "tag": "Affiliate",
+            "summary": "Retrieve Commission Program Resources",
+            "parameters": [
+                "commission_program_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 31713
+        },
+        {
+            "operationId": "listCompanies",
+            "method": "GET",
+            "path": "/rest/v2/companies",
+            "tag": "Company",
+            "summary": "List Companies",
+            "parameters": [
+                "fields:query",
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 10392
+        },
+        {
+            "operationId": "listCompaniesForTagId",
+            "method": "GET",
+            "path": "/rest/v2/tags/{tag_id}/companies",
+            "tag": "Tags",
+            "summary": "List Tagged Companies",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query",
+                "tag_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 26706
+        },
+        {
+            "operationId": "listCompanyCustomFieldGroups",
+            "method": "GET",
+            "path": "/rest/v2/companies/model/customFields/groups",
+            "tag": "Company",
+            "summary": "List Company Custom Field Groups",
+            "parameters": [
+                "tab_id:query"
+            ],
+            "deprecated": false,
+            "spec_line": 10949
+        },
+        {
+            "operationId": "listCompanyCustomFieldTabs",
+            "method": "GET",
+            "path": "/rest/v2/companies/model/customFields/tabs",
+            "tag": "Company",
+            "summary": "List Company Custom Field Tabs",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 10819
+        },
+        {
+            "operationId": "listContactCustomFieldGroups",
+            "method": "GET",
+            "path": "/rest/v2/contacts/model/customFields/groups",
+            "tag": "Contact",
+            "summary": "List Contact Custom Field Groups",
+            "parameters": [
+                "tab_id:query"
+            ],
+            "deprecated": false,
+            "spec_line": 10082
+        },
+        {
+            "operationId": "listContactCustomFieldTabs",
+            "method": "GET",
+            "path": "/rest/v2/contacts/model/customFields/tabs",
+            "tag": "Contact",
+            "summary": "List Contact Custom Field Tabs",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 9952
+        },
+        {
+            "operationId": "listContactLinkTypes",
+            "method": "GET",
+            "path": "/rest/v2/contacts/links/types",
+            "tag": "Contact",
+            "summary": "List Contact Link types",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 10219
+        },
+        {
+            "operationId": "listContactLinks",
+            "method": "GET",
+            "path": "/rest/v2/contacts/{contact_id}/links",
+            "tag": "Contact",
+            "summary": "List Linked Contacts",
+            "parameters": [
+                "contact_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 29932
+        },
+        {
+            "operationId": "listContacts",
+            "method": "GET",
+            "path": "/rest/v2/contacts",
+            "tag": "Contact",
+            "summary": "List Contacts",
+            "parameters": [
+                "fields:query",
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 9076
+        },
+        {
+            "operationId": "listContactsAcrossTags",
+            "method": "GET",
+            "path": "/rest/v2/tags/-/contacts",
+            "tag": "Tags",
+            "summary": "List Tag's Contacts",
+            "parameters": [
+                "filter:query",
+                "page_token:query",
+                "order_by:query",
+                "page_size:query"
+            ],
+            "deprecated": false,
+            "spec_line": 26833
+        },
+        {
+            "operationId": "listContactsWithTagId",
+            "method": "GET",
+            "path": "/rest/v2/tags/{tag_id}/contacts",
+            "tag": "Tags",
+            "summary": "List Tagged Contacts",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query",
+                "tag_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 26492
+        },
+        {
+            "operationId": "listCountries",
+            "method": "GET",
+            "path": "/rest/v2/locales/countries",
+            "tag": "Locale",
+            "summary": "List Countries",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 28812
+        },
+        {
+            "operationId": "listEmailAddressStatuses",
+            "method": "GET",
+            "path": "/rest/v2/emailAddresses",
+            "tag": "Email Address",
+            "summary": "List Email Address Statuses",
+            "parameters": [
+                "filter:query",
+                "page_token:query",
+                "order_by:query",
+                "page_size:query"
+            ],
+            "deprecated": false,
+            "spec_line": 29581
+        },
+        {
+            "operationId": "listEmailTemplates",
+            "method": "GET",
+            "path": "/rest/v2/emails/templates",
+            "tag": "Email",
+            "summary": "List email templates",
+            "parameters": [
+                "filter:query",
+                "page_token:query",
+                "order_by:query",
+                "page_size:query"
+            ],
+            "deprecated": false,
+            "spec_line": 29416
+        },
+        {
+            "operationId": "listEmails",
+            "method": "GET",
+            "path": "/rest/v2/emails",
+            "tag": "Email",
+            "summary": "List Emails",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 7365
+        },
+        {
+            "operationId": "listExpensesIncurredFromLeadSourceRecurringExpense",
+            "method": "GET",
+            "path": "/rest/v2/leadSources/{lead_source_id}/recurringExpenses/{lead_source_recurring_expense_id}/expenses",
+            "tag": "Lead Source Recurring Expenses",
+            "summary": "Retrieves a list of expenses incurred from a recurring expense",
+            "parameters": [
+                "filter:query",
+                "lead_source_id:path",
+                "lead_source_recurring_expense_id:path",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 29088
+        },
+        {
+            "operationId": "listFiles",
+            "method": "GET",
+            "path": "/rest/v2/files",
+            "tag": "Files",
+            "summary": "List all files",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 6928
+        },
+        {
+            "operationId": "listFreeTrialDiscounts",
+            "method": "GET",
+            "path": "/rest/v2/discounts/freeTrials",
+            "tag": "Free Trial Discounts",
+            "summary": "List all Subscription Free Trial Discounts",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 8822
+        },
+        {
+            "operationId": "listIntegrationsWordPressOptInOptions",
+            "method": "GET",
+            "path": "/rest/v2/integrations/wordpress/options",
+            "tag": "Integrations",
+            "summary": "List WordPress Opt-In Options",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 6725
+        },
+        {
+            "operationId": "listLeadSourceCategories",
+            "method": "GET",
+            "path": "/rest/v2/leadSourceCategories",
+            "tag": "Lead Source Categories",
+            "summary": "List Lead Source Categories",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 6541
+        },
+        {
+            "operationId": "listLeadSourceExpenses",
+            "method": "GET",
+            "path": "/rest/v2/leadSources/{lead_source_id}/expenses",
+            "tag": "Lead Source Expenses",
+            "summary": "List Lead Source Expenses",
+            "parameters": [
+                "filter:query",
+                "lead_source_id:path",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 6344
+        },
+        {
+            "operationId": "listLeadSourceRecurringExpenses",
+            "method": "GET",
+            "path": "/rest/v2/leadSources/{lead_source_id}/recurringExpenses",
+            "tag": "Lead Source Recurring Expenses",
+            "summary": "Retrieves a list of lead source recurring expenses",
+            "parameters": [
+                "filter:query",
+                "lead_source_id:path",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 6143
+        },
+        {
+            "operationId": "listLeadSources",
+            "method": "GET",
+            "path": "/rest/v2/leadSources",
+            "tag": "Lead Sources",
+            "summary": "List Lead Sources",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 5941
+        },
+        {
+            "operationId": "listMerchants",
+            "method": "GET",
+            "path": "/rest/v2/merchants",
+            "tag": "Merchants",
+            "summary": "List Merchant accounts",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 28703
+        },
+        {
+            "operationId": "listNoteCustomFieldGroups",
+            "method": "GET",
+            "path": "/rest/v2/notes/model/customFields/groups",
+            "tag": "Note",
+            "summary": "List Note Custom Field Groups",
+            "parameters": [
+                "tab_id:query"
+            ],
+            "deprecated": false,
+            "spec_line": 5803
+        },
+        {
+            "operationId": "listNoteCustomFieldTabs",
+            "method": "GET",
+            "path": "/rest/v2/notes/model/customFields/tabs",
+            "tag": "Note",
+            "summary": "List Note Custom Field Tabs",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 5671
+        },
+        {
+            "operationId": "listNoteTemplates",
+            "method": "GET",
+            "path": "/rest/v2/notes/templates",
+            "tag": "Note",
+            "summary": "Retrieve Note Templates",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 28549
+        },
+        {
+            "operationId": "listNotes",
+            "method": "GET",
+            "path": "/rest/v2/contacts/{contact_id}/notes",
+            "tag": "Note",
+            "summary": "List Notes",
+            "parameters": [
+                "contact_id:path",
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query",
+                "fields:query"
+            ],
+            "deprecated": false,
+            "spec_line": 9647
+        },
+        {
+            "operationId": "listOpportunities",
+            "method": "GET",
+            "path": "/rest/v2/opportunities",
+            "tag": "Opportunity",
+            "summary": "List Opportunities",
+            "parameters": [
+                "fields:query",
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 4854
+        },
+        {
+            "operationId": "listOpportunityCustomFieldGroups",
+            "method": "GET",
+            "path": "/rest/v2/opportunities/model/customFields/groups",
+            "tag": "Opportunity",
+            "summary": "List Opportunity Custom Field Groups",
+            "parameters": [
+                "tab_id:query"
+            ],
+            "deprecated": false,
+            "spec_line": 5462
+        },
+        {
+            "operationId": "listOpportunityCustomFieldTabs",
+            "method": "GET",
+            "path": "/rest/v2/opportunities/model/customFields/tabs",
+            "tag": "Opportunity",
+            "summary": "List Opportunity Custom Field Tabs",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 5332
+        },
+        {
+            "operationId": "listOpportunityStageMoves",
+            "method": "GET",
+            "path": "/rest/v2/opportunities/stageMoves",
+            "tag": "Opportunity",
+            "summary": "List Opportunity Stage Moves",
+            "parameters": [
+                "filter:query",
+                "page_token:query",
+                "order_by:query",
+                "page_size:query"
+            ],
+            "deprecated": false,
+            "spec_line": 28107
+        },
+        {
+            "operationId": "listOpportunityStages",
+            "method": "GET",
+            "path": "/rest/v2/opportunities/stages",
+            "tag": "Opportunity",
+            "summary": "List of Opportunity Stages",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 5094
+        },
+        {
+            "operationId": "listOrderCustomFieldGroups",
+            "method": "GET",
+            "path": "/rest/v2/orders/model/customFields/groups",
+            "tag": "Orders",
+            "summary": "List Order Custom Field Groups",
+            "parameters": [
+                "tab_id:query"
+            ],
+            "deprecated": false,
+            "spec_line": 4717
+        },
+        {
+            "operationId": "listOrderCustomFieldTabs",
+            "method": "GET",
+            "path": "/rest/v2/orders/model/customFields/tabs",
+            "tag": "Orders",
+            "summary": "List Order Custom Field Tabs",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 4587
+        },
+        {
+            "operationId": "listOrderPayments",
+            "method": "GET",
+            "path": "/rest/v2/orders/{order_id}/payments",
+            "tag": "Orders",
+            "summary": "Retrieve Order Payments",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "order_id:path",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 4170
+        },
+        {
+            "operationId": "listOrderTotalDiscounts",
+            "method": "GET",
+            "path": "/rest/v2/discounts/orderTotals",
+            "tag": "Order Total Discounts",
+            "summary": "List all Order Total Discounts",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 8565
+        },
+        {
+            "operationId": "listOrders",
+            "method": "GET",
+            "path": "/rest/v2/orders",
+            "tag": "Orders",
+            "summary": "List orders",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 3732
+        },
+        {
+            "operationId": "listPaginatedUsers",
+            "method": "GET",
+            "path": "/rest/v2/users",
+            "tag": "Users",
+            "summary": "List Users",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 25990
+        },
+        {
+            "operationId": "listPaymentMethods",
+            "method": "GET",
+            "path": "/rest/v2/paymentMethods",
+            "tag": "Payment Methods",
+            "summary": "List of Payment Methods",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 27932
+        },
+        {
+            "operationId": "listPaymentMethods_1",
+            "method": "GET",
+            "path": "/rest/v2/contacts/{contact_id}/paymentMethods",
+            "tag": "Payment Methods",
+            "summary": "List of Contact Payment Methods",
+            "parameters": [
+                "contact_id:path",
+                "filter:query",
+                "page_token:query",
+                "order_by:query",
+                "page_size:query"
+            ],
+            "deprecated": false,
+            "spec_line": 29821
+        },
+        {
+            "operationId": "listPayments",
+            "method": "GET",
+            "path": "/rest/v2/sales/payments",
+            "tag": "Sales",
+            "summary": "List Payments",
+            "parameters": [
+                "filter:query",
+                "page_token:query",
+                "order_by:query",
+                "page_size:query"
+            ],
+            "deprecated": false,
+            "spec_line": 27387
+        },
+        {
+            "operationId": "listProductCategories",
+            "method": "GET",
+            "path": "/rest/v2/productCategories",
+            "tag": "Product Categories",
+            "summary": "List all Product Categories",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 3267
+        },
+        {
+            "operationId": "listProductDiscounts",
+            "method": "GET",
+            "path": "/rest/v2/discounts/products",
+            "tag": "Product Discounts",
+            "summary": "List all Product Discounts",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 8051
+        },
+        {
+            "operationId": "listProductInterestBundles",
+            "method": "GET",
+            "path": "/rest/v2/productInterestBundles",
+            "tag": "Product Interest Bundles",
+            "summary": "List Product Interest Bundles",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 3026
+        },
+        {
+            "operationId": "listProductOptions",
+            "method": "GET",
+            "path": "/rest/v2/products/{product_id}/options",
+            "tag": "Products",
+            "summary": "List Product Options",
+            "parameters": [
+                "product_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 2650
+        },
+        {
+            "operationId": "listProducts",
+            "method": "GET",
+            "path": "/rest/v2/products",
+            "tag": "Products",
+            "summary": "List Products",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 2195
+        },
+        {
+            "operationId": "listProvincesForCountry",
+            "method": "GET",
+            "path": "/rest/v2/locales/countries/{country_code}/provinces",
+            "tag": "Locale",
+            "summary": "List a Country's Provinces",
+            "parameters": [
+                "country_code:path"
+            ],
+            "deprecated": false,
+            "spec_line": 28944
+        },
+        {
+            "operationId": "listReferrals",
+            "method": "GET",
+            "path": "/rest/v2/referrals",
+            "tag": "Referral",
+            "summary": "List Referrals",
+            "parameters": [
+                "filter:query",
+                "page_token:query",
+                "order_by:query",
+                "page_size:query"
+            ],
+            "deprecated": false,
+            "spec_line": 2006
+        },
+        {
+            "operationId": "listReports",
+            "method": "GET",
+            "path": "/rest/v2/reporting/reports",
+            "tag": "Reporting",
+            "summary": "List Reports",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 27507
+        },
+        {
+            "operationId": "listShippingDiscounts",
+            "method": "GET",
+            "path": "/rest/v2/discounts/shipping",
+            "tag": "Shipping Discounts",
+            "summary": "List all Shipping Discounts",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 7800
+        },
+        {
+            "operationId": "listShippingMethods",
+            "method": "GET",
+            "path": "/rest/v2/shipping",
+            "tag": "Shipping",
+            "summary": "List Shipping methods",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 26999
+        },
+        {
+            "operationId": "listSubscriptionCustomFieldGroups",
+            "method": "GET",
+            "path": "/rest/v2/subscriptions/model/customFields/groups",
+            "tag": "Subscriptions",
+            "summary": "List Subscription Custom Field Groups",
+            "parameters": [
+                "tab_id:query"
+            ],
+            "deprecated": false,
+            "spec_line": 1728
+        },
+        {
+            "operationId": "listSubscriptionCustomFieldTabs",
+            "method": "GET",
+            "path": "/rest/v2/subscriptions/model/customFields/tabs",
+            "tag": "Subscriptions",
+            "summary": "List Subscription Custom Field Tabs",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 1598
+        },
+        {
+            "operationId": "listSubscriptionPlans",
+            "method": "GET",
+            "path": "/rest/v2/products/{product_id}/subscriptions",
+            "tag": "Subscription Plans",
+            "summary": "List Subscription Plans",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query",
+                "product_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 2462
+        },
+        {
+            "operationId": "listSubscriptions",
+            "method": "GET",
+            "path": "/rest/v2/subscriptions",
+            "tag": "Subscriptions",
+            "summary": "List Subscriptions",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 1180
+        },
+        {
+            "operationId": "listSummaries",
+            "method": "GET",
+            "path": "/rest/v2/affiliates/summaries",
+            "tag": "Affiliate",
+            "summary": "List Affiliate Summaries",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 31539
+        },
+        {
+            "operationId": "listTagCategories",
+            "method": "GET",
+            "path": "/rest/v2/tags/categories",
+            "tag": "Tags",
+            "summary": "List Tag Categories",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 999
+        },
+        {
+            "operationId": "listTags",
+            "method": "GET",
+            "path": "/rest/v2/tags",
+            "tag": "Tags",
+            "summary": "List Tags",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 665
+        },
+        {
+            "operationId": "listTagsAcrossContacts",
+            "method": "GET",
+            "path": "/rest/v2/contacts/-/tags",
+            "tag": "Contact",
+            "summary": "List Contact's Tags",
+            "parameters": [
+                "filter:query",
+                "page_token:query",
+                "order_by:query",
+                "page_size:query"
+            ],
+            "deprecated": false,
+            "spec_line": 30140
+        },
+        {
+            "operationId": "listTagsForCompany",
+            "method": "GET",
+            "path": "/rest/v2/companies/{company_id}/tags",
+            "tag": "Company",
+            "summary": "List Applied Tags",
+            "parameters": [
+                "company_id:path",
+                "filter:query",
+                "page_token:query",
+                "order_by:query",
+                "page_size:query"
+            ],
+            "deprecated": false,
+            "spec_line": 30244
+        },
+        {
+            "operationId": "listTagsForContact",
+            "method": "GET",
+            "path": "/rest/v2/contacts/{contact_id}/tags",
+            "tag": "Contact",
+            "summary": "List Applied Tags",
+            "parameters": [
+                "contact_id:path",
+                "filter:query",
+                "page_token:query",
+                "order_by:query",
+                "page_size:query"
+            ],
+            "deprecated": false,
+            "spec_line": 29697
+        },
+        {
+            "operationId": "listTaskCustomFieldGroups",
+            "method": "GET",
+            "path": "/rest/v2/tasks/model/customFields/groups",
+            "tag": "Task",
+            "summary": "List Task Custom Field Groups",
+            "parameters": [
+                "tab_id:query"
+            ],
+            "deprecated": false,
+            "spec_line": 525
+        },
+        {
+            "operationId": "listTaskCustomFieldTabs",
+            "method": "GET",
+            "path": "/rest/v2/tasks/model/customFields/tabs",
+            "tag": "Task",
+            "summary": "List Task Custom Field Tabs",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 393
+        },
+        {
+            "operationId": "listTasks",
+            "method": "GET",
+            "path": "/rest/v2/tasks",
+            "tag": "Task",
+            "summary": "List Tasks",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query",
+                "fields:query"
+            ],
+            "deprecated": false,
+            "spec_line": 97
+        },
+        {
+            "operationId": "listTransactions",
+            "method": "GET",
+            "path": "/rest/v2/sales/transactions",
+            "tag": "Sales",
+            "summary": "List Transactions",
+            "parameters": [
+                "filter:query",
+                "page_token:query",
+                "order_by:query",
+                "page_size:query"
+            ],
+            "deprecated": false,
+            "spec_line": 27271
+        },
+        {
+            "operationId": "listUserGroups",
+            "method": "GET",
+            "path": "/rest/v2/userGroups",
+            "tag": "User Groups",
+            "summary": "List User Groups",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 26170
+        },
+        {
+            "operationId": "listWebforms",
+            "method": "GET",
+            "path": "/rest/v2/webforms",
+            "tag": "Webforms",
+            "summary": "List Webforms with filter",
+            "parameters": [
+                "filter:query",
+                "order_by:query",
+                "page_size:query",
+                "page_token:query"
+            ],
+            "deprecated": false,
+            "spec_line": 25808
+        },
+        {
+            "operationId": "mergeContacts",
+            "method": "POST",
+            "path": "/rest/v2/contacts:merge",
+            "tag": "Contact",
+            "summary": "Merge two Contacts",
+            "parameters": [
+                "fields:query"
+            ],
+            "deprecated": false,
+            "spec_line": 9425
+        },
+        {
+            "operationId": "patchCategory",
+            "method": "PATCH",
+            "path": "/rest/v2/automationCategory/{id}",
+            "tag": "AutomationCategory",
+            "summary": "Update automation category",
+            "parameters": [
+                "id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 24340
+        },
+        {
+            "operationId": "removeAffiliateFromProgram",
+            "method": "POST",
+            "path": "/rest/v2/affiliates/{id}:removeFromProgram",
+            "tag": "Affiliate",
+            "summary": "Remove an Affiliate from a Commission Program",
+            "parameters": [
+                "id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 11933
+        },
+        {
+            "operationId": "removeContactsFromCampaignSequence",
+            "method": "POST",
+            "path": "/rest/v2/campaigns/{campaign_id}/sequences/{sequence_id}:removeContacts",
+            "tag": "Campaign",
+            "summary": "Remove Contacts from Campaign Sequence",
+            "parameters": [
+                "campaign_id:path",
+                "sequence_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 11088
+        },
+        {
+            "operationId": "removeProductCommissionFromCommissions",
+            "method": "POST",
+            "path": "/rest/v2/affiliates/commissionPrograms/{commission_id}:removeProductCommission",
+            "tag": "Affiliate",
+            "summary": "Remove a Product from a Commission Program",
+            "parameters": [
+                "commission_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 12818
+        },
+        {
+            "operationId": "removeProductInterest",
+            "method": "DELETE",
+            "path": "/rest/v2/productInterestBundles/{id}/interests/{interest_id}",
+            "tag": "Product Interest Bundles",
+            "summary": "Delete a Product Interest from an existing Bundle",
+            "parameters": [
+                "id:path",
+                "interest_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 16782
+        },
+        {
+            "operationId": "removeSubscriptionPlanCommissionFromCommissions",
+            "method": "POST",
+            "path": "/rest/v2/affiliates/commissionPrograms/{commission_id}:removeSubscriptionCommission",
+            "tag": "Affiliate",
+            "summary": "Remove a Subscription from a Commission Program",
+            "parameters": [
+                "commission_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 12748
+        },
+        {
+            "operationId": "removeTagFromCompany",
+            "method": "DELETE",
+            "path": "/rest/v2/companies/{company_id}/tags/{tag_id}",
+            "tag": "Company",
+            "summary": "Remove Tag",
+            "parameters": [
+                "company_id:path",
+                "tag_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 10681
+        },
+        {
+            "operationId": "removeTags",
+            "method": "POST",
+            "path": "/rest/v2/tags/{tag_id}/contacts:removeTags",
+            "tag": "Tags",
+            "summary": "Remove Tags",
+            "parameters": [
+                "tag_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 853
+        },
+        {
+            "operationId": "retrieveCompanyCustomFieldModel",
+            "method": "GET",
+            "path": "/rest/v2/companies/model",
+            "tag": "Company",
+            "summary": "Retrieve Company Custom Field Model",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 30369
+        },
+        {
+            "operationId": "retrieveContactModel",
+            "method": "GET",
+            "path": "/rest/v2/contacts/model",
+            "tag": "Contact",
+            "summary": "Retrieve Contact Model",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 30068
+        },
+        {
+            "operationId": "retrieveNoteModel",
+            "method": "GET",
+            "path": "/rest/v2/notes/model",
+            "tag": "Note",
+            "summary": "Retrieve Note Model",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 28641
+        },
+        {
+            "operationId": "retrieveOpportunityCustomFieldModel",
+            "method": "GET",
+            "path": "/rest/v2/opportunities/model",
+            "tag": "Opportunity",
+            "summary": "Retrieve Opportunity Custom Field Model",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 28276
+        },
+        {
+            "operationId": "retrieveOrderCustomFieldModel",
+            "method": "GET",
+            "path": "/rest/v2/orders/model",
+            "tag": "Orders",
+            "summary": "Retrieve Order Custom Field Model",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 28045
+        },
+        {
+            "operationId": "retrieveReport",
+            "method": "GET",
+            "path": "/rest/v2/reporting/reports/{report_id}",
+            "tag": "Reporting",
+            "summary": "Retrieve Report",
+            "parameters": [
+                "report_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 27619
+        },
+        {
+            "operationId": "retrieveReportModel",
+            "method": "GET",
+            "path": "/rest/v2/reporting/reports/{report_id}/model",
+            "tag": "Reporting",
+            "summary": "Retrieve Report Model",
+            "parameters": [
+                "report_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 27691
+        },
+        {
+            "operationId": "retrieveSubscriptionCustomFieldModel",
+            "method": "GET",
+            "path": "/rest/v2/subscriptions/model",
+            "tag": "Subscriptions",
+            "summary": "Retrieve Subscription Custom Field Model",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 26937
+        },
+        {
+            "operationId": "retrieveTaskModel",
+            "method": "GET",
+            "path": "/rest/v2/tasks/model",
+            "tag": "Task",
+            "summary": "Retrieve Task Model",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 26301
+        },
+        {
+            "operationId": "runReport",
+            "method": "POST",
+            "path": "/rest/v2/reporting/reports/{report_id}:run",
+            "tag": "Reporting",
+            "summary": "Run a Report",
+            "parameters": [
+                "report_id:path",
+                "runReportRequest:query"
+            ],
+            "deprecated": false,
+            "spec_line": 1931
+        },
+        {
+            "operationId": "sendEmail",
+            "method": "POST",
+            "path": "/rest/v2/emails:send",
+            "tag": "Email",
+            "summary": "Send an Email",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 7535
+        },
+        {
+            "operationId": "sendEmailTemplate",
+            "method": "POST",
+            "path": "/rest/v2/emails/templates:send",
+            "tag": "Email",
+            "summary": "Send an email based on a template",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 7736
+        },
+        {
+            "operationId": "setMerchantGatewayAsDefault",
+            "method": "POST",
+            "path": "/rest/v2/sales/merchants/{id}:setDefault",
+            "tag": "Sales",
+            "summary": "Set default Merchant Account",
+            "parameters": [
+                "id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 1866
+        },
+        {
+            "operationId": "unlinkContacts",
+            "method": "POST",
+            "path": "/rest/v2/contacts:unlink",
+            "tag": "Contact",
+            "summary": "Delete Link between two Contacts",
+            "parameters": [],
+            "deprecated": false,
+            "spec_line": 9360
+        },
+        {
+            "operationId": "unpublishAutomation",
+            "method": "PUT",
+            "path": "/rest/v2/automations/{automation_id}/unpublish",
+            "tag": "Automation",
+            "summary": "Unpublish an Automation",
+            "parameters": [
+                "automation_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 26
+        },
+        {
+            "operationId": "updateAffiliate",
+            "method": "PATCH",
+            "path": "/rest/v2/affiliates/{id}",
+            "tag": "Affiliate",
+            "summary": "Update an Affiliate",
+            "parameters": [
+                "id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 24544
+        },
+        {
+            "operationId": "updateAffiliateCustomField",
+            "method": "PATCH",
+            "path": "/rest/v2/affiliates/model/customFields/{custom_field_id}",
+            "tag": "Affiliate",
+            "summary": "Update a Custom Field",
+            "parameters": [
+                "custom_field_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 24907
+        },
+        {
+            "operationId": "updateAffiliateCustomFieldGroup",
+            "method": "PATCH",
+            "path": "/rest/v2/affiliates/model/customFields/groups/{group_id}",
+            "tag": "Affiliate",
+            "summary": "Update an Affiliate Custom Field Group",
+            "parameters": [
+                "group_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 25347
+        },
+        {
+            "operationId": "updateAffiliateCustomFieldTab",
+            "method": "PATCH",
+            "path": "/rest/v2/affiliates/model/customFields/tabs/{tab_id}",
+            "tag": "Affiliate",
+            "summary": "Update an Affiliate Custom Field Tab",
+            "parameters": [
+                "tab_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 25128
+        },
+        {
+            "operationId": "updateBusinessProfile",
+            "method": "PATCH",
+            "path": "/rest/v2/businessProfile",
+            "tag": "Business Profile",
+            "summary": "Update Business Profile",
+            "parameters": [
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 24251
+        },
+        {
+            "operationId": "updateCategoryDiscount",
+            "method": "PATCH",
+            "path": "/rest/v2/discounts/productCategories/{discount_id}",
+            "tag": "Category Discounts",
+            "summary": "Update a Category Discount",
+            "parameters": [
+                "discount_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 21676
+        },
+        {
+            "operationId": "updateCommissionProgram",
+            "method": "PATCH",
+            "path": "/rest/v2/affiliates/commissionPrograms/{commission_program_id}",
+            "tag": "Affiliate",
+            "summary": "Update an Affiliate Commission Program",
+            "parameters": [
+                "commission_program_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 25564
+        },
+        {
+            "operationId": "updateCommissionProgramResource",
+            "method": "PATCH",
+            "path": "/rest/v2/affiliates/commissionPrograms/resources/{resource_id}",
+            "tag": "Affiliate",
+            "summary": "Update Commission Program Resource",
+            "parameters": [
+                "resource_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 25715
+        },
+        {
+            "operationId": "updateCompany",
+            "method": "PATCH",
+            "path": "/rest/v2/companies/{company_id}",
+            "tag": "Company",
+            "summary": "Update a Company",
+            "parameters": [
+                "company_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 23483
+        },
+        {
+            "operationId": "updateCompanyCustomField",
+            "method": "PATCH",
+            "path": "/rest/v2/companies/model/customFields/{custom_field_id}",
+            "tag": "Company",
+            "summary": "Update a Company Custom Field",
+            "parameters": [
+                "custom_field_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 23663
+        },
+        {
+            "operationId": "updateCompanyCustomFieldGroup",
+            "method": "PATCH",
+            "path": "/rest/v2/companies/model/customFields/groups/{group_id}",
+            "tag": "Company",
+            "summary": "Update a Company Custom Field Group",
+            "parameters": [
+                "group_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 24103
+        },
+        {
+            "operationId": "updateCompanyCustomFieldTab",
+            "method": "PATCH",
+            "path": "/rest/v2/companies/model/customFields/tabs/{tab_id}",
+            "tag": "Company",
+            "summary": "Update a Company Custom Field Tab",
+            "parameters": [
+                "tab_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 23884
+        },
+        {
+            "operationId": "updateContact",
+            "method": "PATCH",
+            "path": "/rest/v2/contacts/{contact_id}",
+            "tag": "Contact",
+            "summary": "Update a Contact",
+            "parameters": [
+                "contact_id:path",
+                "update_mask:query",
+                "fields:query"
+            ],
+            "deprecated": false,
+            "spec_line": 22354
+        },
+        {
+            "operationId": "updateContactCustomFieldGroup",
+            "method": "PATCH",
+            "path": "/rest/v2/contacts/model/customFields/groups/{group_id}",
+            "tag": "Contact",
+            "summary": "Update a Contact Custom Field Group",
+            "parameters": [
+                "group_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 23102
+        },
+        {
+            "operationId": "updateContactCustomFieldTab",
+            "method": "PATCH",
+            "path": "/rest/v2/contacts/model/customFields/tabs/{tab_id}",
+            "tag": "Contact",
+            "summary": "Update a Contact Custom Field Tab",
+            "parameters": [
+                "tab_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 22883
+        },
+        {
+            "operationId": "updateContactLinkType",
+            "method": "PATCH",
+            "path": "/rest/v2/contacts/links/types/{link_type_id}",
+            "tag": "Contact",
+            "summary": "Update a Contact Link type",
+            "parameters": [
+                "link_type_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 23256
+        },
+        {
+            "operationId": "updateDefaultCommissionProgram",
+            "method": "PATCH",
+            "path": "/rest/v2/affiliates/commissionPrograms/defaultCommissionPrograms/{commission_program_id}",
+            "tag": "Affiliate",
+            "summary": "Update a Default Commission Program",
+            "parameters": [
+                "commission_program_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 13357
+        },
+        {
+            "operationId": "updateEmailAddressOptStatus",
+            "method": "PATCH",
+            "path": "/rest/v2/emailAddresses/{email}/status",
+            "tag": "Email Address",
+            "summary": "Update an Email Address opt-in status",
+            "parameters": [
+                "email:path"
+            ],
+            "deprecated": false,
+            "spec_line": 21030
+        },
+        {
+            "operationId": "updateFile",
+            "method": "POST",
+            "path": "/rest/v2/files/{file_id}",
+            "tag": "Files",
+            "summary": "Update a file",
+            "parameters": [
+                "file_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 7204
+        },
+        {
+            "operationId": "updateFreeTrialDiscount",
+            "method": "PATCH",
+            "path": "/rest/v2/discounts/freeTrials/{discount_id}",
+            "tag": "Free Trial Discounts",
+            "summary": "Update a Subscription Free Trial Discount",
+            "parameters": [
+                "discount_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 22119
+        },
+        {
+            "operationId": "updateLeadSource",
+            "method": "PATCH",
+            "path": "/rest/v2/leadSources/{lead_source_id}",
+            "tag": "Lead Sources",
+            "summary": "Update a Lead Source",
+            "parameters": [
+                "lead_source_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 20147
+        },
+        {
+            "operationId": "updateLeadSourceCategory",
+            "method": "PATCH",
+            "path": "/rest/v2/leadSourceCategories/{lead_source_category_id}",
+            "tag": "Lead Source Categories",
+            "summary": "Update a Lead Source Category",
+            "parameters": [
+                "lead_source_category_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 20857
+        },
+        {
+            "operationId": "updateLeadSourceExpense",
+            "method": "PATCH",
+            "path": "/rest/v2/leadSources/{lead_source_id}/expenses/{lead_source_expense_id}",
+            "tag": "Lead Source Expenses",
+            "summary": "Update a Lead Source Expense",
+            "parameters": [
+                "lead_source_expense_id:path",
+                "lead_source_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 20629
+        },
+        {
+            "operationId": "updateLeadSourceRecurringExpense",
+            "method": "PATCH",
+            "path": "/rest/v2/leadSources/{lead_source_id}/recurringExpenses/{lead_source_recurring_expense_id}",
+            "tag": "Lead Source Recurring Expenses",
+            "summary": "Update a Lead Source Recurring Expense",
+            "parameters": [
+                "lead_source_id:path",
+                "lead_source_recurring_expense_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 20388
+        },
+        {
+            "operationId": "updateNote",
+            "method": "PATCH",
+            "path": "/rest/v2/contacts/{contact_id}/notes/{note_id}",
+            "tag": "Note",
+            "summary": "Update a Note",
+            "parameters": [
+                "contact_id:path",
+                "note_id:path",
+                "update_mask:query",
+                "fields:query"
+            ],
+            "deprecated": false,
+            "spec_line": 22643
+        },
+        {
+            "operationId": "updateNoteCustomFieldGroup",
+            "method": "PATCH",
+            "path": "/rest/v2/notes/model/customFields/groups/{group_id}",
+            "tag": "Note",
+            "summary": "Update a Note Custom Field Group",
+            "parameters": [
+                "group_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 19928
+        },
+        {
+            "operationId": "updateNoteCustomFieldTab",
+            "method": "PATCH",
+            "path": "/rest/v2/notes/model/customFields/tabs/{tab_id}",
+            "tag": "Note",
+            "summary": "Update a Note Custom Field Tab",
+            "parameters": [
+                "tab_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 19706
+        },
+        {
+            "operationId": "updateNotesCustomField",
+            "method": "PATCH",
+            "path": "/rest/v2/notes/model/customFields/{custom_field_id}",
+            "tag": "Note",
+            "summary": "Update a Custom Field",
+            "parameters": [
+                "custom_field_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 19482
+        },
+        {
+            "operationId": "updateOpportunity",
+            "method": "PATCH",
+            "path": "/rest/v2/opportunities/{opportunity_id}",
+            "tag": "Opportunity",
+            "summary": "Update an opportunity",
+            "parameters": [
+                "opportunity_id:path",
+                "update_mask:query",
+                "fields:query"
+            ],
+            "deprecated": false,
+            "spec_line": 18484
+        },
+        {
+            "operationId": "updateOpportunityCustomField",
+            "method": "PATCH",
+            "path": "/rest/v2/opportunities/model/customFields/{custom_field_id}",
+            "tag": "Opportunity",
+            "summary": "Update a Opportunity's Custom Field",
+            "parameters": [
+                "custom_field_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 18889
+        },
+        {
+            "operationId": "updateOpportunityCustomFieldGroup",
+            "method": "PATCH",
+            "path": "/rest/v2/opportunities/model/customFields/groups/{group_id}",
+            "tag": "Opportunity",
+            "summary": "Update an Opportunity Custom Field Group",
+            "parameters": [
+                "group_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 19329
+        },
+        {
+            "operationId": "updateOpportunityCustomFieldTab",
+            "method": "PATCH",
+            "path": "/rest/v2/opportunities/model/customFields/tabs/{tab_id}",
+            "tag": "Opportunity",
+            "summary": "Update an Opportunity Custom Field Tab",
+            "parameters": [
+                "tab_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 19110
+        },
+        {
+            "operationId": "updateOpportunityStage",
+            "method": "PATCH",
+            "path": "/rest/v2/opportunities/stages/{stage_id}",
+            "tag": "Opportunity",
+            "summary": "Update an Opportunity Stage",
+            "parameters": [
+                "stage_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 18735
+        },
+        {
+            "operationId": "updateOrder",
+            "method": "PATCH",
+            "path": "/rest/v2/orders/{order_id}",
+            "tag": "Orders",
+            "summary": "Update an Order",
+            "parameters": [
+                "order_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 17294
+        },
+        {
+            "operationId": "updateOrderCustomField",
+            "method": "PATCH",
+            "path": "/rest/v2/orders/model/customFields/{custom_field_id}",
+            "tag": "Orders",
+            "summary": "Update an Order Custom Field",
+            "parameters": [
+                "custom_field_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 17804
+        },
+        {
+            "operationId": "updateOrderCustomFieldGroup",
+            "method": "PATCH",
+            "path": "/rest/v2/orders/model/customFields/groups/{group_id}",
+            "tag": "Orders",
+            "summary": "Update an Order Custom Field Group",
+            "parameters": [
+                "group_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 18244
+        },
+        {
+            "operationId": "updateOrderCustomFieldTab",
+            "method": "PATCH",
+            "path": "/rest/v2/orders/model/customFields/tabs/{tab_id}",
+            "tag": "Orders",
+            "summary": "Update an Order Custom Field Tab",
+            "parameters": [
+                "tab_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 18025
+        },
+        {
+            "operationId": "updateOrderItem",
+            "method": "PATCH",
+            "path": "/rest/v2/orders/{order_id}/items/{order_item_id}",
+            "tag": "Orders",
+            "summary": "Update an Order Item",
+            "parameters": [
+                "order_id:path",
+                "order_item_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 17638
+        },
+        {
+            "operationId": "updateOrderTotalDiscount",
+            "method": "PATCH",
+            "path": "/rest/v2/discounts/orderTotals/{discount_id}",
+            "tag": "Order Total Discounts",
+            "summary": "Update an Order Total Discount",
+            "parameters": [
+                "discount_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 21897
+        },
+        {
+            "operationId": "updatePayment",
+            "method": "PATCH",
+            "path": "/rest/v2/orders/{order_id}/payments/{payment_id}",
+            "tag": "Orders",
+            "summary": "Update a Payment",
+            "parameters": [
+                "order_id:path",
+                "payment_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 17399
+        },
+        {
+            "operationId": "updateProduct",
+            "method": "PATCH",
+            "path": "/rest/v2/products/{product_id}",
+            "tag": "Products",
+            "summary": "Update a Product",
+            "parameters": [
+                "product_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 15790
+        },
+        {
+            "operationId": "updateProductCategory",
+            "method": "PATCH",
+            "path": "/rest/v2/productCategories/{category_id}",
+            "tag": "Product Categories",
+            "summary": "Update a Product Category",
+            "parameters": [
+                "category_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 17074
+        },
+        {
+            "operationId": "updateProductCommissionProgram",
+            "method": "PATCH",
+            "path": "/rest/v2/affiliates/commissionPrograms/productCommissionPrograms/{commission_program_id}",
+            "tag": "Affiliate",
+            "summary": "Update a Product Commission Program",
+            "parameters": [
+                "commission_program_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 13193
+        },
+        {
+            "operationId": "updateProductDiscount",
+            "method": "PATCH",
+            "path": "/rest/v2/discounts/products/{discount_id}",
+            "tag": "Product Discounts",
+            "summary": "Update a Product Discount",
+            "parameters": [
+                "discount_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 21454
+        },
+        {
+            "operationId": "updateProductInterest",
+            "method": "PATCH",
+            "path": "/rest/v2/productInterestBundles/{id}/interests/{interest_id}",
+            "tag": "Product Interest Bundles",
+            "summary": "Update a Product Interest in an existing Bundle",
+            "parameters": [
+                "id:path",
+                "interest_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 16850
+        },
+        {
+            "operationId": "updateProductInterestBundle",
+            "method": "PATCH",
+            "path": "/rest/v2/productInterestBundles/{id}",
+            "tag": "Product Interest Bundles",
+            "summary": "Update a Product Interest Bundle",
+            "parameters": [
+                "id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 16695
+        },
+        {
+            "operationId": "updateProductOption",
+            "method": "PATCH",
+            "path": "/rest/v2/products/{product_id}/options/{product_option_id}",
+            "tag": "Products",
+            "summary": "Updates a Product Option",
+            "parameters": [
+                "product_id:path",
+                "product_option_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 16285
+        },
+        {
+            "operationId": "updateProductOptionListOptionValue",
+            "method": "PATCH",
+            "path": "/rest/v2/products/{product_id}/options/{product_option_id}/listItems/{item_id}",
+            "tag": "Products",
+            "summary": "Updates a Product Option List Option Value",
+            "parameters": [
+                "product_id:path",
+                "product_option_id:path",
+                "item_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 16463
+        },
+        {
+            "operationId": "updateRedirectLink",
+            "method": "PATCH",
+            "path": "/rest/v2/affiliates/redirects/{redirect_id}",
+            "tag": "Affiliate",
+            "summary": "Update an Affiliate Link",
+            "parameters": [
+                "redirect_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 24769
+        },
+        {
+            "operationId": "updateShippingDiscount",
+            "method": "PATCH",
+            "path": "/rest/v2/discounts/shipping/{discount_id}",
+            "tag": "Shipping Discounts",
+            "summary": "Update a Shipping Discount",
+            "parameters": [
+                "discount_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 21234
+        },
+        {
+            "operationId": "updateSubscription",
+            "method": "PATCH",
+            "path": "/rest/v2/subscriptions/{subscription_id}",
+            "tag": "Subscriptions",
+            "summary": "Update a Subscription",
+            "parameters": [
+                "subscription_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 14961
+        },
+        {
+            "operationId": "updateSubscriptionCommissionProgram",
+            "method": "PATCH",
+            "path": "/rest/v2/affiliates/commissionPrograms/subscriptionCommissionPrograms/{commission_program_id}",
+            "tag": "Affiliate",
+            "summary": "Update a Subscription Commission Program",
+            "parameters": [
+                "commission_program_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 12961
+        },
+        {
+            "operationId": "updateSubscriptionCustomField",
+            "method": "PATCH",
+            "path": "/rest/v2/subscriptions/model/customFields/{custom_field_id}",
+            "tag": "Subscriptions",
+            "summary": "Update a Subscription Custom Field",
+            "parameters": [
+                "custom_field_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 15131
+        },
+        {
+            "operationId": "updateSubscriptionCustomFieldGroup",
+            "method": "PATCH",
+            "path": "/rest/v2/subscriptions/model/customFields/groups/{group_id}",
+            "tag": "Subscriptions",
+            "summary": "Update a Subscription Custom Field Group",
+            "parameters": [
+                "group_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 15571
+        },
+        {
+            "operationId": "updateSubscriptionCustomFieldTab",
+            "method": "PATCH",
+            "path": "/rest/v2/subscriptions/model/customFields/tabs/{tab_id}",
+            "tag": "Subscriptions",
+            "summary": "Update a Subscription Custom Field Tab",
+            "parameters": [
+                "tab_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 15352
+        },
+        {
+            "operationId": "updateSubscriptionPlan",
+            "method": "PATCH",
+            "path": "/rest/v2/products/{product_id}/subscriptions/{subscription_plan_id}",
+            "tag": "Subscription Plans",
+            "summary": "Update Subscription Plan",
+            "parameters": [
+                "product_id:path",
+                "subscription_plan_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 16042
+        },
+        {
+            "operationId": "updateTag",
+            "method": "PATCH",
+            "path": "/rest/v2/tags/{tag_id}",
+            "tag": "Tags",
+            "summary": "Update a Tag",
+            "parameters": [
+                "tag_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 14589
+        },
+        {
+            "operationId": "updateTagCategory",
+            "method": "PATCH",
+            "path": "/rest/v2/tags/categories/{tag_category_id}",
+            "tag": "Tags",
+            "summary": "Update a Tag Category",
+            "parameters": [
+                "tag_category_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 14807
+        },
+        {
+            "operationId": "updateTask",
+            "method": "PATCH",
+            "path": "/rest/v2/tasks/{task_id}",
+            "tag": "Task",
+            "summary": "Update a Task",
+            "parameters": [
+                "task_id:path",
+                "update_mask:query",
+                "fields:query"
+            ],
+            "deprecated": false,
+            "spec_line": 13750
+        },
+        {
+            "operationId": "updateTaskCustomField",
+            "method": "PATCH",
+            "path": "/rest/v2/tasks/model/customFields/{custom_field_id}",
+            "tag": "Task",
+            "summary": "Update a Task's Custom Field",
+            "parameters": [
+                "custom_field_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 13926
+        },
+        {
+            "operationId": "updateTaskCustomFieldGroup",
+            "method": "PATCH",
+            "path": "/rest/v2/tasks/model/customFields/groups/{group_id}",
+            "tag": "Task",
+            "summary": "Update a Task Custom Field Group",
+            "parameters": [
+                "group_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 14372
+        },
+        {
+            "operationId": "updateTaskCustomFieldTab",
+            "method": "PATCH",
+            "path": "/rest/v2/tasks/model/customFields/tabs/{tab_id}",
+            "tag": "Task",
+            "summary": "Update a Task Custom Field Tab",
+            "parameters": [
+                "tab_id:path",
+                "update_mask:query"
+            ],
+            "deprecated": false,
+            "spec_line": 14150
+        },
+        {
+            "operationId": "updateUser",
+            "method": "PATCH",
+            "path": "/rest/v2/users/{user_id}",
+            "tag": "Users",
+            "summary": "Update User",
+            "parameters": [
+                "update_mask:query",
+                "user_id:path"
+            ],
+            "deprecated": false,
+            "spec_line": 13515
+        }
+    ]
+}

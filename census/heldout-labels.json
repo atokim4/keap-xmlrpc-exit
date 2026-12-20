@@ -1,0 +1,1431 @@
+[
+ {
+  "key": "gh:Banjerr/infusionRest",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "infusionsoft-php"
+  ],
+  "xmlrpc_methods": [
+   "WebFormService.getMap"
+  ],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 1,
+  "evidence": [
+   "infusionRest-master/app/Http/routes.php:45 $infusionsoft->webForms()->getMap()",
+   "infusionRest-master/app/Http/routes.php:24 new \\Infusionsoft\\Infusionsoft(clientId/clientSecret) + setToken"
+  ],
+  "confidence": "high",
+  "notes": "Laravel app; single php-sdk XML-RPC call (webForms getMap) with OAuth token"
+ },
+ {
+  "key": "gh:F2KLabs/infusionsoft",
+  "kind": "sdk_or_wrapper",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "isdk"
+  ],
+  "xmlrpc_methods": [
+   "*sdk*"
+  ],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "infusionsoft-master/src/Jakedewitt87/Infusionsoft/Infusionsoft.php:24 $app = new \\iSDK; $app->cfgCon($appName, $apiKey)",
+   "infusionsoft-master/src/Jakedewitt87/Infusionsoft/isdk.php:61 new xmlrpc_client(\"https://$appname.infusionsoft.com/api/xmlrpc\")"
+  ],
+  "confidence": "high",
+  "notes": "Laravel 4 wrapper package bundling iSDK + phpxmlrpc 3.0; exposes all iSDK methods"
+ },
+ {
+  "key": "gh:IonutBajescu/infusionsoft-isdk",
+  "kind": "sdk_or_wrapper",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "isdk"
+  ],
+  "xmlrpc_methods": [
+   "*sdk*"
+  ],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "infusionsoft-isdk-master/src/isdk.php:36 public function cfgCon($name, $key = \"\", $dbOn = \"on\")",
+   "infusionsoft-isdk-master/src/isdk.php:19 class iSDK (bundled with xmlrpc-3.0 lib)"
+  ],
+  "confidence": "high",
+  "notes": "Repackaged official iSDK (isdk.php + phpxmlrpc 3.0)"
+ },
+ {
+  "key": "gh:Ratne/keap-wordpress",
+  "kind": "integration",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "v2",
+  "auth": [
+   "oauth2",
+   "pat_or_sak"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "keap-wordpress-main/includes/class-kc-settings.php:26 KEAP_API_BASE = 'https://api.infusionsoft.com/crm/rest/v2'",
+   "keap-wordpress-main/includes/class-kc-auth.php:3 Autenticazione Keap: OAuth + PAT/SAK con fallback",
+   "keap-wordpress-main/includes/class-kc-keap-client.php:83 'Authorization' => 'Bearer ' . $token['token']"
+  ],
+  "confidence": "high",
+  "notes": "Modern WP plugin, REST v2 only; OAuth with PAT/SAK fallback (Bearer)"
+ },
+ {
+  "key": "gh:ThemeHouse-XF/Infusionsoft",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "raw"
+  ],
+  "xmlrpc_methods": [
+   "ContactService.add",
+   "ContactService.update",
+   "ContactService.addToGroup",
+   "ContactService.removeFromGroup",
+   "APIEmailService.optIn",
+   "APIEmailService.optOut",
+   "InvoiceService.createBlankOrder",
+   "InvoiceService.addOrderItem",
+   "InvoiceService.chargeInvoice",
+   "DataService.add",
+   "DataService.update",
+   "DataService.delete",
+   "DataService.query",
+   "ProductService.deactivateCreditCard"
+  ],
+  "datasvc_tables": [
+   "Campaign",
+   "Campaignee",
+   "Contact",
+   "ContactGroup",
+   "ContactGroupAssign",
+   "ContactGroupCategory",
+   "CreditCard",
+   "DataFormField",
+   "DataFormGroup",
+   "DataFormTab",
+   "Invoice",
+   "InvoiceItem",
+   "InvoicePayment",
+   "OrderItem",
+   "Product"
+  ],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 15,
+  "evidence": [
+   "Infusionsoft-master/library/ThemeHouse/Infusionsoft/Model/InfusionsoftApi.php:32 new Zend_XmlRpc_Client('https://' . $appName . '.infusionsoft.com/api/xmlrpc')",
+   "Infusionsoft-master/library/ThemeHouse/Infusionsoft/Model/InfusionsoftApi.php:52 $key = ...th_infusionsoftApi_key; array_unshift($params, $key)",
+   "Infusionsoft-master/library/ThemeHouse/Infusionsoft/Model/InfusionsoftApi/ContactService.php:11 $this->call('ContactService.add', ..."
+  ],
+  "confidence": "high",
+  "notes": "XenForo add-on; own service wrappers over bundled Zend_XmlRpc_Client; ~35 DataService query() helper usages"
+ },
+ {
+  "key": "gh:True-Productions/TP-Infusionsoft-Test",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "isdk"
+  ],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "TP-Infusionsoft-Test-master/api/classes/infusionsoft_test_class.php:4 require_once(.../api/infusionsoft/isdk.php)",
+   "TP-Infusionsoft-Test-master/api/infusionsoft/conn.cfg.php:3 \"ab123:ab123:i:APIKEY Goes Here:...\""
+  ],
+  "confidence": "medium",
+  "notes": "Test skeleton bundling iSDK + phpxmlrpc; own class is an empty stub, no actual calls yet"
+ },
+ {
+  "key": "gh:WPPlugins/infusionsoft-web-tracking-code",
+  "kind": "mention_only",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "infusionsoft-web-tracking-code-main/infusionsoft-web-tracking-code.php:60 wp_enqueue_script(... '.infusionsoft.com/app/webTracking/getTrackingCode')"
+  ],
+  "confidence": "high",
+  "notes": "Only enqueues the browser web-tracking JS; no API calls"
+ },
+ {
+  "key": "gh:WPPlugins/novak-solutions-javascript-infusionsoft-webform-plugin",
+  "kind": "mention_only",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "novak-solutions-javascript-infusionsoft-webform-plugin-main/index.php:9 add_shortcode('javascript', ...) emits <script src=...>"
+  ],
+  "confidence": "high",
+  "notes": "Generic [javascript] shortcode for embedding webform JS; no API"
+ },
+ {
+  "key": "gh:astralarkitekt/wordpress-infusionsoft-connector",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "isdk"
+  ],
+  "xmlrpc_methods": [
+   "DataService.getTemporaryKey"
+  ],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 2,
+  "evidence": [
+   "wordpress-infusionsoft-connector-master/infusionsoft-plugin-boilerplate.php:435 $this->api = new iSDK();",
+   "wordpress-infusionsoft-connector-master/infusionsoft-plugin-boilerplate.php:368 $this->api->cfgCon($app_name)",
+   "wordpress-infusionsoft-connector-master/infusionsoft-plugin-boilerplate.php:395 $this->api->vendorCon($app_name, $username, $password)"
+  ],
+  "confidence": "high",
+  "notes": "WP plugin boilerplate bundling iSDK; only connects (cfgCon API key or vendorCon -> getTemporaryKey)"
+ },
+ {
+  "key": "gh:bmoelk/cerb-infusionsoft",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "novaksolutions"
+  ],
+  "xmlrpc_methods": [
+   "DataService.findByField",
+   "DataService.query",
+   "ContactService.addToGroup",
+   "ContactService.removeFromGroup"
+  ],
+  "datasvc_tables": [
+   "Contact",
+   "ContactGroup"
+  ],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 8,
+  "evidence": [
+   "cerb-infusionsoft-master/api/App.php:36 Infusionsoft_DataService::findByField(new Infusionsoft_Contact(), 'email', ...)",
+   "cerb-infusionsoft-master/api/App.php:142 Infusionsoft_ContactService::addToGroup($contactId, $tagId)",
+   "cerb-infusionsoft-master/api/Infusionsoft/config.sample.php:10 Infusionsoft_AppPool::addApp(new Infusionsoft_App($infusionsoft_host, $infusionsoft_api_key, 443))"
+  ],
+  "confidence": "high",
+  "notes": "Cerb helpdesk plugin with bundled novaksolutions SDK; tag lookup/apply"
+ },
+ {
+  "key": "gh:bright-cloud-studio/keap_integration",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "infusionsoft-php"
+  ],
+  "xmlrpc_methods": [
+   "FunnelService.achieveGoal"
+  ],
+  "datasvc_tables": [],
+  "uses_rest": "v1",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 1,
+  "evidence": [
+   "keap_integration-main/system/modules/keap_integration/src/Handler.php:109 $infusionsoft->funnels()->achieveGoal($integration, $callName, $cid->id)",
+   "keap_integration-main/system/modules/keap_integration/src/Handler.php:86 $infusionsoft->contacts()->create($contact) (REST v1)",
+   "keap_integration-main/system/modules/keap_integration/src/EventListener.php:32 $infusionsoft->refreshAccessToken()"
+  ],
+  "confidence": "high",
+  "notes": "Contao module; php-sdk REST contacts/tags plus one XML-RPC funnels()->achieveGoal; OAuth"
+ },
+ {
+  "key": "gh:common-repository/infusionsoft-landing-pages",
+  "kind": "integration",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [
+   "pat_or_sak"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "infusionsoft-landing-pages-main/js/admin.js:35 $.ajax('https://landingpages.infusionsoft.com/api/v1/sites', ...)",
+   "infusionsoft-landing-pages-main/js/admin.js:40 headers: { 'X-Keap-API-Key': infusionsoft_sak }"
+  ],
+  "confidence": "medium",
+  "notes": "Official Keap Landing Pages plugin; uses landingpages.infusionsoft.com API (not CRM REST) with SAK; no XML-RPC"
+ },
+ {
+  "key": "gh:common-repository/infusionsoft-official-opt-in-forms",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "isdk"
+  ],
+  "xmlrpc_methods": [
+   "ContactService.addWithDupCheck",
+   "APIEmailService.optIn",
+   "ContactService.addToGroup",
+   "ContactService.findByEmail",
+   "ContactService.update",
+   "DataService.query",
+   "DataService.count",
+   "DataService.getAppSetting"
+  ],
+  "datasvc_tables": [
+   "ContactGroup",
+   "Contact"
+  ],
+  "uses_rest": "none",
+  "auth": [
+   "pat_or_sak"
+  ],
+  "xmlrpc_call_sites_approx": 15,
+  "evidence": [
+   "infusionsoft-official-opt-in-forms-main/subscription/infusionsoft/InfusionsoftWordPressSDK.php:55 new xmlrpc_client( \"https://api.infusionsoft.com/crm/xmlrpc\" ); apiKey = $key",
+   "infusionsoft-official-opt-in-forms-main/subscription/infusionsoft/xmlrpc/lib/xmlrpc.inc:1561 'X-Keap-Api-Key: '. $this->apiKey",
+   "infusionsoft-official-opt-in-forms-main/includes/classes/integrations/class.infusionsoft-infusionsoft.php:24 __( 'PAT or SAK API Key' )",
+   "infusionsoft-official-opt-in-forms-main/subscription/infusionsoft/class.infusion_infusionsoft.php:112 $infusion_app->grpAssign( $new_contact_id, $this->list_id )"
+  ],
+  "confidence": "high",
+  "notes": "Official opt-in forms plugin; modified iSDK (InfusionsoftWordPressSDK) to crm/xmlrpc using PAT/SAK header"
+ },
+ {
+  "key": "gh:common-repository/infusionsoft-one-click-upsell",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "novaksolutions"
+  ],
+  "xmlrpc_methods": [
+   "DataService.query",
+   "DataService.findByField",
+   "DataService.load",
+   "DataService.update",
+   "DataService.echo",
+   "InvoiceService.createBlankOrder",
+   "InvoiceService.addOrderItem",
+   "InvoiceService.calculateAmountOwed",
+   "InvoiceService.addPaymentPlan",
+   "InvoiceService.getOrderId",
+   "InvoiceService.addRecurringOrder",
+   "InvoiceService.createInvoiceForRecurring",
+   "InvoiceService.chargeInvoice",
+   "ContactService.runActionSequence"
+  ],
+  "datasvc_tables": [
+   "CCharge",
+   "Product",
+   "Contact",
+   "SubscriptionPlan",
+   "Job",
+   "Invoice",
+   "CreditCard"
+  ],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 25,
+  "evidence": [
+   "infusionsoft-one-click-upsell-main/InfusionsoftOneClickUpsell.php:948 Infusionsoft_AppPool::addApp(new Infusionsoft_App(app_name . '.infusionsoft.com', get_option('infusionsoft_sdk_api_key')))",
+   "infusionsoft-one-click-upsell-main/InfusionsoftOneClickUpsell.php:1011 Infusionsoft_InvoiceService::createBlankOrder(...)",
+   "infusionsoft-one-click-upsell-main/InfusionsoftOneClickUpsell.php:1036 Infusionsoft_InvoiceService::chargeInvoice(...)"
+  ],
+  "confidence": "high",
+  "notes": "WP upsell plugin depending on novaksolutions Infusionsoft SDK plugin (not bundled); object loads/saves imply DataService.load/update"
+ },
+ {
+  "key": "gh:common-repository/infusionsoft-sdk",
+  "kind": "sdk_or_wrapper",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "novaksolutions"
+  ],
+  "xmlrpc_methods": [
+   "*sdk*"
+  ],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [
+   "api_key",
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "infusionsoft-sdk-main/infusionsoft-sdk.php:25 Infusionsoft_AppPool::addApp(new Infusionsoft_App(app_name.'.infusionsoft.com', get_option('infusionsoft_sdk_api_key')))",
+   "infusionsoft-sdk-main/Infusionsoft/App.php:77 new xmlrpc_client('/crm/xmlrpc/v1', 'api.infusionsoft.com', 443) + access_token"
+  ],
+  "confidence": "high",
+  "notes": "WP plugin packaging the novaksolutions Infusionsoft SDK; plugin config uses API key, SDK also supports OAuth token"
+ },
+ {
+  "key": "gh:common-repository/infusionsoft-web-tracking-code",
+  "kind": "mention_only",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "infusionsoft-web-tracking-code-main/infusionsoft-web-tracking-code.php:60 wp_enqueue_script(... '.infusionsoft.com/app/webTracking/getTrackingCode')"
+  ],
+  "confidence": "high",
+  "notes": "Identical copy of WPPlugins/infusionsoft-web-tracking-code; tracking JS only, no API"
+ },
+ {
+  "key": "gh:common-repository/leadsources-for-gravityforms-infusionsoft",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "novaksolutions"
+  ],
+  "xmlrpc_methods": [
+   "ProductService.echo",
+   "WebFormService.getMap",
+   "DataService.query",
+   "DataService.add",
+   "ContactService.update"
+  ],
+  "datasvc_tables": [
+   "LeadSource",
+   "LeadSourceCategory",
+   "DataFormField"
+  ],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 8,
+  "evidence": [
+   "leadsources-for-gravityforms-infusionsoft-main/leadsources-for-gravityforms-infusionsoft.php:265 Infusionsoft_AppPool::addApp(new Infusionsoft_App($infusionsoft_host, $infusionsoft_api_key, 443))",
+   "leadsources-for-gravityforms-infusionsoft-main/leadsources-for-gravityforms-infusionsoft.php:768 $DataService->queryWithOrderBy(new Infusionsoft_LeadSource(), ...)",
+   "leadsources-for-gravityforms-infusionsoft-main/leadsources-for-gravityforms-infusionsoft.php:806 $ContactService->update($contact_id, $merge_vars)"
+  ],
+  "confidence": "high",
+  "notes": "GF add-on extension using novaksolutions SDK loaded from GF Infusionsoft add-on; lead source create/lookup"
+ },
+ {
+  "key": "gh:common-repository/mwb-cf7-integration-with-keap",
+  "kind": "integration",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "v1",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "mwb-cf7-integration-with-keap-main/mwb-crm-fw/api/class-mwb-cf7-integration-keap-api.php:741 $endpoint = 'crm/rest/v1/' . strtolower( $object )",
+   "mwb-cf7-integration-with-keap-main/mwb-crm-fw/api/class-mwb-cf7-integration-keap-api.php:324 'Authorization' => 'Bearer ' . $this->get_access_token()"
+  ],
+  "confidence": "high",
+  "notes": "CF7 -> Keap plugin; REST v1 only via wp_remote with OAuth2"
+ },
+ {
+  "key": "gh:common-repository/wp-infusionsoft",
+  "kind": "mention_only",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "wp-infusionsoft-main/infusionsoft.php:311 <form method=\"post\" action=\"https://pcisecure.Infusionsoft.com/AddForms/processFormSecure.jsp\">"
+  ],
+  "confidence": "high",
+  "notes": "Renders Infusionsoft web-form HTML posting to hosted form processor; no API calls"
+ },
+ {
+  "key": "gh:common-repository/wp-infusionsoft-woocommerce",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "raw"
+  ],
+  "xmlrpc_methods": [
+   "DataService.query",
+   "DataService.add"
+  ],
+  "datasvc_tables": [
+   "LeadSource",
+   "Job",
+   "Product",
+   "Affiliate",
+   "Referral"
+  ],
+  "uses_rest": "v1",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 6,
+  "evidence": [
+   "wp-infusionsoft-woocommerce-main/api/api.php:1853 $path=$this->url.'crm/xmlrpc/v1?access_token='.$key;",
+   "wp-infusionsoft-woocommerce-main/api/api.php:1754 <methodName>DataService.$service</methodName>",
+   "wp-infusionsoft-woocommerce-main/api/api.php:1944 $url=$this->url.'crm/rest/v1'; Authorization Bearer"
+  ],
+  "confidence": "high",
+  "notes": "CRM Perks WooCommerce plugin; hand-built <methodCall> XML via wp_remote_post + REST v1, OAuth; other XML templates (addToGroup, optIn, uploadFile...) present but unreachable"
+ },
+ {
+  "key": "gh:defter1760/InfusionSoftPHP",
+  "kind": "sdk_or_wrapper",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "isdk",
+   "raw"
+  ],
+  "xmlrpc_methods": [
+   "*sdk*"
+  ],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "InfusionSoftPHP-master/src/isdk.php:61 new xmlrpc_client(\"https://$appname.infusionsoft.com/api/xmlrpc\")",
+   "InfusionSoftPHP-master/Samples/New API Samples/python/api.py:7 xmlrpclib.ServerProxy(\"https://appName.infusionsoft.com:443/api/xmlrpc\")",
+   "InfusionSoftPHP-master/Samples/New API Samples/Ruby/ruby.rb:12 XMLRPC::Client.new2(...infusionsoft.com:443/api/xmlrpc)"
+  ],
+  "confidence": "high",
+  "notes": "Copy of the official PHP iSDK repo incl. many PHP/Python/Ruby XML-RPC samples"
+ },
+ {
+  "key": "gh:hardik-panchal/infusionsoft-api",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "isdk"
+  ],
+  "xmlrpc_methods": [
+   "DataService.count",
+   "DataService.query"
+  ],
+  "datasvc_tables": [
+   "Job",
+   "Invoice",
+   "OrderItem"
+  ],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 4,
+  "evidence": [
+   "infusionsoft-api-master/instance/front/controller/initInfusionSoft.php:12 $app->cfgCon($infusionsoft_domain, $infusinosoft_key)",
+   "infusionsoft-api-master/instance/front/controller/schedulerInfusionSoftOrders.inc.php:60 $app->dsQuery(\"Job\", $page_size, $page, $qry, ...)",
+   "infusionsoft-api-master/instance/front/controller/schedulerInfusionSoftOrderItems.inc.php:19 $app->dsQuery(\"OrderItem\", ...)"
+  ],
+  "confidence": "high",
+  "notes": "Custom PHP app syncing orders via bundled iSDK"
+ },
+ {
+  "key": "gh:itsoumya-d/loanflow",
+  "kind": "integration",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "v2",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "loanflow-main/app/Integrations/Keap/KeapClient.php:30 $this->send('post', '/crm/rest/v2/contacts', ...)",
+   "loanflow-main/app/Integrations/Keap/KeapTokenProvider.php:32 $payload['grant_type'] = 'refresh_token'"
+  ],
+  "confidence": "high",
+  "notes": "Laravel app; REST v2 contacts via Http client with OAuth token; webhook receiver"
+ },
+ {
+  "key": "gh:novaksolutions/infusionsoft-one-click-upsell",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "novaksolutions"
+  ],
+  "xmlrpc_methods": [
+   "DataService.query",
+   "DataService.findByField",
+   "DataService.load",
+   "DataService.update",
+   "DataService.echo",
+   "InvoiceService.createBlankOrder",
+   "InvoiceService.addOrderItem",
+   "InvoiceService.calculateAmountOwed",
+   "InvoiceService.addPaymentPlan",
+   "InvoiceService.getOrderId",
+   "InvoiceService.addRecurringOrder",
+   "InvoiceService.createInvoiceForRecurring",
+   "InvoiceService.chargeInvoice",
+   "ContactService.runActionSequence"
+  ],
+  "datasvc_tables": [
+   "CCharge",
+   "Product",
+   "Contact",
+   "SubscriptionPlan",
+   "Job",
+   "Invoice",
+   "CreditCard"
+  ],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 25,
+  "evidence": [
+   "infusionsoft-one-click-upsell-master/InfusionsoftOneClickUpsell.php:948 Infusionsoft_AppPool::addApp(new Infusionsoft_App(app_name . '.infusionsoft.com', get_option('infusionsoft_sdk_api_key')))",
+   "infusionsoft-one-click-upsell-master/InfusionsoftOneClickUpsell.php:1011 Infusionsoft_InvoiceService::createBlankOrder(...)",
+   "infusionsoft-one-click-upsell-master/InfusionsoftOneClickUpsell.php:1036 Infusionsoft_InvoiceService::chargeInvoice(...)"
+  ],
+  "confidence": "high",
+  "notes": "WP upsell plugin depending on novaksolutions Infusionsoft SDK plugin (not bundled); object loads/saves imply DataService.load/update"
+ },
+ {
+  "key": "gh:novaksolutions/infusionsoft-rest-php-sdk",
+  "kind": "sdk_or_wrapper",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "v1",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "infusionsoft-rest-php-sdk-master/src/NovakSolutions/Infusionsoft/WebRequester.php:44 $url = 'https://api.infusionsoft.com/crm/rest/v1' . $endPoint;",
+   "infusionsoft-rest-php-sdk-master/src/NovakSolutions/Infusionsoft/OAuth2.php:29 TOKEN_REQUEST_URI = \"https://api.infusionsoft.com/token\""
+  ],
+  "confidence": "high",
+  "notes": "Novak Solutions REST-only PHP SDK; *Service class names are REST wrappers, not XML-RPC"
+ },
+ {
+  "key": "gh:rohailparacha/RiseToFreedom-PHP",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "novaksolutions"
+  ],
+  "xmlrpc_methods": [
+   "DataService.query",
+   "DataService.findByField",
+   "DataService.load",
+   "DataService.update",
+   "DataService.add",
+   "ContactService.addToGroup"
+  ],
+  "datasvc_tables": [
+   "Contact",
+   "ContactAction",
+   "OrderItem",
+   "Invoice",
+   "User"
+  ],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 13,
+  "evidence": [
+   "RiseToFreedom-PHP-master/inf.php:6 $app = new Infusionsoft_App($appName, $apiKey);",
+   "RiseToFreedom-PHP-master/inf.php:69 Infusionsoft_ContactService::addToGroup($contactId, $tagId);",
+   "RiseToFreedom-PHP-master/index.php:98 Infusionsoft_DataService::query(new Infusionsoft_OrderItem(), ...)"
+  ],
+  "confidence": "high",
+  "notes": "Streak<->Infusionsoft sync scripts with bundled novaksolutions SDK; hardcoded API key"
+ },
+ {
+  "key": "gh:rolandobetara/wordpress-infusionsoft-plugin",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "isdk"
+  ],
+  "xmlrpc_methods": [
+   "DataService.query",
+   "DataService.add",
+   "DataService.update",
+   "DataService.delete"
+  ],
+  "datasvc_tables": [
+   "Contact"
+  ],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 6,
+  "evidence": [
+   "wordpress-infusionsoft-plugin-master/process/add-process.php:19 $conID = $app->dsAdd(\"Contact\", $arrData);",
+   "wordpress-infusionsoft-plugin-master/lib/infusionsoft-view.php:32 $app->cfgCon(\"connectionName\") (key in src/conn.cfg.php)",
+   "wordpress-infusionsoft-plugin-master/src/isdk.php:61 new xmlrpc_client(\"https://$appname.infusionsoft.com/api/xmlrpc\")"
+  ],
+  "confidence": "high",
+  "notes": "WP contact CRUD plugin with bundled iSDK"
+ },
+ {
+  "key": "gh:ryandroid226/fusionpress",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "infusionsoft-php"
+  ],
+  "xmlrpc_methods": [
+   "ContactService.load"
+  ],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 1,
+  "evidence": [
+   "fusionpress-master/wp-content/plugins/is-bridge/infusionsoft/class-is-bridge-contact-helper.php:66 $this->infusionsoft->contacts('xml')->load($conId, $selectFields)",
+   "fusionpress-master/wp-content/plugins/is-bridge/infusionsoft/class-is-bridge-infusionsoft-helper.php:206 $this->infusionsoft->requestAccessToken($code)"
+  ],
+  "confidence": "high",
+  "notes": "WP plugin using official php-sdk with OAuth; single XML-RPC contacts('xml')->load"
+ },
+ {
+  "key": "gh:sairiz/infusionsoft",
+  "kind": "sdk_or_wrapper",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "isdk"
+  ],
+  "xmlrpc_methods": [
+   "*sdk*"
+  ],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "infusionsoft-master/src/InfusionsoftServiceProvider.php:35 $fuse = new iSDK;",
+   "infusionsoft-master/src/InfusionsoftServiceProvider.php:37 $fuse->cfgCon(appName, apiKey)"
+  ],
+  "confidence": "high",
+  "notes": "Laravel 4 service provider/facade wrapping bundled iSDK"
+ },
+ {
+  "key": "gh:scriptmediala/api-oauth-php-lumen",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "infusionsoft-php"
+  ],
+  "xmlrpc_methods": [
+   "DataService.query"
+  ],
+  "datasvc_tables": [
+   "Contact"
+  ],
+  "uses_rest": "none",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 2,
+  "evidence": [
+   "api-oauth-php-lumen-master/app/Http/routes.php:81 $infusionsoft->data->query('Contact', 10, 0, ['FirstName' => 'John'], ...)",
+   "api-oauth-php-lumen-master/app/Http/routes.php:46 $infusionsoft->requestAccessToken(Request::get('code'))"
+  ],
+  "confidence": "high",
+  "notes": "Copy of Infusionsoft's Lumen OAuth sample app; php-sdk data->query (XML-RPC) with OAuth"
+ },
+ {
+  "key": "gh:slh1973/https-github.com-infusionsoft-api-oauth-php-lumen",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "infusionsoft-php"
+  ],
+  "xmlrpc_methods": [
+   "DataService.query"
+  ],
+  "datasvc_tables": [
+   "Contact"
+  ],
+  "uses_rest": "none",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 2,
+  "evidence": [
+   "https-github.com-infusionsoft-api-oauth-php-lumen-master/app/Http/routes.php:81 $infusionsoft->data->query('Contact', 10, 0, ['FirstName' => 'John'], ...)",
+   "https-github.com-infusionsoft-api-oauth-php-lumen-master/app/Http/routes.php:46 $infusionsoft->requestAccessToken(Request::get('code'))"
+  ],
+  "confidence": "high",
+  "notes": "Copy of Infusionsoft's Lumen OAuth sample app; php-sdk data->query (XML-RPC) with OAuth"
+ },
+ {
+  "key": "gh:strangerstudios/pmpro-keap",
+  "kind": "integration",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "v1",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "pmpro-keap-dev/classes/class-pmpro-keap-api-wrapper.php:17 BASE_API_URL = 'https://api.infusionsoft.com/crm/rest/v1/'",
+   "pmpro-keap-dev/classes/class-pmpro-keap-api-wrapper.php:155 'Authorization' => 'Bearer ' . $this->token"
+  ],
+  "confidence": "high",
+  "notes": "PMPro Keap add-on; REST v1 contacts/tags with OAuth (option named api_key is actually client id)"
+ },
+ {
+  "key": "gh:venveo/craft-oauth-infusionsoft",
+  "kind": "integration",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "craft-oauth-infusionsoft-master/src/Provider.php:5 use AdEspresso\\OAuth2\\Client\\Provider\\Infusionsoft as InfusionsoftProvider",
+   "craft-oauth-infusionsoft-master/src/Provider.php:24 $this->configuredProvider = new InfusionsoftProvider(['clientId'=>..., 'clientSecret'=>...])"
+  ],
+  "confidence": "medium",
+  "notes": "Craft CMS OAuth provider plugin only (token acquisition); makes no CRM API calls itself"
+ },
+ {
+  "key": "gh:vrundakansara/connects-infusionsoft-gg",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "isdk"
+  ],
+  "xmlrpc_methods": [
+   "WebFormService.getMap",
+   "WebFormService.getHTML"
+  ],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 4,
+  "evidence": [
+   "connects-infusionsoft-gg-master/connects-infusionsoft-gg.php:83 $myApp->cfgCon( $infusionsoft_app, $infusionsoft_api, \"on\" )",
+   "connects-infusionsoft-gg-master/connects-infusionsoft-gg.php:84 $campaigns = $myApp->getWebFormMap();",
+   "connects-infusionsoft-gg-master/connects-infusionsoft-gg.php:208 $myApp->getWebFormHtml($infusionsoft_list_id)"
+  ],
+  "confidence": "high",
+  "notes": "WP/Connects plugin with bundled iSDK; fetches web form list/HTML (cfgCon also implicitly calls DataService.getAppSetting)"
+ },
+ {
+  "key": "gh:wildsurfer/infusionsoft-sync",
+  "kind": "sdk_or_wrapper",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "isdk"
+  ],
+  "xmlrpc_methods": [
+   "*sdk*"
+  ],
+  "datasvc_tables": [
+   "Contact"
+  ],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 10,
+  "evidence": [
+   "infusionsoft-sync-master/src/Wildsurfer/Infusionsoft/Sync.php:297 $isdk = new iSDK(); $isdk->cfgCon(appname, $this->options['apikey'])",
+   "infusionsoft-sync-master/src/Wildsurfer/Infusionsoft/Sync.php:68 $isdk->dsQuery('Contact', $limit, $page, ...)",
+   "infusionsoft-sync-master/src/Wildsurfer/Infusionsoft/Sync.php:185 $isdk->grpAssign($contact->getId(), $t)"
+  ],
+  "confidence": "medium",
+  "notes": "Composer contact-sync library over iSDK (not bundled); concretely uses DataService.query/delete, ContactService.add/load/update/addToGroup/removeFromGroup"
+ },
+ {
+  "key": "gh:wpremiumdev/autoresponder",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "isdk"
+  ],
+  "xmlrpc_methods": [
+   "ContactService.add",
+   "ContactService.addToCampaign",
+   "DataService.query"
+  ],
+  "datasvc_tables": [
+   "Campaign"
+  ],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 3,
+  "evidence": [
+   "autoresponder-master/admin/class-autoresponder-admin.php:271 $app->cfgCon($app_name, $is_api_key)",
+   "autoresponder-master/admin/class-autoresponder-admin.php:272 $app->addCon(array('FirstName' => ...))",
+   "autoresponder-master/admin/partials/class-autoresponder-general-setting.php:638 $app->dsQuery(\"Campaign\", 1000, 0, ...)"
+  ],
+  "confidence": "high",
+  "notes": "Multi-ESP WP autoresponder plugin; Infusionsoft part uses bundled iSDK"
+ },
+ {
+  "key": "pkg:adespresso/oauth2-infusionsoft",
+  "kind": "sdk_or_wrapper",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "v1",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "hootsuite-oauth2-infusionsoft-ce89369/src/Provider/Infusionsoft.php:19 return 'https://api.infusionsoft.com/token';",
+   "hootsuite-oauth2-infusionsoft-ce89369/src/Provider/Infusionsoft.php:24 'https://api.infusionsoft.com/crm/rest/v1/oauth/connect/userinfo'"
+  ],
+  "confidence": "high",
+  "notes": "league/oauth2-client provider for Infusionsoft; only REST v1 userinfo endpoint"
+ },
+ {
+  "key": "pkg:contrive/playz-infusionsoft-integration",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "infusionsoft-php"
+  ],
+  "xmlrpc_methods": [
+   "DataService.query",
+   "ContactService.update",
+   "ContactService.add",
+   "ContactService.addToGroup",
+   "ContactService.removeFromGroup",
+   "APIEmailService.optIn"
+  ],
+  "datasvc_tables": [
+   "Contact"
+  ],
+  "uses_rest": "none",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 6,
+  "evidence": [
+   "Rohan-Jalil-playz-infusionsoft-integration-42db937/src/Service/InfusionsoftService.php:123 $data_service->query(\"Contact\", 1000, 0, $qry, $rets, \"Id\", TRUE)",
+   "Rohan-Jalil-playz-infusionsoft-integration-42db937/src/Service/InfusionsoftService.php:159 $con_service = $app->contacts('xml')",
+   "Rohan-Jalil-playz-infusionsoft-integration-42db937/src/Service/InfusionsoftService.php:83 $this->app->refreshAccessToken()"
+  ],
+  "confidence": "medium",
+  "notes": "Laravel package using php-sdk XML-RPC services w/ OAuth (hardcoded tokens in config); emails()->optIn without 'xml' arg targets APIEmailService.optIn only on older SDK versions"
+ },
+ {
+  "key": "pkg:darkgoldblade01/infusionsoft",
+  "kind": "sdk_or_wrapper",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "v1",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "brianclogan-Infusionsoft-PHP-SDK-20783b6/src/Infusionsoft.php:32 protected $url = 'https://api.infusionsoft.com/crm/rest/v1/';",
+   "brianclogan-Infusionsoft-PHP-SDK-20783b6/src/Infusionsoft.php:92 'Authorization' => 'Bearer ' . access_token"
+  ],
+  "confidence": "high",
+  "notes": "Third-party REST v1-only PHP SDK (Guzzle) with OAuth2"
+ },
+ {
+  "key": "pkg:dmitrychurkin/keap",
+  "kind": "sdk_or_wrapper",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "v2",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "dmitrychurkin-keap-fc019da/src/ApiServices/Contacts.php:7 use Keap\\Core\\V2\\Api\\ContactApi;",
+   "dmitrychurkin-keap-fc019da/src/AccessToken/AccessTokenManager.php:62 'grant_type' => 'refresh_token'"
+  ],
+  "confidence": "high",
+  "notes": "Laravel wrapper over keap/keap-sdk REST v2 (ContactApi) with OAuth token management"
+ },
+ {
+  "key": "pkg:infusionsoft/php-sdk",
+  "kind": "sdk_or_wrapper",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "infusionsoft-php"
+  ],
+  "xmlrpc_methods": [
+   "*sdk*"
+  ],
+  "datasvc_tables": [],
+  "uses_rest": "v1",
+  "auth": [
+   "oauth2",
+   "api_key",
+   "pat_or_sak"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "infusionsoft-infusionsoft-php-edf8ed8/src/Infusionsoft/Infusionsoft.php:18 protected $url = 'https://api.infusionsoft.com/crm/xmlrpc/v1';",
+   "infusionsoft-infusionsoft-php-edf8ed8/src/Infusionsoft/Api/Rest/ContactService.php:11 $full_url = 'https://api.infusionsoft.com/crm/rest/v1/contacts'",
+   "infusionsoft-infusionsoft-php-edf8ed8/src/Infusionsoft/AuthenticationType.php:4 OAuth2AccessToken / LegacyKey / ServiceAccountKey; Infusionsoft.php:906 'X-Keap-API-Key' => $this->apikey"
+  ],
+  "confidence": "high",
+  "notes": "Official infusionsoft/php-sdk: XML-RPC Api\\* services + REST v1 Rest\\* services; OAuth, legacy key, SAK"
+ },
+ {
+  "key": "pkg:jeeglo/email-service-sdk",
+  "kind": "sdk_or_wrapper",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "v1",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "jeeglo-email-services-e0f32b3/src/Drivers/Infusionsoft.php:17 $api_url = 'https://api.infusionsoft.com/crm/rest/v1'",
+   "jeeglo-email-services-e0f32b3/src/Drivers/Infusionsoft.php:185 'Authorization' = \"Bearer {$this->access_token}\""
+  ],
+  "confidence": "high",
+  "notes": "Multi-ESP SDK; Infusionsoft driver is REST v1 + OAuth only"
+ },
+ {
+  "key": "pkg:keapgeek/laravel-keap",
+  "kind": "sdk_or_wrapper",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "v1+v2",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "keapgeek-laravel-keap-d356227/src/Client.php:15 $base_url = 'https://api.infusionsoft.com/crm/rest/'",
+   "keapgeek-laravel-keap-d356227/src/Client.php:22 'Authorization' => 'Bearer '.$bearer",
+   "keapgeek-laravel-keap-d356227/src/Services/V2/Contact.php:10 protected $uri = '/v2/contacts'; (V1/Contact.php:10 '/v1/contacts')"
+  ],
+  "confidence": "high",
+  "notes": "Laravel Keap REST client with V1 and V2 service sets; OAuth; achieveGoal goes through REST campaign service"
+ },
+ {
+  "key": "pkg:luongtran/infusionsoft-php",
+  "kind": "sdk_or_wrapper",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "infusionsoft-php"
+  ],
+  "xmlrpc_methods": [
+   "*sdk*"
+  ],
+  "datasvc_tables": [],
+  "uses_rest": "v1",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "luongtran-infusionsoft-php-1567b81/src/Infusionsoft/Infusionsoft.php:15 protected $url = 'https://api.infusionsoft.com/crm/xmlrpc/v1';",
+   "luongtran-infusionsoft-php-1567b81/src/Infusionsoft/Api/Rest/OrderService.php:9 'https://api.infusionsoft.com/crm/rest/v1/orders'"
+  ],
+  "confidence": "high",
+  "notes": "Fork of an early infusionsoft/php-sdk (XML-RPC Api services + a few REST v1), OAuth only"
+ },
+ {
+  "key": "pkg:rieznyk/laravel-infusionsoft",
+  "kind": "sdk_or_wrapper",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "infusionsoft-php"
+  ],
+  "xmlrpc_methods": [
+   "*sdk*"
+  ],
+  "datasvc_tables": [
+   "Contact"
+  ],
+  "uses_rest": "none",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 1,
+  "evidence": [
+   "rieznyk-laravel-infusionsoft-7d0baa1/src/Infusionsoft.php:19 class Infusionsoft extends Inf (Infusionsoft\\Infusionsoft php-sdk)",
+   "rieznyk-laravel-infusionsoft-7d0baa1/src/Http/Controllers/InfusionsoftController.php:43 InfusionsoftFacade::data('xml')->query('Contact', 1, 0, ...)"
+  ],
+  "confidence": "high",
+  "notes": "Laravel wrapper (fork of upwebdesign) extending php-sdk; OAuth callback verifies with DataService.query"
+ },
+ {
+  "key": "pkg:theapiguys/api-helpers",
+  "kind": "sdk_or_wrapper",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "infusionsoft-php"
+  ],
+  "xmlrpc_methods": [
+   "*sdk*"
+  ],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 3,
+  "evidence": [
+   "theapiguys-api-helpers-1049d1b9ca58/src/Infusionsoft.php:70 self::client()->funnels()->achieveGoal(INFUSIONSOFT_APP_NAME, $goal, $contact_id)",
+   "theapiguys-api-helpers-1049d1b9ca58/src/Infusionsoft.php:88 self::client()->data()->query($table, 1, 0, ...)",
+   "theapiguys-api-helpers-1049d1b9ca58/src/Infusionsoft.php:33 new \\Infusionsoft\\Infusionsoft(['clientId'=>..., 'clientSecret'=>...])"
+  ],
+  "confidence": "medium",
+  "notes": "Small helper package over php-sdk; exposes FunnelService.achieveGoal and DataService.query helpers (table is caller-supplied)"
+ },
+ {
+  "key": "pkg:upwebdesign/laravel-infusionsoft",
+  "kind": "sdk_or_wrapper",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "infusionsoft-php"
+  ],
+  "xmlrpc_methods": [
+   "*sdk*"
+  ],
+  "datasvc_tables": [
+   "Contact"
+  ],
+  "uses_rest": "v1",
+  "auth": [
+   "oauth2"
+  ],
+  "xmlrpc_call_sites_approx": 1,
+  "evidence": [
+   "upwebdesign-laravel-infusionsoft-f5a501c/src/Http/Controllers/InfusionsoftController.php:29 $infusionsoft->data('xml')->query('Contact', 1, 0, ['Id' => '*'], ...)",
+   "upwebdesign-laravel-infusionsoft-f5a501c/src/API/Rest/AffiliateService.php:17 'https://api.infusionsoft.com/crm/rest/v1/affiliates'"
+  ],
+  "confidence": "high",
+  "notes": "Laravel wrapper extending php-sdk, adds REST v1 affiliate/locale services; OAuth"
+ },
+ {
+  "key": "pkg:wildsurfer/silex-provider-infusionsoft-sync",
+  "kind": "sdk_or_wrapper",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "isdk"
+  ],
+  "xmlrpc_methods": [
+   "*sdk*"
+  ],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "wildsurfer-silex-provider-infusionsoft-sync-c78bae8/src/Wildsurfer/Infusionsoft/Silex/Provider/SyncServiceProvider.php:7 use Wildsurfer\\Infusionsoft\\Sync;",
+   "wildsurfer-silex-provider-infusionsoft-sync-c78bae8/tests/Wildsurfer/Tests/Infusionsoft/Unit/Silex/Provider/SyncServiceProviderTest.php:25 'infusionsoft.apikey' => $apikey"
+  ],
+  "confidence": "low",
+  "notes": "Silex DI provider wiring wildsurfer/infusionsoft-sync (iSDK-based); no direct API code here"
+ },
+ {
+  "key": "wp:advanced-form-integration",
+  "kind": "integration",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "v2",
+  "auth": [
+   "pat_or_sak"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "advanced-form-integration/platforms/keap/keap.php:172 $url = 'https://api.infusionsoft.com/crm/rest/v2/' . ltrim( $endpoint, '/' );",
+   "advanced-form-integration/platforms/keap/keap.php:189 'X-Keap-API-Key' => $api_key",
+   "advanced-form-integration/platforms/keap/keap.php:65 'Generate a Service Account Key (recommended) or Personal Access Token'"
+  ],
+  "confidence": "high",
+  "notes": "Large multi-platform form plugin; Keap module is REST v2 with SAK/PAT"
+ },
+ {
+  "key": "wp:auto-fill-infusionsoft-forms",
+  "kind": "mention_only",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "auto-fill-infusionsoft-forms/auto-fill-infusionsoft-forms.php:119 <script src=\"https://\".$appName.\".infusionsoft.com/app/webTracking/getTrackingCode\">"
+  ],
+  "confidence": "high",
+  "notes": "Client-side form autofill + tracking script embed; no API calls"
+ },
+ {
+  "key": "wp:contact-form-7-infusionsoft-add-on",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "isdk"
+  ],
+  "xmlrpc_methods": [
+   "ContactService.addWithDupCheck",
+   "APIEmailService.optIn",
+   "DataService.findByField",
+   "ContactService.addToGroup"
+  ],
+  "datasvc_tables": [
+   "ContactGroup"
+  ],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 4,
+  "evidence": [
+   "contact-form-7-infusionsoft-add-on/cf7-infusionsoft-addon.php:166 $app = new iSDK(); cfgCon($infusionsoft_app_name)",
+   "contact-form-7-infusionsoft-add-on/cf7-infusionsoft-addon.php:183 $app->addWithDupCheck($contact_data, 'EmailAndName')",
+   "contact-form-7-infusionsoft-add-on/cf7-infusionsoft-options.php:30 InfusionSoft API Key input"
+  ],
+  "confidence": "high",
+  "notes": "CF7 add-on with bundled iSDK; contact add + opt-in + tag via dsFind/grpAssign"
+ },
+ {
+  "key": "wp:cts-infusionsoft-form-shortcode",
+  "kind": "mention_only",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "cts-infusionsoft-form-shortcode/cts-infusionsoft-form-shortcode.php:44 '<script type=\"text/javascript\" src=\"'.$args['src'].'\"></script>'"
+  ],
+  "confidence": "high",
+  "notes": "Shortcode that embeds an Infusionsoft web-form JS snippet; no API"
+ },
+ {
+  "key": "wp:formlift",
+  "kind": "integration",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "v1+v2",
+  "auth": [
+   "oauth2",
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "formlift/modules/api/infusionsoft-manager.php:189 restRequest( 'rest/v2/webforms', ...)",
+   "formlift/modules/api/infusionsoft-manager.php:236 restRequest( 'rest/v1/files', ...)",
+   "formlift/modules/api/AppV2.php:182 public function send($method,$args) -> WP_HTTP_IXR_Client('.../crm/xmlrpc/v1') defined but never called",
+   "formlift/modules/api/AppV2.php:99 $access = $this->getAccessToken() ?: $this->getApiKey(); 'Bearer ' . $access"
+  ],
+  "confidence": "medium",
+  "notes": "Migrated to REST v2 (+v1 files); legacy IXR XML-RPC send() helper remains but has no callers (dead code)"
+ },
+ {
+  "key": "wp:infusionsoft-affiliates",
+  "kind": "integration",
+  "calls_xmlrpc": true,
+  "xmlrpc_via": [
+   "isdk"
+  ],
+  "xmlrpc_methods": [
+   "DataService.findByField"
+  ],
+  "datasvc_tables": [
+   "DataFormField",
+   "Affiliate"
+  ],
+  "uses_rest": "none",
+  "auth": [
+   "api_key"
+  ],
+  "xmlrpc_call_sites_approx": 3,
+  "evidence": [
+   "infusionsoft-affiliates/infusionsoft-affiliates.php:550 new iSDK(get_option('infusionsoft_appname'), 'infusion', get_option('infusionsoft_apikey'))",
+   "infusionsoft-affiliates/infusionsoft-affiliates.php:490 $infusion->dsFind('Affiliate', 1000, $page, 'Id', '%', $afffields)",
+   "infusionsoft-affiliates/isdk.php:21 new xmlrpc_client(\"https://\" . $app . \".infusionsoft.com/api/xmlrpc\")"
+  ],
+  "confidence": "high",
+  "notes": "WP affiliate sync plugin with bundled (modified, old) iSDK"
+ },
+ {
+  "key": "wp:popupally",
+  "kind": "mention_only",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "popupally/resource/backend/setting-toolkit.php:26 'membership site plugin for ActiveCampaign, Infusionsoft, Ontraport...' (marketing text)"
+  ],
+  "confidence": "high",
+  "notes": "Popup plugin; Infusionsoft only mentioned in product description text"
+ },
+ {
+  "key": "wp:quillforms",
+  "kind": "mention_only",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "quillforms/includes/site/class-store.php:1226 'Keap addon allows you to connect your forms with Keap CRM.' (addon store listing)"
+  ],
+  "confidence": "high",
+  "notes": "Form builder core; Keap only listed as a separate paid addon"
+ },
+ {
+  "key": "wp:sumome",
+  "kind": "mention_only",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "sumome/views/wordpress-dashboard-welcome-page.php:122 <img src=... 'images/powered-keap.png'>",
+   "sumome/classes/class_sumome.php:227 defined('XMLRPC_REQUEST') (WordPress's own XML-RPC, not Keap)"
+  ],
+  "confidence": "high",
+  "notes": "SumoMe plugin; only a 'powered by Keap' image; XMLRPC_REQUEST refers to WP core"
+ },
+ {
+  "key": "wp:surbma-infusionsoft-shortcode",
+  "kind": "mention_only",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "surbma-infusionsoft-shortcode/surbma-infusionsoft-shortcode.php:52 'https://%s.infusionsoft.com/app/form/iframe/%s' embedded via <script>"
+  ],
+  "confidence": "high",
+  "notes": "Shortcode embedding hosted Infusionsoft form; no API"
+ },
+ {
+  "key": "wp:wp-fusion-lite",
+  "kind": "integration",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "v1+v2",
+  "auth": [
+   "pat_or_sak"
+  ],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "wp-fusion-lite/includes/crms/infusionsoft/class-infusionsoft.php:46 $url = 'https://api.infusionsoft.com/crm/rest/v2/'",
+   "wp-fusion-lite/includes/crms/infusionsoft/class-infusionsoft-app.php:17 $url = 'https://api.infusionsoft.com/crm/rest/v1/'",
+   "wp-fusion-lite/includes/crms/infusionsoft/class-infusionsoft.php:461 'X-Keap-API-Key' => $api_key (Service Account Key per admin/class-admin.php:81)"
+  ],
+  "confidence": "high",
+  "notes": "Multi-CRM plugin; Keap module migrated to REST v2 (+v1 helper app class) with SAK; class still named WPF_Infusionsoft_iSDK but no XML-RPC"
+ },
+ {
+  "key": "wp:wp-infusionsoft",
+  "kind": "mention_only",
+  "calls_xmlrpc": false,
+  "xmlrpc_via": [],
+  "xmlrpc_methods": [],
+  "datasvc_tables": [],
+  "uses_rest": "none",
+  "auth": [],
+  "xmlrpc_call_sites_approx": 0,
+  "evidence": [
+   "wp-infusionsoft/infusionsoft.php:311 <form method=\"post\" action=\"https://pcisecure.Infusionsoft.com/AddForms/processFormSecure.jsp\">"
+  ],
+  "confidence": "high",
+  "notes": "Renders Infusionsoft web-form HTML posting to hosted form processor; no API calls"
+ }
+]

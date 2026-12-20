@@ -1,0 +1,1072 @@
+{
+  "note": "Hand-curated judgments; scripts/build-atlas.php validates every operationId against the official spec and attaches sources.",
+  "methods": {
+    "APIAffiliateService.affClawbacks": {
+      "status": "partial",
+      "ops": [
+        "listSummaries"
+      ],
+      "note": "Only the clawbacks total per affiliate (AffiliateSummaryRecord); no per-clawback rows in REST v2."
+    },
+    "APIAffiliateService.affCommissions": {
+      "status": "exact",
+      "ops": [
+        "getAffiliateCommissions"
+      ],
+      "note": "Time-window paginated (since_time)."
+    },
+    "APIAffiliateService.affPayouts": {
+      "status": "exact",
+      "ops": [
+        "listAffiliatePayments"
+      ],
+      "note": ""
+    },
+    "APIAffiliateService.affRunningTotals": {
+      "status": "partial",
+      "ops": [
+        "listSummaries"
+      ],
+      "note": "Running totals come from summary records (balance, amount_earned); verify field names per integration."
+    },
+    "APIAffiliateService.affSummary": {
+      "status": "exact",
+      "ops": [
+        "listSummaries"
+      ],
+      "note": ""
+    },
+    "APIEmailService.addEmailTemplate": {
+      "status": "none",
+      "ops": [],
+      "note": "REST v2 can read, list and send templates but not create them."
+    },
+    "APIEmailService.attachEmail": {
+      "status": "partial",
+      "ops": [
+        "createEmail"
+      ],
+      "note": "Records an email on a contact; legacy header fields need mapping."
+    },
+    "APIEmailService.createEmailTemplate": {
+      "status": "none",
+      "ops": [],
+      "note": "No template create operation in REST v2."
+    },
+    "APIEmailService.getAvailableMergeFields": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "APIEmailService.getEmailTemplate": {
+      "status": "exact",
+      "ops": [
+        "getEmailTemplate"
+      ],
+      "note": ""
+    },
+    "APIEmailService.getOptStatus": {
+      "status": "partial",
+      "ops": [
+        "getEmailAddressStatus"
+      ],
+      "note": "Returns a status enum (17 values) instead of the legacy integer; the shim maps it back."
+    },
+    "APIEmailService.optIn": {
+      "status": "exact",
+      "ops": [
+        "updateEmailAddressOptStatus"
+      ],
+      "note": "Body {opted_in: true, reason}; reason is required."
+    },
+    "APIEmailService.optOut": {
+      "status": "exact",
+      "ops": [
+        "updateEmailAddressOptStatus"
+      ],
+      "note": "Body {opted_in: false, reason}."
+    },
+    "APIEmailService.sendEmail": {
+      "status": "exact",
+      "ops": [
+        "sendEmail",
+        "sendEmailTemplate"
+      ],
+      "note": "Raw-content form -> sendEmail; template form -> sendEmailTemplate."
+    },
+    "APIEmailService.updateEmailTemplate": {
+      "status": "none",
+      "ops": [],
+      "note": "No template update operation in REST v2."
+    },
+    "AffiliateProgramService.getAffiliatePrograms": {
+      "status": "exact",
+      "ops": [
+        "listAffiliateCommissionPrograms"
+      ],
+      "note": ""
+    },
+    "AffiliateProgramService.getAffiliatesByProgram": {
+      "status": "partial",
+      "ops": [
+        "listAffiliate"
+      ],
+      "note": "listAffiliate filters: id, name, contact_id, referral_contact_id, status, code; no program filter, so filter client-side."
+    },
+    "AffiliateProgramService.getProgramsForAffiliate": {
+      "status": "partial",
+      "ops": [
+        "listAffiliateCommissionPrograms"
+      ],
+      "note": "Client-side filter by affiliate."
+    },
+    "AffiliateProgramService.getResourcesForAffiliateProgram": {
+      "status": "exact",
+      "ops": [
+        "listCommissionProgramResources"
+      ],
+      "note": ""
+    },
+    "AffiliateService.getRedirectLinksForAffiliate": {
+      "status": "exact",
+      "ops": [
+        "listAffiliateLinks"
+      ],
+      "note": ""
+    },
+    "ContactService.add": {
+      "status": "partial",
+      "ops": [
+        "createContact"
+      ],
+      "note": "Flat fields become nested arrays (Email -> email_addresses[EMAIL1], Phone1 -> phone_numbers[PHONE1]); Password, Username, Validated have no REST v2 Contact property."
+    },
+    "ContactService.addToCampaign": {
+      "status": "partial",
+      "ops": [
+        "addContactsToCampaignSequence"
+      ],
+      "note": "Legacy follow-up sequences vs campaign sequences: needs the campaign and sequence id."
+    },
+    "ContactService.addToGroup": {
+      "status": "exact",
+      "ops": [
+        "applyTags"
+      ],
+      "note": "Group = tag. Body {contact_ids: [...]}; bulk-capable."
+    },
+    "ContactService.addWithDupCheck": {
+      "status": "partial",
+      "ops": [
+        "createContact"
+      ],
+      "note": "duplicate_option=Email|EmailAndName|EmailAndNameAndCompany; same field gaps as add."
+    },
+    "ContactService.applyActivityHistoryTemplate": {
+      "status": "multi-call",
+      "ops": [
+        "listNoteTemplates",
+        "createNote"
+      ],
+      "note": "Read the note template, then create the note."
+    },
+    "ContactService.findByEmail": {
+      "status": "partial",
+      "ops": [
+        "listContacts"
+      ],
+      "note": "filter=email==...; returns REST objects, legacy selectedFields need mapping."
+    },
+    "ContactService.getCampaigneeStepDetails": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "ContactService.getNextCampaignStep": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "ContactService.linkContacts": {
+      "status": "exact",
+      "ops": [
+        "linkContacts"
+      ],
+      "note": ""
+    },
+    "ContactService.load": {
+      "status": "partial",
+      "ops": [
+        "getContact"
+      ],
+      "note": "fields= selection uses REST names; legacy-only fields cannot be returned."
+    },
+    "ContactService.merge": {
+      "status": "exact",
+      "ops": [
+        "mergeContacts"
+      ],
+      "note": ""
+    },
+    "ContactService.pauseCampaign": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "ContactService.removeFromCampaign": {
+      "status": "partial",
+      "ops": [
+        "removeContactsFromCampaignSequence"
+      ],
+      "note": "Needs campaign and sequence id."
+    },
+    "ContactService.removeFromGroup": {
+      "status": "exact",
+      "ops": [
+        "removeTags"
+      ],
+      "note": ""
+    },
+    "ContactService.rescheduleCampaignStep": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "ContactService.resumeCampaignForContact": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "ContactService.runActionSequence": {
+      "status": "none",
+      "ops": [],
+      "note": "Legacy action sets have no REST v2 equivalent; rebuild as an automation and use achieveGoal."
+    },
+    "ContactService.update": {
+      "status": "partial",
+      "ops": [
+        "updateContact"
+      ],
+      "note": "PATCH with update_mask; same field gaps as add."
+    },
+    "CreditCardSubmissionService.requestCreditCardId": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "CreditCardSubmissionService.requestSubmissionToken": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "DataService.add": {
+      "status": "partial",
+      "ops": [],
+      "note": "Per table, see tables."
+    },
+    "DataService.addCustomField": {
+      "status": "partial",
+      "ops": [
+        "createContactCustomField",
+        "createOrderCustomField",
+        "createSubscriptionCustomField"
+      ],
+      "note": "Only contact, order and subscription custom fields (plus company via its model)."
+    },
+    "DataService.authenticateUser": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "DataService.count": {
+      "status": "multi-call",
+      "ops": [
+        "countContactsForTag",
+        "listContacts"
+      ],
+      "note": "Only tag membership has a count endpoint; other counts walk the listing."
+    },
+    "DataService.delete": {
+      "status": "partial",
+      "ops": [],
+      "note": "Per table, see tables."
+    },
+    "DataService.echo": {
+      "status": "none",
+      "ops": [],
+      "note": "Use any cheap GET (e.g. getUserInfo) as a connectivity check."
+    },
+    "DataService.findByField": {
+      "status": "partial",
+      "ops": [],
+      "note": "Per table; only fields listed in each list operation filter are searchable."
+    },
+    "DataService.getAppSetting": {
+      "status": "partial",
+      "ops": [
+        "getApplicationConfigurations"
+      ],
+      "note": "Only the settings exposed by the configuration endpoint."
+    },
+    "DataService.getAppointmentCal": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "DataService.getTemporaryKey": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "DataService.getUserInfo": {
+      "status": "exact",
+      "ops": [
+        "getUserInfo"
+      ],
+      "note": ""
+    },
+    "DataService.load": {
+      "status": "partial",
+      "ops": [],
+      "note": "Per table, see tables."
+    },
+    "DataService.query": {
+      "status": "partial",
+      "ops": [],
+      "note": "Per table. XML-RPC % matched anywhere; REST v2 wildcards are trailing * (prefix) only, per the filter descriptions."
+    },
+    "DataService.update": {
+      "status": "partial",
+      "ops": [],
+      "note": "Per table, see tables."
+    },
+    "DataService.updateCustomField": {
+      "status": "partial",
+      "ops": [
+        "updateOrderCustomField",
+        "updateSubscriptionCustomField"
+      ],
+      "note": "No update operation for contact custom fields in REST v2 (create/delete only)."
+    },
+    "DiscountService.addCategoryDiscount": {
+      "status": "exact",
+      "ops": [
+        "createCategoryDiscount"
+      ],
+      "note": ""
+    },
+    "DiscountService.addFreeTrial": {
+      "status": "exact",
+      "ops": [
+        "createFreeTrialDiscount"
+      ],
+      "note": ""
+    },
+    "DiscountService.addOrderTotalDiscount": {
+      "status": "exact",
+      "ops": [
+        "createOrderTotalDiscount"
+      ],
+      "note": ""
+    },
+    "DiscountService.addProductTotalDiscount": {
+      "status": "exact",
+      "ops": [
+        "createProductDiscount"
+      ],
+      "note": ""
+    },
+    "DiscountService.addShippingTotalDiscount": {
+      "status": "exact",
+      "ops": [
+        "createShippingDiscount"
+      ],
+      "note": ""
+    },
+    "DiscountService.getCategoryDiscount": {
+      "status": "exact",
+      "ops": [
+        "getCategoryDiscount"
+      ],
+      "note": ""
+    },
+    "DiscountService.getFreeTrial": {
+      "status": "exact",
+      "ops": [
+        "getFreeTrialDiscount"
+      ],
+      "note": ""
+    },
+    "DiscountService.getOrderTotalDiscount": {
+      "status": "exact",
+      "ops": [
+        "getOrderTotalDiscount"
+      ],
+      "note": ""
+    },
+    "DiscountService.getProductTotalDiscount": {
+      "status": "exact",
+      "ops": [
+        "getProductDiscount"
+      ],
+      "note": ""
+    },
+    "DiscountService.getShippingTotalDiscount": {
+      "status": "exact",
+      "ops": [
+        "getShippingDiscount"
+      ],
+      "note": ""
+    },
+    "DiscountService.addCategoryAssignmentToCategoryDiscount": {
+      "status": "exact",
+      "ops": [
+        "createCategoryDiscountCriteria"
+      ],
+      "note": ""
+    },
+    "DiscountService.getCategoryAssignmentsForCategoryDiscount": {
+      "status": "partial",
+      "ops": [
+        "getCategoryDiscount"
+      ],
+      "note": "Criteria are read from the discount object."
+    },
+    "FileService.getDownloadUrl": {
+      "status": "partial",
+      "ops": [
+        "getFile"
+      ],
+      "note": "File metadata; download through getFileData_1."
+    },
+    "FileService.getFile": {
+      "status": "exact",
+      "ops": [
+        "getFileData_1"
+      ],
+      "note": ""
+    },
+    "FileService.renameFile": {
+      "status": "exact",
+      "ops": [
+        "updateFile"
+      ],
+      "note": ""
+    },
+    "FileService.replaceFile": {
+      "status": "exact",
+      "ops": [
+        "updateFile"
+      ],
+      "note": ""
+    },
+    "FileService.uploadFile": {
+      "status": "exact",
+      "ops": [
+        "createFile"
+      ],
+      "note": ""
+    },
+    "FunnelService.achieveGoal": {
+      "status": "exact",
+      "ops": [
+        "achieveGoal"
+      ],
+      "note": ""
+    },
+    "InvoiceService.addManualPayment": {
+      "status": "exact",
+      "ops": [
+        "createPaymentForAnOrder"
+      ],
+      "note": "payment_method_type must match a manual payment type configured in the app (spec)."
+    },
+    "InvoiceService.addOrderCommissionOverride": {
+      "status": "partial",
+      "ops": [
+        "applyCommissionOnOrderItems"
+      ],
+      "note": "Per order item, not per order."
+    },
+    "InvoiceService.addOrderItem": {
+      "status": "exact",
+      "ops": [
+        "createOrderItem"
+      ],
+      "note": ""
+    },
+    "InvoiceService.addPaymentPlan": {
+      "status": "partial",
+      "ops": [
+        "updateOrder"
+      ],
+      "note": "UpdateOrderRequest.payment_plan (UpdatedPaymentPlan)."
+    },
+    "InvoiceService.addRecurringCommissionOverride": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "InvoiceService.addRecurringOrder": {
+      "status": "exact",
+      "ops": [
+        "createSubscription"
+      ],
+      "note": ""
+    },
+    "InvoiceService.calculateAmountOwed": {
+      "status": "exact",
+      "ops": [
+        "getOrder"
+      ],
+      "note": "total_due is a CurrencyValue in minor units; XML-RPC returned a double."
+    },
+    "InvoiceService.chargeInvoice": {
+      "status": "partial",
+      "ops": [
+        "createPaymentForAnOrder"
+      ],
+      "note": "Charge a stored method via payment_method_id; merchant selection and the legacy result struct differ."
+    },
+    "InvoiceService.createBlankOrder": {
+      "status": "exact",
+      "ops": [
+        "createOrder"
+      ],
+      "note": "order_type ONLINE|OFFLINE and order_time are required."
+    },
+    "InvoiceService.createInvoiceForRecurring": {
+      "status": "exact",
+      "ops": [
+        "invoiceSubscription"
+      ],
+      "note": ""
+    },
+    "InvoiceService.deleteInvoice": {
+      "status": "exact",
+      "ops": [
+        "deleteOrder"
+      ],
+      "note": ""
+    },
+    "InvoiceService.deleteSubscription": {
+      "status": "partial",
+      "ops": [
+        "cancelSubscription"
+      ],
+      "note": "Deactivates rather than deletes."
+    },
+    "InvoiceService.getAllPaymentOptions": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "InvoiceService.getAllShippingOptions": {
+      "status": "exact",
+      "ops": [
+        "listShippingMethods"
+      ],
+      "note": ""
+    },
+    "InvoiceService.getInvoiceId": {
+      "status": "exact",
+      "ops": [
+        "getOrder"
+      ],
+      "note": "invoice_id property."
+    },
+    "InvoiceService.getOrderId": {
+      "status": "exact",
+      "ops": [
+        "listOrders"
+      ],
+      "note": "filter=invoice_id==..."
+    },
+    "InvoiceService.getPayments": {
+      "status": "exact",
+      "ops": [
+        "listOrderPayments"
+      ],
+      "note": ""
+    },
+    "InvoiceService.getPluginStatus": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "InvoiceService.locateExistingCard": {
+      "status": "partial",
+      "ops": [
+        "listPaymentMethods_1"
+      ],
+      "note": "Filter supports merchant_account_id only; match last four digits client-side."
+    },
+    "InvoiceService.recalculateTax": {
+      "status": "exact",
+      "ops": [
+        "applyTax"
+      ],
+      "note": ""
+    },
+    "InvoiceService.setInvoiceSyncStatus": {
+      "status": "none",
+      "ops": [],
+      "note": "OrderV2.synced is readable but UpdateOrderRequest has no synced property."
+    },
+    "InvoiceService.setPaymentSyncStatus": {
+      "status": "partial",
+      "ops": [
+        "updatePayment"
+      ],
+      "note": "external_* fields instead of a sync flag."
+    },
+    "InvoiceService.updateJobRecurringNextBillDate": {
+      "status": "exact",
+      "ops": [
+        "updateSubscription"
+      ],
+      "note": "next_bill_date."
+    },
+    "InvoiceService.validateCreditCard": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "OrderService.placeOrder": {
+      "status": "multi-call",
+      "ops": [
+        "createOrder",
+        "createOrderItem",
+        "applyTax",
+        "createPaymentForAnOrder"
+      ],
+      "note": "One legacy call becomes 3+ REST calls; a failed charge leaves an unpaid order you must handle."
+    },
+    "ProductService.deactivateCreditCard": {
+      "status": "exact",
+      "ops": [
+        "deactivatePaymentMethod"
+      ],
+      "note": ""
+    },
+    "ProductService.decreaseInventory": {
+      "status": "exact",
+      "ops": [
+        "adjustInventory"
+      ],
+      "note": ""
+    },
+    "ProductService.decrementInventory": {
+      "status": "exact",
+      "ops": [
+        "adjustInventory"
+      ],
+      "note": ""
+    },
+    "ProductService.increaseInventory": {
+      "status": "exact",
+      "ops": [
+        "adjustInventory"
+      ],
+      "note": ""
+    },
+    "ProductService.incrementInventory": {
+      "status": "exact",
+      "ops": [
+        "adjustInventory"
+      ],
+      "note": ""
+    },
+    "ProductService.getInventory": {
+      "status": "exact",
+      "ops": [
+        "getProduct"
+      ],
+      "note": "inventory property."
+    },
+    "SearchService.getAllReportColumns": {
+      "status": "partial",
+      "ops": [
+        "retrieveReport"
+      ],
+      "note": ""
+    },
+    "SearchService.getAvailableQuickSearches": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "SearchService.getDefaultQuickSearch": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "SearchService.getSavedSearchResults": {
+      "status": "partial",
+      "ops": [
+        "runReport"
+      ],
+      "note": "Saved searches become reports; ids and column names change."
+    },
+    "SearchService.getSavedSearchResultsAllFields": {
+      "status": "partial",
+      "ops": [
+        "runReport"
+      ],
+      "note": ""
+    },
+    "SearchService.quickSearch": {
+      "status": "partial",
+      "ops": [
+        "listContacts"
+      ],
+      "note": "Contacts only, with listContacts filter fields."
+    },
+    "ServiceCallService.addMoveNotes": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "ServiceCallService.moveTicketStage": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "ShippingService.getAllShippingOptions": {
+      "status": "exact",
+      "ops": [
+        "listShippingMethods"
+      ],
+      "note": ""
+    },
+    "ShippingService.getFlatRateShippingOption": {
+      "status": "partial",
+      "ops": [
+        "listShippingMethods"
+      ],
+      "note": "Only the method list; per-type rate tables are not exposed."
+    },
+    "ShippingService.getOrderQuantityShippingOption": {
+      "status": "partial",
+      "ops": [
+        "listShippingMethods"
+      ],
+      "note": "Only the method list; per-type rate tables are not exposed."
+    },
+    "ShippingService.getOrderTotalShippingOption": {
+      "status": "partial",
+      "ops": [
+        "listShippingMethods"
+      ],
+      "note": "Only the method list; per-type rate tables are not exposed."
+    },
+    "ShippingService.getOrderTotalShippingRanges": {
+      "status": "partial",
+      "ops": [
+        "listShippingMethods"
+      ],
+      "note": "Only the method list; per-type rate tables are not exposed."
+    },
+    "ShippingService.getProductBasedShippingOption": {
+      "status": "partial",
+      "ops": [
+        "listShippingMethods"
+      ],
+      "note": "Only the method list; per-type rate tables are not exposed."
+    },
+    "ShippingService.getProductShippingPricesForProductShippingOption": {
+      "status": "partial",
+      "ops": [
+        "listShippingMethods"
+      ],
+      "note": "Only the method list; per-type rate tables are not exposed."
+    },
+    "ShippingService.getUpsShippingOption": {
+      "status": "partial",
+      "ops": [
+        "listShippingMethods"
+      ],
+      "note": "Only the method list; per-type rate tables are not exposed."
+    },
+    "ShippingService.getWeightBasedShippingOption": {
+      "status": "partial",
+      "ops": [
+        "listShippingMethods"
+      ],
+      "note": "Only the method list; per-type rate tables are not exposed."
+    },
+    "ShippingService.getWeightBasedShippingRanges": {
+      "status": "partial",
+      "ops": [
+        "listShippingMethods"
+      ],
+      "note": "Only the method list; per-type rate tables are not exposed."
+    },
+    "WebFormService.getHTML": {
+      "status": "exact",
+      "ops": [
+        "getHtml"
+      ],
+      "note": ""
+    },
+    "WebFormService.getMap": {
+      "status": "exact",
+      "ops": [
+        "listWebforms"
+      ],
+      "note": ""
+    },
+    "WebTrackingService.getWebTrackingScriptTag": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    },
+    "WebTrackingService.getWebTrackingScriptUrl": {
+      "status": "none",
+      "ops": [],
+      "note": ""
+    }
+  },
+  "tables": {
+    "Contact": {
+      "status": "partial",
+      "list": "listContacts",
+      "get": "getContact",
+      "create": "createContact",
+      "update": "updateContact",
+      "delete": "deleteContact",
+      "note": "Query only on documented filter fields (email, given_name, family_name, ids, company_id, city, state, ...); % anywhere-wildcards become prefix-only."
+    },
+    "ContactGroup": {
+      "status": "exact",
+      "list": "listTags",
+      "get": "getTag",
+      "create": "createTag",
+      "update": "updateTag",
+      "delete": "deleteTag",
+      "note": "Groups are tags."
+    },
+    "ContactGroupCategory": {
+      "status": "exact",
+      "list": "listTagCategories",
+      "get": "getCategory",
+      "create": "createTagCategory",
+      "update": "updateTagCategory",
+      "delete": "deleteTagCategory"
+    },
+    "ContactGroupAssign": {
+      "status": "multi-call",
+      "list": "listTagsForContact",
+      "note": "Query by ContactId -> listTagsForContact; by GroupId -> listContactsWithTagId; whole table -> listTagsAcrossContacts."
+    },
+    "Company": {
+      "status": "partial",
+      "list": "listCompanies",
+      "get": "getCompany",
+      "create": "createCompany",
+      "update": "updateCompany",
+      "delete": "deleteCompany"
+    },
+    "Job": {
+      "status": "partial",
+      "list": "listOrders",
+      "get": "getOrder",
+      "create": "createOrder",
+      "update": "updateOrder",
+      "delete": "deleteOrder",
+      "note": "Job and Invoice are merged into one order object."
+    },
+    "Invoice": {
+      "status": "partial",
+      "list": "listOrders",
+      "get": "getOrder",
+      "note": "Read through the order (total, total_paid, total_due as CurrencyValue minor units)."
+    },
+    "OrderItem": {
+      "status": "multi-call",
+      "get": "getOrderItem",
+      "create": "createOrderItem",
+      "update": "updateOrderItem",
+      "delete": "deleteOrderItem",
+      "note": "No cross-order item listing; read order_items per order."
+    },
+    "InvoiceItem": {
+      "status": "partial",
+      "get": "getOrder",
+      "note": "Read via order_items."
+    },
+    "Payment": {
+      "status": "partial",
+      "list": "listPayments",
+      "note": "Payment.PayAmt double; REST amount types differ per endpoint (R13)."
+    },
+    "InvoicePayment": {
+      "status": "exact",
+      "list": "listOrderPayments"
+    },
+    "PayPlan": {
+      "status": "partial",
+      "get": "getOrder",
+      "update": "updateOrder",
+      "note": "payment_plan on the order."
+    },
+    "Product": {
+      "status": "partial",
+      "list": "listProducts",
+      "get": "getProduct",
+      "create": "createProduct",
+      "update": "updateProduct",
+      "delete": "deleteProduct",
+      "note": "ProductPrice double -> price in minor units (create) / CurrencyValue (read)."
+    },
+    "ProductCategory": {
+      "status": "exact",
+      "list": "listProductCategories",
+      "get": "getProductCategory",
+      "create": "createProductCategory",
+      "update": "updateProductCategory",
+      "delete": "deleteProductCategory"
+    },
+    "ProductOption": {
+      "status": "exact",
+      "list": "listProductOptions",
+      "get": "getProductOption",
+      "create": "createProductOption",
+      "update": "updateProductOption",
+      "delete": "deleteProductOption"
+    },
+    "RecurringOrder": {
+      "status": "partial",
+      "list": "listSubscriptions",
+      "get": "getSubscription",
+      "create": "createSubscription",
+      "update": "updateSubscription",
+      "note": "No delete; cancelSubscription deactivates."
+    },
+    "SubscriptionPlan": {
+      "status": "exact",
+      "list": "listSubscriptionPlans",
+      "get": "fetchSubscriptionPlan",
+      "create": "createSubscriptionPlans",
+      "update": "updateSubscriptionPlan",
+      "delete": "deleteSubscriptionPlan"
+    },
+    "Affiliate": {
+      "status": "exact",
+      "list": "listAffiliate",
+      "get": "getAffiliate",
+      "create": "addAffiliate",
+      "update": "updateAffiliate",
+      "delete": "deleteAffiliate"
+    },
+    "Referral": {
+      "status": "partial",
+      "list": "listReferrals",
+      "create": "createReferral"
+    },
+    "Lead": {
+      "status": "partial",
+      "list": "listOpportunities",
+      "get": "getOpportunity",
+      "create": "createOpportunity",
+      "update": "updateOpportunity",
+      "delete": "deleteOpportunity",
+      "note": "Leads are opportunities."
+    },
+    "Stage": {
+      "status": "exact",
+      "list": "listOpportunityStages",
+      "get": "getOpportunityStage",
+      "create": "createOpportunityStage",
+      "update": "updateOpportunityStage",
+      "delete": "deleteOpportunityStage"
+    },
+    "StageMove": {
+      "status": "exact",
+      "list": "listOpportunityStageMoves",
+      "get": "getOpportunityStageMove"
+    },
+    "ContactAction": {
+      "status": "multi-call",
+      "list": "listAllNotes",
+      "note": "Split into notes, tasks (listTasks) and appointments (listAppointments)."
+    },
+    "LeadSource": {
+      "status": "exact",
+      "list": "listLeadSources",
+      "get": "getLeadSource",
+      "create": "createLeadSource",
+      "update": "updateLeadSource",
+      "delete": "deleteLeadSource"
+    },
+    "LeadSourceCategory": {
+      "status": "exact",
+      "list": "listLeadSourceCategories",
+      "get": "getLeadSourceCategory",
+      "create": "createLeadSourceCategory",
+      "update": "updateLeadSourceCategory",
+      "delete": "deleteLeadSourceCategory"
+    },
+    "LeadSourceExpense": {
+      "status": "exact",
+      "list": "listLeadSourceExpenses",
+      "get": "getLeadSourceExpense",
+      "create": "createLeadSourceExpense",
+      "update": "updateLeadSourceExpense",
+      "delete": "deleteLeadSourceExpense"
+    },
+    "LeadSourceRecurringExpense": {
+      "status": "exact",
+      "list": "listLeadSourceRecurringExpenses",
+      "get": "getLeadSourceRecurringExpense",
+      "create": "createLeadSourceRecurringExpense",
+      "update": "updateLeadSourceRecurringExpense",
+      "delete": "deleteLeadSourceRecurringExpense"
+    },
+    "Campaign": {
+      "status": "partial",
+      "list": "listCampaigns",
+      "get": "getCampaign"
+    },
+    "CreditCard": {
+      "status": "partial",
+      "list": "listPaymentMethods_1",
+      "delete": "deletePaymentMethod",
+      "note": "Card numbers are never returned; filter by merchant_account_id only."
+    },
+    "User": {
+      "status": "partial",
+      "list": "listPaginatedUsers",
+      "get": "getUserById",
+      "update": "updateUser"
+    },
+    "UserGroup": {
+      "status": "exact",
+      "list": "listUserGroups",
+      "get": "getUserGroup"
+    },
+    "FileBox": {
+      "status": "exact",
+      "list": "listFiles",
+      "get": "getFile",
+      "create": "createFile",
+      "update": "updateFile",
+      "delete": "deleteFile"
+    },
+    "Template": {
+      "status": "partial",
+      "list": "listEmailTemplates",
+      "get": "getEmailTemplate",
+      "note": "Email templates read-only; note templates via listNoteTemplates."
+    },
+    "EmailAddStatus": {
+      "status": "partial",
+      "list": "listEmailAddressStatuses"
+    },
+    "DataFormField": {
+      "status": "partial",
+      "get": "retrieveContactModel",
+      "note": "Custom field definitions via the contact/order/subscription model endpoints."
+    }
+  }
+}
