@@ -1,6 +1,6 @@
 {
  "n_raw": 60,
- "n_dedup": 56,
+ "n_dedup": 55,
  "raw": {
   "all": {
    "doctor_strict": {
@@ -1400,14 +1400,14 @@
  "dedup": {
   "all": {
    "doctor_strict": {
-    "n": 56,
-    "tp": 26,
+    "n": 55,
+    "tp": 25,
     "fp": 2,
     "fn": 6,
     "tn": 22,
-    "precision": 0.929,
-    "recall": 0.812,
-    "accuracy": 0.857,
+    "precision": 0.926,
+    "recall": 0.806,
+    "accuracy": 0.855,
     "fp_keys": [
      "wp:formlift",
      "wp:wp-fusion-lite"
@@ -1422,14 +1422,14 @@
     ]
    },
    "doctor_loose": {
-    "n": 56,
-    "tp": 31,
+    "n": 55,
+    "tp": 30,
     "fp": 4,
     "fn": 1,
     "tn": 20,
-    "precision": 0.886,
-    "recall": 0.969,
-    "accuracy": 0.911,
+    "precision": 0.882,
+    "recall": 0.968,
+    "accuracy": 0.909,
     "fp_keys": [
      "gh:common-repository/infusionsoft-landing-pages",
      "gh:novaksolutions/infusionsoft-rest-php-sdk",
@@ -1441,14 +1441,14 @@
     ]
    },
    "keap_grep": {
-    "n": 56,
+    "n": 55,
     "tp": 27,
     "fp": 12,
-    "fn": 5,
+    "fn": 4,
     "tn": 12,
     "precision": 0.692,
-    "recall": 0.844,
-    "accuracy": 0.696,
+    "recall": 0.871,
+    "accuracy": 0.709,
     "fp_keys": [
      "gh:common-repository/infusionsoft-landing-pages",
      "gh:common-repository/mwb-cf7-integration-with-keap",
@@ -1467,21 +1467,20 @@
      "gh:Banjerr/infusionRest",
      "gh:bright-cloud-studio/keap_integration",
      "gh:scriptmediala/api-oauth-php-lumen",
-     "gh:slh1973/https-github.com-infusionsoft-api-oauth-php-lumen",
      "pkg:wildsurfer/silex-provider-infusionsoft-sync"
     ]
    }
   },
   "integrations": {
    "doctor_strict": {
-    "n": 30,
-    "tp": 20,
+    "n": 29,
+    "tp": 19,
     "fp": 2,
     "fn": 1,
     "tn": 7,
-    "precision": 0.909,
-    "recall": 0.952,
-    "accuracy": 0.9,
+    "precision": 0.905,
+    "recall": 0.95,
+    "accuracy": 0.897,
     "fp_keys": [
      "wp:formlift",
      "wp:wp-fusion-lite"
@@ -1491,14 +1490,14 @@
     ]
    },
    "doctor_loose": {
-    "n": 30,
-    "tp": 21,
+    "n": 29,
+    "tp": 20,
     "fp": 3,
     "fn": 0,
     "tn": 6,
-    "precision": 0.875,
+    "precision": 0.87,
     "recall": 1.0,
-    "accuracy": 0.9,
+    "accuracy": 0.897,
     "fp_keys": [
      "gh:common-repository/infusionsoft-landing-pages",
      "wp:formlift",
@@ -1507,14 +1506,14 @@
     "fn_keys": []
    },
    "keap_grep": {
-    "n": 30,
+    "n": 29,
     "tp": 17,
     "fp": 7,
-    "fn": 4,
+    "fn": 3,
     "tn": 2,
     "precision": 0.708,
-    "recall": 0.81,
-    "accuracy": 0.633,
+    "recall": 0.85,
+    "accuracy": 0.655,
     "fp_keys": [
      "gh:common-repository/infusionsoft-landing-pages",
      "gh:common-repository/mwb-cf7-integration-with-keap",
@@ -1527,43 +1526,42 @@
     "fn_keys": [
      "gh:Banjerr/infusionRest",
      "gh:bright-cloud-studio/keap_integration",
-     "gh:scriptmediala/api-oauth-php-lumen",
-     "gh:slh1973/https-github.com-infusionsoft-api-oauth-php-lumen"
+     "gh:scriptmediala/api-oauth-php-lumen"
     ]
    }
   },
   "kinds": {
-   "integration": 30,
+   "integration": 29,
    "sdk_or_wrapper": 17,
    "mention_only": 9
   },
-  "calls_xmlrpc": 32,
+  "calls_xmlrpc": 31,
   "calls_xmlrpc_ci95": [
-   0.441,
-   0.692
+   0.433,
+   0.686
   ],
-  "integrations_calling_xmlrpc": 21,
-  "integrations_n": 30,
+  "integrations_calling_xmlrpc": 20,
+  "integrations_n": 29,
   "integrations_calling_xmlrpc_ci95": [
-   0.521,
-   0.833
+   0.508,
+   0.827
   ],
   "grep_rows_total": 28232,
   "grep_rows_on_non_xmlrpc_projects": 2456,
-  "doctor_call_sites_total": 658,
+  "doctor_call_sites_total": 656,
   "callers_auth": {
-   "oauth2": 7,
+   "oauth2": 6,
    "api_key": 13,
    "pat_or_sak": 1
   },
   "callers_via": {
-   "infusionsoft-php": 6,
+   "infusionsoft-php": 5,
    "raw": 2,
    "isdk": 9,
    "novaksolutions": 4
   },
   "callers_services": {
-   "DataService": 16,
+   "DataService": 15,
    "ContactService": 10,
    "APIEmailService": 4,
    "WebFormService": 3,
@@ -1572,7 +1570,7 @@
    "FunnelService": 1
   },
   "callers_methods": {
-   "DataService.query": 13,
+   "DataService.query": 12,
    "ContactService.addToGroup": 6,
    "DataService.add": 5,
    "DataService.findByField": 5,
@@ -1608,14 +1606,14 @@
    "ContactService.addToCampaign": 1
   },
   "callers_also_rest": {
-   "none": 19,
+   "none": 18,
    "v1": 2
   },
   "methods": {
-   "projects": 20,
-   "labelled_methods": 81,
-   "found": 74,
-   "recall": 0.914,
+   "projects": 19,
+   "labelled_methods": 80,
+   "found": 73,
+   "recall": 0.912,
    "doctor_extra_methods": 309,
    "doctor_extra_methods_outside_tests": 127,
    "rows": [
@@ -2649,18 +2647,6 @@
      "extra_outside_tests": []
     },
     {
-     "key": "gh:slh1973/https-github.com-infusionsoft-api-oauth-php-lumen",
-     "labelled": [
-      "DataService.query"
-     ],
-     "doctor": [
-      "DataService.query"
-     ],
-     "missed": [],
-     "extra": [],
-     "extra_outside_tests": []
-    },
-    {
      "key": "gh:vrundakansara/connects-infusionsoft-gg",
      "labelled": [
       "WebFormService.getHTML",
@@ -2749,8 +2735,8 @@
    "api_key_label": 21,
    "api_key_both": 16,
    "api_key_doctor_only": 1,
-   "oauth_label": 12,
-   "oauth_both": 10,
+   "oauth_label": 11,
+   "oauth_both": 9,
    "oauth_doctor_only": 1
   }
  }

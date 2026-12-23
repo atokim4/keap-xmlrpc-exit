@@ -7,7 +7,9 @@ M = {m['method']: m for m in A['methods']}
 T = {t['table']: t['status'] for t in A['tables']}
 SHIM = {'Contact', 'ContactGroup', 'ContactGroupAssign', 'Product', 'Job', 'Invoice', 'Payment'}
 DUP = {'gh:common-repository/infusionsoft-web-tracking-code', 'gh:common-repository/infusionsoft-one-click-upsell',
-       'gh:common-repository/wp-infusionsoft', 'pkg:rieznyk/laravel-infusionsoft'}
+       'gh:common-repository/wp-infusionsoft', 'pkg:rieznyk/laravel-infusionsoft',
+            # identical trees (diff -r), found 2026-12-23
+            'gh:slh1973/https-github.com-infusionsoft-api-oauth-php-lumen'}
 rank = {'exact': 0, 'multi-call': 1, 'partial': 2, 'none': 3, 'unknown': 3}
 rows = [r for r in L if r['kind'] == 'integration' and r['calls_xmlrpc'] and r['key'] not in DUP]
 with_methods = [r for r in rows if [m for m in r['xmlrpc_methods'] if '*' not in m]]

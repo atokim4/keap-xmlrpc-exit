@@ -12,9 +12,11 @@ D = {dirkey[j['dir']]: j for j in map(json.loads, open(DOC))}
 G = {dirkey[j['dir']]: j for j in map(json.loads, open('census/heldout-grep.jsonl'))}
 assert set(L) == set(D) == set(G) and len(L) == 60
 
-# 4 duplicate pairs inside the held-out set (same plugin/package under two keys); keep the first of each pair.
+# 5 duplicate pairs inside the held-out set (same plugin/package under two keys); keep the first of each pair.
 DUP_DROP = {'gh:common-repository/infusionsoft-web-tracking-code', 'gh:common-repository/infusionsoft-one-click-upsell',
-            'gh:common-repository/wp-infusionsoft', 'pkg:rieznyk/laravel-infusionsoft'}
+            'gh:common-repository/wp-infusionsoft', 'pkg:rieznyk/laravel-infusionsoft',
+            # identical trees (diff -r), found 2026-12-23
+            'gh:slh1973/https-github.com-infusionsoft-api-oauth-php-lumen'}
 assert DUP_DROP <= set(L)
 
 def wilson(k, n, z=1.96):

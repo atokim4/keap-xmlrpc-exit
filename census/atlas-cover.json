@@ -1,18 +1,18 @@
 {
- "callers": 21,
- "callers_with_labelled_methods": 20,
+ "callers": 20,
+ "callers_with_labelled_methods": 19,
  "worst_status_per_project": {
   "exact": 3,
   "none": 4,
-  "partial": 13
+  "partial": 12
  },
  "method_instances_by_status": {
   "exact": 28,
-  "partial": 41,
+  "partial": 40,
   "none": 11,
   "unknown": 1
  },
- "projects_fully_covered_by_shim_parity": 7,
+ "projects_fully_covered_by_shim_parity": 6,
  "labelled_methods_not_in_catalog": [
   "ProductService.echo"
  ]
